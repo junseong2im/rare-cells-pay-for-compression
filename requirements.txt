@@ -1,0 +1,9 @@
+# WSL2 Ubuntu 24.04 / Python 3.12. Exact versions: requirements.lock.txt
+numpy
+scipy
+scikit-learn
+anndata
+scanpy
+h5py
+faiss-cpu
+cellxgene-census

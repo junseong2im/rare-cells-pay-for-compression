@@ -1,0 +1,3 @@
+space,method,bytes,R@10,macroF1,LP@10,rare_LP@10,ms/query,bACC common>1%,bACC mid0.1-1%,bACC rare<0.1%,n_missing,code_B,ser_B,disk_B,build_s,rare_R@10
+SCimilarity,exact,512,1.0000,0.7754,0.7280,0.7429,0.4290,0.8490,0.6638,0.7987,0,512,512.0000,0.0000,,1.0000
+SCimilarity,OPQ,16,0.6046,0.7612,0.7245,0.7480,0.2510,0.8514,0.6415,0.7798,0,16,16.3665,0.0000,11.4603,0.6361

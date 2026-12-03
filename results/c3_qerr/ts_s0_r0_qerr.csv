@@ -1,0 +1,2041 @@
+cell_type,qerr,qerr_rel,d10_query,space,method,bytes
+male germ cell,449.897095,0.146932,,PCA80,PQ,10
+spermatocyte,1123.072754,0.058388,,PCA80,PQ,10
+spermatid,455.869751,0.023395,,PCA80,PQ,10
+spermatogonium,451.567810,0.110724,,PCA80,PQ,10
+oocyte,413.668427,0.293518,,PCA80,PQ,10
+hematopoietic stem cell,67.116859,0.312843,50.535923,PCA80,PQ,10
+erythroid progenitor cell,93.404861,0.145063,36.699150,PCA80,PQ,10
+common myeloid progenitor,95.270653,0.207149,45.961193,PCA80,PQ,10
+fibroblast,36.654751,0.112216,49.988773,PCA80,PQ,10
+epithelial cell,157.222443,0.083483,100.747795,PCA80,PQ,10
+ciliated epithelial cell,362.416107,0.079880,,PCA80,PQ,10
+duct epithelial cell,63.409290,0.093690,,PCA80,PQ,10
+mesothelial cell,70.794464,0.300892,97.801712,PCA80,PQ,10
+T cell,16.425724,0.148328,17.521008,PCA80,PQ,10
+granulocyte,35.174805,0.123584,,PCA80,PQ,10
+mast cell,42.575653,0.046431,47.077549,PCA80,PQ,10
+mononuclear phagocyte,26.770353,0.075717,,PCA80,PQ,10
+endothelial cell,61.964272,0.099916,56.667526,PCA80,PQ,10
+glial cell,112.819542,0.059972,,PCA80,PQ,10
+microglial cell,54.663879,0.181904,101.513138,PCA80,PQ,10
+mesenchymal stem cell,28.852995,0.086379,46.833664,PCA80,PQ,10
+melanocyte,99.653419,0.206865,,PCA80,PQ,10
+glandular secretory epithelial cell,79.662941,0.249392,,PCA80,PQ,10
+club cell,64.197639,0.078796,96.137062,PCA80,PQ,10
+enteroendocrine cell,434.727020,0.202671,,PCA80,PQ,10
+type B pancreatic cell,846.959106,0.138015,,PCA80,PQ,10
+pancreatic A cell,3579.115479,0.209049,,PCA80,PQ,10
+pancreatic D cell,1583.200806,0.128533,,PCA80,PQ,10
+Leydig cell,266.929535,0.269462,,PCA80,PQ,10
+hepatocyte,64.039230,0.014237,,PCA80,PQ,10
+myoepithelial cell,102.522835,0.253143,,PCA80,PQ,10
+myofibroblast cell,51.785812,0.133112,70.633392,PCA80,PQ,10
+muscle cell,274.553009,0.025562,406.815002,PCA80,PQ,10
+slow muscle cell,563.335083,0.042226,260.349976,PCA80,PQ,10
+fast muscle cell,414.158020,0.050272,252.764481,PCA80,PQ,10
+smooth muscle cell,52.984921,0.081455,50.607201,PCA80,PQ,10
+enterocyte of epithelium of large intestine,48.847401,0.095749,43.202152,PCA80,PQ,10
+taste receptor cell,466.855194,0.189107,,PCA80,PQ,10
+erythrocyte,23.613436,0.036020,12.603804,PCA80,PQ,10
+platelet,339.581390,0.041595,76.267448,PCA80,PQ,10
+macrophage,30.200491,0.091205,44.501690,PCA80,PQ,10
+B cell,10.469499,0.102633,13.752203,PCA80,PQ,10
+stratified squamous epithelial cell,97.015511,0.035144,,PCA80,PQ,10
+eye photoreceptor cell,369.566895,0.018205,163.619537,PCA80,PQ,10
+sebocyte,93.610069,0.157088,,PCA80,PQ,10
+mucus secreting cell,176.739273,0.137923,219.753098,PCA80,PQ,10
+vascular associated smooth muscle cell,49.814926,0.120559,110.329941,PCA80,PQ,10
+tendon cell,35.141449,0.170061,75.141724,PCA80,PQ,10
+Langerhans cell,51.669689,0.199168,,PCA80,PQ,10
+stromal cell,58.336224,0.191680,,PCA80,PQ,10
+theca cell,38.854889,0.093113,,PCA80,PQ,10
+enterochromaffin-like cell,365.811188,0.101610,425.263519,PCA80,PQ,10
+neuron,218.447357,0.051171,,PCA80,PQ,10
+corneal epithelial cell,90.934608,0.049366,77.349899,PCA80,PQ,10
+monocyte,34.056091,0.105208,19.957037,PCA80,PQ,10
+acinar cell,105.430069,0.038441,81.681877,PCA80,PQ,10
+natural killer cell,27.735111,0.072481,28.109617,PCA80,PQ,10
+"CD4-positive, alpha-beta T cell",10.254208,0.123944,13.545270,PCA80,PQ,10
+"CD8-positive, alpha-beta T cell",16.628941,0.109750,21.350859,PCA80,PQ,10
+hepatic stellate cell,149.707291,0.122412,,PCA80,PQ,10
+Mueller cell,1030.897583,0.099116,888.612183,PCA80,PQ,10
+basal cell,51.822659,0.098805,92.621956,PCA80,PQ,10
+pericyte,80.234291,0.067549,73.139503,PCA80,PQ,10
+radial glial cell,53.914322,0.130438,86.491928,PCA80,PQ,10
+leukocyte,79.641495,0.156290,,PCA80,PQ,10
+retina horizontal cell,518.558105,0.034168,863.161316,PCA80,PQ,10
+retinal bipolar neuron,793.552002,0.220714,1146.205811,PCA80,PQ,10
+myeloid leukocyte,44.526253,0.144119,29.264410,PCA80,PQ,10
+basophil,44.060246,0.036222,70.473564,PCA80,PQ,10
+neutrophil,21.557476,0.060369,36.121037,PCA80,PQ,10
+myeloid dendritic cell,58.768814,0.159112,24.132044,PCA80,PQ,10
+plasmacytoid dendritic cell,47.063152,0.217069,48.970528,PCA80,PQ,10
+plasma cell,62.423950,0.079797,70.344940,PCA80,PQ,10
+gamma-delta T cell,14.216795,0.148460,13.827370,PCA80,PQ,10
+"CD4-positive, alpha-beta thymocyte",7.348243,0.090701,14.214500,PCA80,PQ,10
+"CD8-positive, alpha-beta thymocyte",14.516910,0.185487,18.037312,PCA80,PQ,10
+mature NK T cell,24.137518,0.118268,25.500242,PCA80,PQ,10
+regulatory T cell,12.738274,0.109246,15.611047,PCA80,PQ,10
+vestibular dark cell,62.434944,0.332040,,PCA80,PQ,10
+classical monocyte,14.496561,0.082391,19.393105,PCA80,PQ,10
+tissue-resident macrophage,57.306915,0.145994,,PCA80,PQ,10
+non-classical monocyte,16.301292,0.155081,33.599754,PCA80,PQ,10
+thymocyte,19.747356,0.183348,27.138447,PCA80,PQ,10
+"naive thymus-derived CD4-positive, alpha-beta T cell",8.049963,0.106395,9.215503,PCA80,PQ,10
+"activated CD4-positive, alpha-beta T cell",23.424894,0.139803,18.619022,PCA80,PQ,10
+"naive thymus-derived CD8-positive, alpha-beta T cell",10.605708,0.090700,14.397818,PCA80,PQ,10
+"activated CD8-positive, alpha-beta T cell",22.525211,0.137296,21.631323,PCA80,PQ,10
+hematopoietic cell,146.142197,0.122881,,PCA80,PQ,10
+innate lymphoid cell,27.809761,0.240814,28.725842,PCA80,PQ,10
+pulmonary alveolar type 1 cell,52.601624,0.047004,81.680481,PCA80,PQ,10
+pulmonary alveolar type 2 cell,42.039333,0.027737,54.747715,PCA80,PQ,10
+pancreatic acinar cell,59.292187,0.014147,,PCA80,PQ,10
+pancreatic ductal cell,106.018250,0.049123,,PCA80,PQ,10
+interstitial cell of Cajal,65.666626,0.226190,,PCA80,PQ,10
+regular atrial cardiac myocyte,66.494720,0.035587,,PCA80,PQ,10
+stromal cell of ovary,17.005877,0.088005,,PCA80,PQ,10
+endothelial cell of lymphatic vessel,77.558083,0.095803,93.405098,PCA80,PQ,10
+endothelial cell of vascular tree,63.610359,0.234234,,PCA80,PQ,10
+capillary endothelial cell,56.341686,0.076968,74.588982,PCA80,PQ,10
+multiciliated columnar cell of tracheobronchial tree,232.126846,0.039748,291.250702,PCA80,PQ,10
+epithelial cell of uterus,103.024300,0.126469,,PCA80,PQ,10
+pancreatic PP cell,384.309448,0.230531,,PCA80,PQ,10
+type L enteroendocrine cell,438.729584,0.065726,374.037994,PCA80,PQ,10
+supporting cell of vestibular epithelium,102.215050,0.267957,,PCA80,PQ,10
+connective tissue cell,68.193535,0.115871,44.361588,PCA80,PQ,10
+luminal epithelial cell of mammary gland,46.837635,0.134265,,PCA80,PQ,10
+luminal cell of prostate epithelium,47.996696,0.050749,,PCA80,PQ,10
+basal cell of prostate epithelium,45.712189,0.140442,,PCA80,PQ,10
+keratocyte,75.995010,0.161157,107.877533,PCA80,PQ,10
+medullary thymic epithelial cell,103.653664,0.268515,169.770676,PCA80,PQ,10
+myometrial cell,44.128098,0.130122,,PCA80,PQ,10
+respiratory tract goblet cell,143.790161,0.116384,153.058365,PCA80,PQ,10
+intermediate monocyte,21.274624,0.098596,43.540848,PCA80,PQ,10
+pancreatic stellate cell,84.203270,0.132515,,PCA80,PQ,10
+peritubular myoid cell,489.133270,0.200890,,PCA80,PQ,10
+adventitial cell,51.640591,0.147419,68.004829,PCA80,PQ,10
+intrahepatic cholangiocyte,183.972733,0.115918,,PCA80,PQ,10
+vein endothelial cell,43.246975,0.064500,62.673134,PCA80,PQ,10
+fibroblast of cardiac tissue,83.580093,0.133544,103.376419,PCA80,PQ,10
+mesenchymal stem cell of adipose tissue,28.247595,0.132213,39.173790,PCA80,PQ,10
+Schwann cell,217.406509,0.150734,119.607773,PCA80,PQ,10
+retinal blood vessel endothelial cell,69.719803,0.115185,115.142120,PCA80,PQ,10
+retinal pigment epithelial cell,820.516235,0.041630,,PCA80,PQ,10
+bronchial smooth muscle cell,46.722618,0.194170,142.889496,PCA80,PQ,10
+acinar cell of salivary gland,70.351402,0.035854,,PCA80,PQ,10
+tongue muscle cell,90.817307,0.124940,,PCA80,PQ,10
+ionocyte,97.866982,0.190890,,PCA80,PQ,10
+hematopoietic precursor cell,86.097237,0.117510,44.162399,PCA80,PQ,10
+skeletal muscle satellite stem cell,53.096382,0.076166,71.627083,PCA80,PQ,10
+mural cell,67.267738,0.100001,,PCA80,PQ,10
+salivary gland cell,131.647125,0.140517,,PCA80,PQ,10
+enteroendocrine cell of small intestine,692.514160,0.125042,365.925415,PCA80,PQ,10
+paneth cell of colon,94.507011,0.093664,,PCA80,PQ,10
+transit amplifying cell of colon,77.356918,0.152378,87.720932,PCA80,PQ,10
+transit amplifying cell of small intestine,37.516033,0.151281,41.142700,PCA80,PQ,10
+intestinal crypt stem cell of small intestine,54.793465,0.115262,79.151482,PCA80,PQ,10
+colon macrophage,33.502884,0.109361,18.961090,PCA80,PQ,10
+tuft cell of colon,226.917816,0.070092,156.031815,PCA80,PQ,10
+intestinal crypt stem cell of colon,51.978104,0.119062,39.124123,PCA80,PQ,10
+myo-medullary thymic epithelial cell,76.812393,0.372402,310.801331,PCA80,PQ,10
+neuro-medullary thymic epithelial cell,979.975647,0.180918,637.675049,PCA80,PQ,10
+thymic fibroblast type 1,35.794525,0.117447,54.581192,PCA80,PQ,10
+thymic fibroblast type 2,32.651325,0.093458,42.904461,PCA80,PQ,10
+progenitor cell of mammary luminal epithelium,49.978436,0.062299,,PCA80,PQ,10
+cardiac endothelial cell,54.256134,0.065414,65.372116,PCA80,PQ,10
+pulmonary ionocyte,65.638359,0.287369,162.168335,PCA80,PQ,10
+blood vessel smooth muscle cell,33.135235,0.099258,,PCA80,PQ,10
+intestinal tuft cell,333.048920,0.043739,130.869629,PCA80,PQ,10
+lung multiciliated epithelial cell,228.577759,0.041170,161.659195,PCA80,PQ,10
+large intestine goblet cell,83.327904,0.084326,68.315521,PCA80,PQ,10
+tracheal goblet cell,201.303864,0.197045,102.278152,PCA80,PQ,10
+serous cell of epithelium of trachea,100.949028,0.196832,153.531677,PCA80,PQ,10
+serous cell of epithelium of bronchus,174.226105,0.177396,173.747101,PCA80,PQ,10
+enterocyte of epithelium proper of small intestine,30.220322,0.099797,,PCA80,PQ,10
+enterocyte of epithelium proper of duodenum,29.690840,0.022401,37.883766,PCA80,PQ,10
+enterocyte of epithelium proper of ileum,38.800529,0.025356,,PCA80,PQ,10
+paneth cell of epithelium of small intestine,35.315609,0.030281,79.442741,PCA80,PQ,10
+endothelial cell of arteriole,59.833195,0.113883,,PCA80,PQ,10
+endothelial cell of artery,56.353966,0.094035,71.749596,PCA80,PQ,10
+endothelial cell of venule,49.202602,0.091340,70.432716,PCA80,PQ,10
+conjunctival epithelial cell,93.888031,0.124141,116.657684,PCA80,PQ,10
+small intestine goblet cell,92.366356,0.041595,141.521149,PCA80,PQ,10
+bladder urothelial cell,21.356947,0.051339,61.739014,PCA80,PQ,10
+colon endothelial cell,57.230145,0.113368,52.595043,PCA80,PQ,10
+ventricular cardiac muscle cell,72.889664,0.046032,514.850403,PCA80,PQ,10
+ovarian surface epithelial cell,39.463585,0.302381,,PCA80,PQ,10
+fibroblast of breast,46.598789,0.139616,,PCA80,PQ,10
+alveolar adventitial fibroblast,52.031235,0.171628,105.100952,PCA80,PQ,10
+BEST4+ enterocyte,112.449532,0.061643,113.835251,PCA80,PQ,10
+enteroglial cell,111.492744,0.062944,79.723633,PCA80,PQ,10
+male germ cell,312.341766,0.124828,,PCA80,PQ,20
+spermatocyte,366.930573,0.021886,,PCA80,PQ,20
+spermatid,214.856842,0.010809,,PCA80,PQ,20
+spermatogonium,392.644745,0.110474,,PCA80,PQ,20
+oocyte,202.797714,0.150906,,PCA80,PQ,20
+hematopoietic stem cell,30.724785,0.129540,50.535923,PCA80,PQ,20
+erythroid progenitor cell,61.865105,0.081032,36.699150,PCA80,PQ,20
+common myeloid progenitor,56.546967,0.107976,45.961193,PCA80,PQ,20
+fibroblast,18.968182,0.053674,49.988773,PCA80,PQ,20
+epithelial cell,102.131981,0.048435,100.747795,PCA80,PQ,20
+ciliated epithelial cell,238.491669,0.051687,,PCA80,PQ,20
+duct epithelial cell,33.880665,0.049376,,PCA80,PQ,20
+mesothelial cell,26.448647,0.109494,97.801712,PCA80,PQ,20
+T cell,9.174286,0.070792,17.521008,PCA80,PQ,20
+granulocyte,17.474611,0.056504,,PCA80,PQ,20
+mast cell,29.880007,0.028647,47.077549,PCA80,PQ,20
+mononuclear phagocyte,13.641109,0.037804,,PCA80,PQ,20
+endothelial cell,30.833607,0.046305,56.667526,PCA80,PQ,20
+glial cell,72.704735,0.037228,,PCA80,PQ,20
+microglial cell,23.759811,0.078895,101.513138,PCA80,PQ,20
+mesenchymal stem cell,13.956906,0.040923,46.833664,PCA80,PQ,20
+melanocyte,53.371929,0.106661,,PCA80,PQ,20
+glandular secretory epithelial cell,38.165375,0.115123,,PCA80,PQ,20
+club cell,33.542305,0.040541,96.137062,PCA80,PQ,20
+enteroendocrine cell,293.359772,0.128349,,PCA80,PQ,20
+type B pancreatic cell,705.823059,0.100385,,PCA80,PQ,20
+pancreatic A cell,3334.034424,0.193509,,PCA80,PQ,20
+pancreatic D cell,1415.761353,0.111407,,PCA80,PQ,20
+Leydig cell,254.020752,0.220162,,PCA80,PQ,20
+hepatocyte,45.005852,0.009905,,PCA80,PQ,20
+myoepithelial cell,40.326424,0.101395,,PCA80,PQ,20
+myofibroblast cell,25.156466,0.061705,70.633392,PCA80,PQ,20
+muscle cell,225.354004,0.020650,406.815002,PCA80,PQ,20
+slow muscle cell,445.647430,0.032472,260.349976,PCA80,PQ,20
+fast muscle cell,332.033905,0.036503,252.764481,PCA80,PQ,20
+smooth muscle cell,26.760315,0.039677,50.607201,PCA80,PQ,20
+enterocyte of epithelium of large intestine,29.399401,0.054447,43.202152,PCA80,PQ,20
+taste receptor cell,265.817200,0.106036,,PCA80,PQ,20
+erythrocyte,18.163984,0.024136,12.603804,PCA80,PQ,20
+platelet,293.415527,0.031335,76.267448,PCA80,PQ,20
+macrophage,16.113699,0.045890,44.501690,PCA80,PQ,20
+B cell,5.439065,0.051906,13.752203,PCA80,PQ,20
+stratified squamous epithelial cell,62.459816,0.020402,,PCA80,PQ,20
+eye photoreceptor cell,389.677338,0.018831,163.619537,PCA80,PQ,20
+sebocyte,48.237694,0.075405,,PCA80,PQ,20
+mucus secreting cell,107.873314,0.078138,219.753098,PCA80,PQ,20
+vascular associated smooth muscle cell,24.536884,0.057639,110.329941,PCA80,PQ,20
+tendon cell,13.927712,0.067308,75.141724,PCA80,PQ,20
+Langerhans cell,27.284027,0.100157,,PCA80,PQ,20
+stromal cell,31.670498,0.094442,,PCA80,PQ,20
+theca cell,20.877588,0.047507,,PCA80,PQ,20
+enterochromaffin-like cell,267.775696,0.075011,425.263519,PCA80,PQ,20
+neuron,142.939301,0.033368,,PCA80,PQ,20
+corneal epithelial cell,62.021210,0.032648,77.349899,PCA80,PQ,20
+monocyte,19.674494,0.054429,19.957037,PCA80,PQ,20
+acinar cell,83.149620,0.030433,81.681877,PCA80,PQ,20
+natural killer cell,16.801905,0.040389,28.109617,PCA80,PQ,20
+"CD4-positive, alpha-beta T cell",4.818758,0.059279,13.545270,PCA80,PQ,20
+"CD8-positive, alpha-beta T cell",8.923587,0.054004,21.350859,PCA80,PQ,20
+hepatic stellate cell,76.380348,0.059518,,PCA80,PQ,20
+Mueller cell,913.317566,0.069098,888.612183,PCA80,PQ,20
+basal cell,27.322960,0.048238,92.621956,PCA80,PQ,20
+pericyte,49.162560,0.036480,73.139503,PCA80,PQ,20
+radial glial cell,29.518988,0.069147,86.491928,PCA80,PQ,20
+leukocyte,34.744751,0.066891,,PCA80,PQ,20
+retina horizontal cell,544.037842,0.036942,863.161316,PCA80,PQ,20
+retinal bipolar neuron,513.922424,0.150207,1146.205811,PCA80,PQ,20
+myeloid leukocyte,23.449594,0.065909,29.264410,PCA80,PQ,20
+basophil,30.746864,0.023535,70.473564,PCA80,PQ,20
+neutrophil,12.356019,0.031835,36.121037,PCA80,PQ,20
+myeloid dendritic cell,31.584080,0.074436,24.132044,PCA80,PQ,20
+plasmacytoid dendritic cell,24.936329,0.092876,48.970528,PCA80,PQ,20
+plasma cell,41.715359,0.043144,70.344940,PCA80,PQ,20
+gamma-delta T cell,7.294237,0.072449,13.827370,PCA80,PQ,20
+"CD4-positive, alpha-beta thymocyte",3.754659,0.046490,14.214500,PCA80,PQ,20
+"CD8-positive, alpha-beta thymocyte",6.564441,0.082052,18.037312,PCA80,PQ,20
+mature NK T cell,12.863751,0.057181,25.500242,PCA80,PQ,20
+regulatory T cell,6.566455,0.055875,15.611047,PCA80,PQ,20
+vestibular dark cell,28.178749,0.135591,,PCA80,PQ,20
+classical monocyte,8.596189,0.046653,19.393105,PCA80,PQ,20
+tissue-resident macrophage,27.594597,0.064999,,PCA80,PQ,20
+non-classical monocyte,8.232037,0.076839,33.599754,PCA80,PQ,20
+thymocyte,9.891093,0.081608,27.138447,PCA80,PQ,20
+"naive thymus-derived CD4-positive, alpha-beta T cell",3.959600,0.052025,9.215503,PCA80,PQ,20
+"activated CD4-positive, alpha-beta T cell",12.117931,0.069069,18.619022,PCA80,PQ,20
+"naive thymus-derived CD8-positive, alpha-beta T cell",5.590193,0.046520,14.397818,PCA80,PQ,20
+"activated CD8-positive, alpha-beta T cell",11.340892,0.067831,21.631323,PCA80,PQ,20
+hematopoietic cell,87.939796,0.069195,,PCA80,PQ,20
+innate lymphoid cell,12.717286,0.104309,28.725842,PCA80,PQ,20
+pulmonary alveolar type 1 cell,35.262569,0.030059,81.680481,PCA80,PQ,20
+pulmonary alveolar type 2 cell,26.358156,0.017393,54.747715,PCA80,PQ,20
+pancreatic acinar cell,58.125378,0.014490,,PCA80,PQ,20
+pancreatic ductal cell,85.284058,0.036855,,PCA80,PQ,20
+interstitial cell of Cajal,27.435713,0.093074,,PCA80,PQ,20
+regular atrial cardiac myocyte,35.847317,0.017418,,PCA80,PQ,20
+stromal cell of ovary,8.734925,0.045237,,PCA80,PQ,20
+endothelial cell of lymphatic vessel,47.300533,0.052072,93.405098,PCA80,PQ,20
+endothelial cell of vascular tree,27.343552,0.098385,,PCA80,PQ,20
+capillary endothelial cell,29.610846,0.037929,74.588982,PCA80,PQ,20
+multiciliated columnar cell of tracheobronchial tree,158.515686,0.025697,291.250702,PCA80,PQ,20
+epithelial cell of uterus,61.856438,0.069095,,PCA80,PQ,20
+pancreatic PP cell,247.783340,0.141893,,PCA80,PQ,20
+type L enteroendocrine cell,331.985138,0.047860,374.037994,PCA80,PQ,20
+supporting cell of vestibular epithelium,47.979099,0.117616,,PCA80,PQ,20
+connective tissue cell,33.210052,0.054494,44.361588,PCA80,PQ,20
+luminal epithelial cell of mammary gland,26.289217,0.069372,,PCA80,PQ,20
+luminal cell of prostate epithelium,33.887531,0.031815,,PCA80,PQ,20
+basal cell of prostate epithelium,24.148073,0.071381,,PCA80,PQ,20
+keratocyte,36.628590,0.068961,107.877533,PCA80,PQ,20
+medullary thymic epithelial cell,39.635021,0.094333,169.770676,PCA80,PQ,20
+myometrial cell,20.837191,0.061225,,PCA80,PQ,20
+respiratory tract goblet cell,107.010483,0.074224,153.058365,PCA80,PQ,20
+intermediate monocyte,12.553110,0.055441,43.540848,PCA80,PQ,20
+pancreatic stellate cell,39.602894,0.054876,,PCA80,PQ,20
+peritubular myoid cell,298.177185,0.127311,,PCA80,PQ,20
+adventitial cell,28.330206,0.069741,68.004829,PCA80,PQ,20
+intrahepatic cholangiocyte,111.764183,0.067532,,PCA80,PQ,20
+vein endothelial cell,21.341452,0.031131,62.673134,PCA80,PQ,20
+fibroblast of cardiac tissue,37.491215,0.058464,103.376419,PCA80,PQ,20
+mesenchymal stem cell of adipose tissue,12.338417,0.057553,39.173790,PCA80,PQ,20
+Schwann cell,141.320221,0.084645,119.607773,PCA80,PQ,20
+retinal blood vessel endothelial cell,36.251896,0.055117,115.142120,PCA80,PQ,20
+retinal pigment epithelial cell,737.121460,0.036978,,PCA80,PQ,20
+bronchial smooth muscle cell,21.388020,0.081830,142.889496,PCA80,PQ,20
+acinar cell of salivary gland,53.731815,0.023164,,PCA80,PQ,20
+tongue muscle cell,50.734520,0.062696,,PCA80,PQ,20
+ionocyte,45.202194,0.085764,,PCA80,PQ,20
+hematopoietic precursor cell,55.556107,0.062732,44.162399,PCA80,PQ,20
+skeletal muscle satellite stem cell,36.450352,0.048017,71.627083,PCA80,PQ,20
+mural cell,33.342033,0.046898,,PCA80,PQ,20
+salivary gland cell,65.150543,0.068075,,PCA80,PQ,20
+enteroendocrine cell of small intestine,535.843018,0.085855,365.925415,PCA80,PQ,20
+paneth cell of colon,53.862659,0.055305,,PCA80,PQ,20
+transit amplifying cell of colon,47.068089,0.083027,87.720932,PCA80,PQ,20
+transit amplifying cell of small intestine,17.779564,0.070347,41.142700,PCA80,PQ,20
+intestinal crypt stem cell of small intestine,31.019962,0.054549,79.151482,PCA80,PQ,20
+colon macrophage,15.123496,0.048053,18.961090,PCA80,PQ,20
+tuft cell of colon,212.713242,0.074241,156.031815,PCA80,PQ,20
+intestinal crypt stem cell of colon,30.425882,0.067341,39.124123,PCA80,PQ,20
+myo-medullary thymic epithelial cell,33.705845,0.163413,310.801331,PCA80,PQ,20
+neuro-medullary thymic epithelial cell,552.638733,0.100588,637.675049,PCA80,PQ,20
+thymic fibroblast type 1,15.712317,0.050655,54.581192,PCA80,PQ,20
+thymic fibroblast type 2,16.328945,0.045762,42.904461,PCA80,PQ,20
+progenitor cell of mammary luminal epithelium,30.454323,0.037048,,PCA80,PQ,20
+cardiac endothelial cell,30.878046,0.036393,65.372116,PCA80,PQ,20
+pulmonary ionocyte,25.885363,0.110909,162.168335,PCA80,PQ,20
+blood vessel smooth muscle cell,16.035097,0.046231,,PCA80,PQ,20
+intestinal tuft cell,289.151215,0.038119,130.869629,PCA80,PQ,20
+lung multiciliated epithelial cell,171.538895,0.030304,161.659195,PCA80,PQ,20
+large intestine goblet cell,50.881531,0.049089,68.315521,PCA80,PQ,20
+tracheal goblet cell,108.799759,0.094474,102.278152,PCA80,PQ,20
+serous cell of epithelium of trachea,58.585835,0.096769,153.531677,PCA80,PQ,20
+serous cell of epithelium of bronchus,66.459808,0.068145,173.747101,PCA80,PQ,20
+enterocyte of epithelium proper of small intestine,15.037811,0.048673,,PCA80,PQ,20
+enterocyte of epithelium proper of duodenum,18.119484,0.013520,37.883766,PCA80,PQ,20
+enterocyte of epithelium proper of ileum,22.767048,0.014287,,PCA80,PQ,20
+paneth cell of epithelium of small intestine,19.959780,0.016118,79.442741,PCA80,PQ,20
+endothelial cell of arteriole,32.024944,0.058385,,PCA80,PQ,20
+endothelial cell of artery,27.938026,0.044331,71.749596,PCA80,PQ,20
+endothelial cell of venule,26.278135,0.048653,70.432716,PCA80,PQ,20
+conjunctival epithelial cell,54.260288,0.062521,116.657684,PCA80,PQ,20
+small intestine goblet cell,68.333496,0.028841,141.521149,PCA80,PQ,20
+bladder urothelial cell,11.558211,0.027214,61.739014,PCA80,PQ,20
+colon endothelial cell,30.070292,0.055970,52.595043,PCA80,PQ,20
+ventricular cardiac muscle cell,48.232185,0.021688,514.850403,PCA80,PQ,20
+ovarian surface epithelial cell,14.973045,0.112369,,PCA80,PQ,20
+fibroblast of breast,26.169617,0.072385,,PCA80,PQ,20
+alveolar adventitial fibroblast,21.140419,0.067862,105.100952,PCA80,PQ,20
+BEST4+ enterocyte,65.739334,0.034024,113.835251,PCA80,PQ,20
+enteroglial cell,75.234535,0.040711,79.723633,PCA80,PQ,20
+male germ cell,247.801956,0.680417,,gene,PQ naive split,10
+spermatocyte,185.797241,0.288447,,gene,PQ naive split,10
+spermatid,138.717438,0.162349,,gene,PQ naive split,10
+spermatogonium,193.178650,0.686975,,gene,PQ naive split,10
+oocyte,122.825493,0.810413,,gene,PQ naive split,10
+hematopoietic stem cell,50.145695,0.457816,59.803555,gene,PQ naive split,10
+erythroid progenitor cell,46.281223,0.396083,41.387875,gene,PQ naive split,10
+common myeloid progenitor,50.065639,0.465443,47.840122,gene,PQ naive split,10
+fibroblast,66.156548,0.325755,110.862556,gene,PQ naive split,10
+epithelial cell,92.973312,0.388631,131.051315,gene,PQ naive split,10
+ciliated epithelial cell,128.355255,0.439734,,gene,PQ naive split,10
+duct epithelial cell,68.777138,0.277106,,gene,PQ naive split,10
+mesothelial cell,87.139328,0.403291,111.667953,gene,PQ naive split,10
+T cell,24.184959,0.366867,44.464043,gene,PQ naive split,10
+granulocyte,58.885254,0.364999,,gene,PQ naive split,10
+mast cell,50.141888,0.340345,83.789444,gene,PQ naive split,10
+mononuclear phagocyte,46.159092,0.262052,,gene,PQ naive split,10
+endothelial cell,81.815666,0.368792,107.976425,gene,PQ naive split,10
+glial cell,104.165749,0.402037,,gene,PQ naive split,10
+microglial cell,52.791378,0.369167,97.675972,gene,PQ naive split,10
+mesenchymal stem cell,57.769543,0.298756,110.573097,gene,PQ naive split,10
+melanocyte,85.778526,0.571058,,gene,PQ naive split,10
+glandular secretory epithelial cell,79.577766,0.570438,,gene,PQ naive split,10
+club cell,77.532959,0.345192,126.156151,gene,PQ naive split,10
+enteroendocrine cell,171.009644,0.618853,,gene,PQ naive split,10
+type B pancreatic cell,143.315933,0.496047,,gene,PQ naive split,10
+pancreatic A cell,272.443024,0.763486,,gene,PQ naive split,10
+pancreatic D cell,175.160828,0.548652,,gene,PQ naive split,10
+Leydig cell,240.791290,0.643754,,gene,PQ naive split,10
+hepatocyte,72.641899,0.154113,,gene,PQ naive split,10
+myoepithelial cell,108.606216,0.430833,,gene,PQ naive split,10
+myofibroblast cell,83.901352,0.406260,153.289337,gene,PQ naive split,10
+muscle cell,140.901062,0.280443,181.419647,gene,PQ naive split,10
+slow muscle cell,268.484467,0.446146,165.475525,gene,PQ naive split,10
+fast muscle cell,201.563431,0.397407,191.331299,gene,PQ naive split,10
+smooth muscle cell,75.395103,0.306958,102.219635,gene,PQ naive split,10
+enterocyte of epithelium of large intestine,51.951717,0.292373,71.734871,gene,PQ naive split,10
+taste receptor cell,209.092667,0.546540,,gene,PQ naive split,10
+erythrocyte,18.070492,0.091491,18.502607,gene,PQ naive split,10
+platelet,95.459038,0.311151,78.275711,gene,PQ naive split,10
+macrophage,46.772556,0.277579,79.975830,gene,PQ naive split,10
+B cell,20.618820,0.289865,37.061680,gene,PQ naive split,10
+stratified squamous epithelial cell,70.080841,0.173049,,gene,PQ naive split,10
+eye photoreceptor cell,108.868736,0.227548,102.029953,gene,PQ naive split,10
+sebocyte,104.518623,0.468695,,gene,PQ naive split,10
+mucus secreting cell,102.121582,0.396358,179.813492,gene,PQ naive split,10
+vascular associated smooth muscle cell,82.958916,0.385225,155.663071,gene,PQ naive split,10
+tendon cell,88.061310,0.446884,156.742920,gene,PQ naive split,10
+Langerhans cell,46.578598,0.388945,,gene,PQ naive split,10
+stromal cell,84.029900,0.363318,,gene,PQ naive split,10
+theca cell,50.117001,0.342041,,gene,PQ naive split,10
+enterochromaffin-like cell,139.628647,0.594018,214.024612,gene,PQ naive split,10
+neuron,139.096542,0.370968,,gene,PQ naive split,10
+corneal epithelial cell,67.698357,0.268997,92.085930,gene,PQ naive split,10
+monocyte,39.966896,0.243707,52.475189,gene,PQ naive split,10
+acinar cell,54.389198,0.145661,90.771294,gene,PQ naive split,10
+natural killer cell,35.628342,0.279705,65.635971,gene,PQ naive split,10
+"CD4-positive, alpha-beta T cell",18.832293,0.342810,37.488522,gene,PQ naive split,10
+"CD8-positive, alpha-beta T cell",28.150726,0.340108,53.654591,gene,PQ naive split,10
+hepatic stellate cell,149.093994,0.440064,,gene,PQ naive split,10
+Mueller cell,200.612335,0.487405,241.636658,gene,PQ naive split,10
+basal cell,59.986485,0.302139,123.540665,gene,PQ naive split,10
+pericyte,86.625526,0.332568,136.034088,gene,PQ naive split,10
+radial glial cell,89.314194,0.473265,116.375412,gene,PQ naive split,10
+leukocyte,65.325806,0.351066,,gene,PQ naive split,10
+retina horizontal cell,130.721191,0.338542,223.751175,gene,PQ naive split,10
+retinal bipolar neuron,296.999451,0.668947,245.559204,gene,PQ naive split,10
+myeloid leukocyte,55.563183,0.334858,67.260124,gene,PQ naive split,10
+basophil,51.890327,0.309675,102.697418,gene,PQ naive split,10
+neutrophil,42.156906,0.218234,86.674728,gene,PQ naive split,10
+myeloid dendritic cell,50.341801,0.347749,45.960869,gene,PQ naive split,10
+plasmacytoid dendritic cell,58.380196,0.423495,55.154724,gene,PQ naive split,10
+plasma cell,51.733009,0.223696,76.541260,gene,PQ naive split,10
+gamma-delta T cell,23.421227,0.285464,44.056679,gene,PQ naive split,10
+"CD4-positive, alpha-beta thymocyte",15.706055,0.399096,46.287842,gene,PQ naive split,10
+"CD8-positive, alpha-beta thymocyte",30.889221,0.449921,50.959282,gene,PQ naive split,10
+mature NK T cell,35.876869,0.332908,62.303288,gene,PQ naive split,10
+regulatory T cell,21.949745,0.332552,39.611843,gene,PQ naive split,10
+vestibular dark cell,96.729591,0.637652,,gene,PQ naive split,10
+classical monocyte,22.855440,0.163936,47.241631,gene,PQ naive split,10
+tissue-resident macrophage,79.655136,0.321178,,gene,PQ naive split,10
+non-classical monocyte,28.901306,0.305854,61.108707,gene,PQ naive split,10
+thymocyte,32.291336,0.463784,61.538223,gene,PQ naive split,10
+"naive thymus-derived CD4-positive, alpha-beta T cell",16.361710,0.346082,28.824883,gene,PQ naive split,10
+"activated CD4-positive, alpha-beta T cell",34.699326,0.365739,51.667248,gene,PQ naive split,10
+"naive thymus-derived CD8-positive, alpha-beta T cell",20.370605,0.327567,45.134388,gene,PQ naive split,10
+"activated CD8-positive, alpha-beta T cell",37.248322,0.407882,51.746670,gene,PQ naive split,10
+hematopoietic cell,108.371239,0.528545,,gene,PQ naive split,10
+innate lymphoid cell,43.014500,0.436228,64.929131,gene,PQ naive split,10
+pulmonary alveolar type 1 cell,58.706043,0.269358,122.911499,gene,PQ naive split,10
+pulmonary alveolar type 2 cell,54.211601,0.194135,83.741379,gene,PQ naive split,10
+pancreatic acinar cell,51.976200,0.089945,,gene,PQ naive split,10
+pancreatic ductal cell,89.483620,0.270181,,gene,PQ naive split,10
+interstitial cell of Cajal,131.389343,0.460777,,gene,PQ naive split,10
+regular atrial cardiac myocyte,66.615898,0.229056,,gene,PQ naive split,10
+stromal cell of ovary,39.897026,0.367810,,gene,PQ naive split,10
+endothelial cell of lymphatic vessel,90.066010,0.412753,141.819000,gene,PQ naive split,10
+endothelial cell of vascular tree,120.388916,0.541312,,gene,PQ naive split,10
+capillary endothelial cell,81.146988,0.339049,148.403076,gene,PQ naive split,10
+multiciliated columnar cell of tracheobronchial tree,101.113693,0.266187,172.909225,gene,PQ naive split,10
+epithelial cell of uterus,80.804260,0.530085,,gene,PQ naive split,10
+pancreatic PP cell,172.735931,0.683158,,gene,PQ naive split,10
+type L enteroendocrine cell,191.430618,0.732820,188.328278,gene,PQ naive split,10
+supporting cell of vestibular epithelium,112.652245,0.654181,,gene,PQ naive split,10
+connective tissue cell,102.211067,0.351919,113.638451,gene,PQ naive split,10
+luminal epithelial cell of mammary gland,57.874512,0.364559,,gene,PQ naive split,10
+luminal cell of prostate epithelium,46.003857,0.211725,,gene,PQ naive split,10
+basal cell of prostate epithelium,58.343006,0.343521,,gene,PQ naive split,10
+keratocyte,107.893028,0.444332,138.750427,gene,PQ naive split,10
+medullary thymic epithelial cell,141.586349,0.576858,183.796982,gene,PQ naive split,10
+myometrial cell,77.887039,0.409944,,gene,PQ naive split,10
+respiratory tract goblet cell,83.965622,0.336620,143.675613,gene,PQ naive split,10
+intermediate monocyte,35.151222,0.244376,73.341293,gene,PQ naive split,10
+pancreatic stellate cell,123.123177,0.431769,,gene,PQ naive split,10
+peritubular myoid cell,285.240417,0.657700,,gene,PQ naive split,10
+adventitial cell,84.431602,0.313536,131.788956,gene,PQ naive split,10
+intrahepatic cholangiocyte,125.376175,0.384741,,gene,PQ naive split,10
+vein endothelial cell,66.582817,0.308960,109.215332,gene,PQ naive split,10
+fibroblast of cardiac tissue,101.083710,0.384415,146.850357,gene,PQ naive split,10
+mesenchymal stem cell of adipose tissue,63.099388,0.335856,112.955444,gene,PQ naive split,10
+Schwann cell,120.346397,0.584650,104.550705,gene,PQ naive split,10
+retinal blood vessel endothelial cell,86.387863,0.409485,119.386925,gene,PQ naive split,10
+retinal pigment epithelial cell,177.970062,0.550937,,gene,PQ naive split,10
+bronchial smooth muscle cell,83.965614,0.400026,162.884064,gene,PQ naive split,10
+acinar cell of salivary gland,54.704441,0.146477,,gene,PQ naive split,10
+tongue muscle cell,101.080162,0.511663,,gene,PQ naive split,10
+ionocyte,108.050835,0.485211,,gene,PQ naive split,10
+hematopoietic precursor cell,51.845985,0.315925,60.063400,gene,PQ naive split,10
+skeletal muscle satellite stem cell,61.772011,0.415926,107.114891,gene,PQ naive split,10
+mural cell,106.589249,0.412132,,gene,PQ naive split,10
+salivary gland cell,90.813843,0.343162,,gene,PQ naive split,10
+enteroendocrine cell of small intestine,194.611908,0.555773,198.676620,gene,PQ naive split,10
+paneth cell of colon,67.380463,0.379949,,gene,PQ naive split,10
+transit amplifying cell of colon,69.455963,0.404776,73.065445,gene,PQ naive split,10
+transit amplifying cell of small intestine,50.003407,0.384077,83.405060,gene,PQ naive split,10
+intestinal crypt stem cell of small intestine,63.919678,0.355466,97.283768,gene,PQ naive split,10
+colon macrophage,51.304256,0.309428,51.630501,gene,PQ naive split,10
+tuft cell of colon,113.856293,0.617910,126.088974,gene,PQ naive split,10
+intestinal crypt stem cell of colon,62.559265,0.352551,65.464180,gene,PQ naive split,10
+myo-medullary thymic epithelial cell,100.897400,0.495759,237.549057,gene,PQ naive split,10
+neuro-medullary thymic epithelial cell,274.994232,0.534070,321.763458,gene,PQ naive split,10
+thymic fibroblast type 1,70.513489,0.323188,126.969345,gene,PQ naive split,10
+thymic fibroblast type 2,60.174927,0.284387,104.763115,gene,PQ naive split,10
+progenitor cell of mammary luminal epithelium,65.374550,0.215165,,gene,PQ naive split,10
+cardiac endothelial cell,83.119865,0.320324,117.224541,gene,PQ naive split,10
+pulmonary ionocyte,101.195061,0.589835,146.892670,gene,PQ naive split,10
+blood vessel smooth muscle cell,58.857540,0.340634,,gene,PQ naive split,10
+intestinal tuft cell,128.937195,0.616117,124.258202,gene,PQ naive split,10
+lung multiciliated epithelial cell,90.240387,0.250592,132.177063,gene,PQ naive split,10
+large intestine goblet cell,80.881676,0.375484,99.816628,gene,PQ naive split,10
+tracheal goblet cell,151.690491,0.387258,132.366531,gene,PQ naive split,10
+serous cell of epithelium of trachea,78.051262,0.497775,162.963364,gene,PQ naive split,10
+serous cell of epithelium of bronchus,132.966110,0.342807,172.360916,gene,PQ naive split,10
+enterocyte of epithelium proper of small intestine,54.492832,0.354514,,gene,PQ naive split,10
+enterocyte of epithelium proper of duodenum,50.568260,0.173882,83.229713,gene,PQ naive split,10
+enterocyte of epithelium proper of ileum,57.076427,0.180308,,gene,PQ naive split,10
+paneth cell of epithelium of small intestine,52.820744,0.177147,94.707314,gene,PQ naive split,10
+endothelial cell of arteriole,91.682220,0.401685,,gene,PQ naive split,10
+endothelial cell of artery,88.796921,0.375512,132.503326,gene,PQ naive split,10
+endothelial cell of venule,76.716362,0.363215,122.843300,gene,PQ naive split,10
+conjunctival epithelial cell,90.024208,0.384567,113.629959,gene,PQ naive split,10
+small intestine goblet cell,73.968315,0.273333,116.971779,gene,PQ naive split,10
+bladder urothelial cell,39.228287,0.255924,112.842308,gene,PQ naive split,10
+colon endothelial cell,90.738205,0.413097,105.196228,gene,PQ naive split,10
+ventricular cardiac muscle cell,84.999840,0.274987,264.207550,gene,PQ naive split,10
+ovarian surface epithelial cell,63.465675,0.485893,,gene,PQ naive split,10
+fibroblast of breast,81.222809,0.403564,,gene,PQ naive split,10
+alveolar adventitial fibroblast,108.546722,0.465165,177.469406,gene,PQ naive split,10
+BEST4+ enterocyte,85.485802,0.332383,112.404854,gene,PQ naive split,10
+enteroglial cell,114.544273,0.420196,148.663208,gene,PQ naive split,10
+male germ cell,210.969330,0.573694,,gene,PQ naive split,20
+spermatocyte,170.091751,0.263360,,gene,PQ naive split,20
+spermatid,132.049393,0.154502,,gene,PQ naive split,20
+spermatogonium,156.813187,0.553530,,gene,PQ naive split,20
+oocyte,104.616814,0.692455,,gene,PQ naive split,20
+hematopoietic stem cell,40.324848,0.361960,59.803555,gene,PQ naive split,20
+erythroid progenitor cell,32.984657,0.273968,41.387875,gene,PQ naive split,20
+common myeloid progenitor,36.352276,0.337682,47.840122,gene,PQ naive split,20
+fibroblast,49.426338,0.242266,110.862556,gene,PQ naive split,20
+epithelial cell,69.246376,0.289794,131.051315,gene,PQ naive split,20
+ciliated epithelial cell,105.993538,0.361055,,gene,PQ naive split,20
+duct epithelial cell,54.650196,0.220218,,gene,PQ naive split,20
+mesothelial cell,65.444305,0.303205,111.667953,gene,PQ naive split,20
+T cell,15.916269,0.225298,44.464043,gene,PQ naive split,20
+granulocyte,42.359802,0.257823,,gene,PQ naive split,20
+mast cell,35.268574,0.234143,83.789444,gene,PQ naive split,20
+mononuclear phagocyte,32.073318,0.181001,,gene,PQ naive split,20
+endothelial cell,61.661907,0.275262,107.976425,gene,PQ naive split,20
+glial cell,83.651512,0.322041,,gene,PQ naive split,20
+microglial cell,38.778618,0.266451,97.675972,gene,PQ naive split,20
+mesenchymal stem cell,45.594311,0.234999,110.573097,gene,PQ naive split,20
+melanocyte,58.771217,0.387863,,gene,PQ naive split,20
+glandular secretory epithelial cell,63.343189,0.450334,,gene,PQ naive split,20
+club cell,61.354141,0.272501,126.156151,gene,PQ naive split,20
+enteroendocrine cell,147.408813,0.527909,,gene,PQ naive split,20
+type B pancreatic cell,129.175171,0.440410,,gene,PQ naive split,20
+pancreatic A cell,226.034836,0.632140,,gene,PQ naive split,20
+pancreatic D cell,146.345078,0.458853,,gene,PQ naive split,20
+Leydig cell,181.487961,0.484444,,gene,PQ naive split,20
+hepatocyte,66.309731,0.140158,,gene,PQ naive split,20
+myoepithelial cell,86.895088,0.338520,,gene,PQ naive split,20
+myofibroblast cell,66.495781,0.321027,153.289337,gene,PQ naive split,20
+muscle cell,87.947777,0.174918,181.419647,gene,PQ naive split,20
+slow muscle cell,169.294617,0.282841,165.475525,gene,PQ naive split,20
+fast muscle cell,143.190979,0.287472,191.331299,gene,PQ naive split,20
+smooth muscle cell,58.673431,0.235808,102.219635,gene,PQ naive split,20
+enterocyte of epithelium of large intestine,38.969414,0.220123,71.734871,gene,PQ naive split,20
+taste receptor cell,190.284668,0.494001,,gene,PQ naive split,20
+erythrocyte,14.025229,0.069046,18.502607,gene,PQ naive split,20
+platelet,69.366394,0.219227,78.275711,gene,PQ naive split,20
+macrophage,33.548660,0.195700,79.975830,gene,PQ naive split,20
+B cell,13.417562,0.186963,37.061680,gene,PQ naive split,20
+stratified squamous epithelial cell,57.041199,0.139777,,gene,PQ naive split,20
+eye photoreceptor cell,91.200211,0.188807,102.029953,gene,PQ naive split,20
+sebocyte,88.541786,0.388099,,gene,PQ naive split,20
+mucus secreting cell,76.642067,0.296977,179.813492,gene,PQ naive split,20
+vascular associated smooth muscle cell,60.730652,0.280694,155.663071,gene,PQ naive split,20
+tendon cell,60.729984,0.305617,156.742920,gene,PQ naive split,20
+Langerhans cell,31.599451,0.262831,,gene,PQ naive split,20
+stromal cell,66.993881,0.287274,,gene,PQ naive split,20
+theca cell,39.781937,0.268068,,gene,PQ naive split,20
+enterochromaffin-like cell,117.234497,0.496502,214.024612,gene,PQ naive split,20
+neuron,119.239380,0.317530,,gene,PQ naive split,20
+corneal epithelial cell,55.388664,0.218540,92.085930,gene,PQ naive split,20
+monocyte,28.482550,0.168356,52.475189,gene,PQ naive split,20
+acinar cell,43.064865,0.114998,90.771294,gene,PQ naive split,20
+natural killer cell,24.351227,0.187916,65.635971,gene,PQ naive split,20
+"CD4-positive, alpha-beta T cell",11.682966,0.206903,37.488522,gene,PQ naive split,20
+"CD8-positive, alpha-beta T cell",18.409798,0.213497,53.654591,gene,PQ naive split,20
+hepatic stellate cell,117.064407,0.344239,,gene,PQ naive split,20
+Mueller cell,165.841660,0.400938,241.636658,gene,PQ naive split,20
+basal cell,47.046783,0.235265,123.540665,gene,PQ naive split,20
+pericyte,70.557915,0.268633,136.034088,gene,PQ naive split,20
+radial glial cell,58.193581,0.310034,116.375412,gene,PQ naive split,20
+leukocyte,51.463867,0.276594,,gene,PQ naive split,20
+retina horizontal cell,106.172562,0.266279,223.751175,gene,PQ naive split,20
+retinal bipolar neuron,264.739136,0.593877,245.559204,gene,PQ naive split,20
+myeloid leukocyte,38.483028,0.228462,67.260124,gene,PQ naive split,20
+basophil,39.162579,0.233503,102.697418,gene,PQ naive split,20
+neutrophil,28.110813,0.142803,86.674728,gene,PQ naive split,20
+myeloid dendritic cell,37.498306,0.244329,45.960869,gene,PQ naive split,20
+plasmacytoid dendritic cell,41.356781,0.297460,55.154724,gene,PQ naive split,20
+plasma cell,39.736988,0.169890,76.541260,gene,PQ naive split,20
+gamma-delta T cell,15.585308,0.188728,44.056679,gene,PQ naive split,20
+"CD4-positive, alpha-beta thymocyte",9.168430,0.233660,46.287842,gene,PQ naive split,20
+"CD8-positive, alpha-beta thymocyte",18.132168,0.263054,50.959282,gene,PQ naive split,20
+mature NK T cell,24.739157,0.226090,62.303288,gene,PQ naive split,20
+regulatory T cell,13.941441,0.206939,39.611843,gene,PQ naive split,20
+vestibular dark cell,70.364578,0.461930,,gene,PQ naive split,20
+classical monocyte,15.796071,0.112238,47.241631,gene,PQ naive split,20
+tissue-resident macrophage,62.667351,0.251668,,gene,PQ naive split,20
+non-classical monocyte,19.779768,0.205573,61.108707,gene,PQ naive split,20
+thymocyte,20.840235,0.287633,61.538223,gene,PQ naive split,20
+"naive thymus-derived CD4-positive, alpha-beta T cell",10.083969,0.211397,28.824883,gene,PQ naive split,20
+"activated CD4-positive, alpha-beta T cell",24.321732,0.246662,51.667248,gene,PQ naive split,20
+"naive thymus-derived CD8-positive, alpha-beta T cell",13.226087,0.211711,45.134388,gene,PQ naive split,20
+"activated CD8-positive, alpha-beta T cell",26.594879,0.287574,51.746670,gene,PQ naive split,20
+hematopoietic cell,80.900139,0.389386,,gene,PQ naive split,20
+innate lymphoid cell,28.745096,0.289071,64.929131,gene,PQ naive split,20
+pulmonary alveolar type 1 cell,49.353127,0.224938,122.911499,gene,PQ naive split,20
+pulmonary alveolar type 2 cell,44.350292,0.158101,83.741379,gene,PQ naive split,20
+pancreatic acinar cell,46.374413,0.080808,,gene,PQ naive split,20
+pancreatic ductal cell,81.553040,0.248629,,gene,PQ naive split,20
+interstitial cell of Cajal,92.139137,0.322452,,gene,PQ naive split,20
+regular atrial cardiac myocyte,55.958477,0.190308,,gene,PQ naive split,20
+stromal cell of ovary,29.547216,0.269430,,gene,PQ naive split,20
+endothelial cell of lymphatic vessel,67.751419,0.309220,141.819000,gene,PQ naive split,20
+endothelial cell of vascular tree,90.346260,0.401816,,gene,PQ naive split,20
+capillary endothelial cell,61.124531,0.254091,148.403076,gene,PQ naive split,20
+multiciliated columnar cell of tracheobronchial tree,86.344948,0.226678,172.909225,gene,PQ naive split,20
+epithelial cell of uterus,60.712395,0.396878,,gene,PQ naive split,20
+pancreatic PP cell,142.637314,0.564988,,gene,PQ naive split,20
+type L enteroendocrine cell,161.770996,0.619349,188.328278,gene,PQ naive split,20
+supporting cell of vestibular epithelium,80.364532,0.462005,,gene,PQ naive split,20
+connective tissue cell,77.649559,0.265456,113.638451,gene,PQ naive split,20
+luminal epithelial cell of mammary gland,43.354702,0.269434,,gene,PQ naive split,20
+luminal cell of prostate epithelium,35.240826,0.160805,,gene,PQ naive split,20
+basal cell of prostate epithelium,46.044323,0.269223,,gene,PQ naive split,20
+keratocyte,82.899452,0.340457,138.750427,gene,PQ naive split,20
+medullary thymic epithelial cell,109.154419,0.441285,183.796982,gene,PQ naive split,20
+myometrial cell,53.772907,0.281541,,gene,PQ naive split,20
+respiratory tract goblet cell,66.608330,0.263011,143.675613,gene,PQ naive split,20
+intermediate monocyte,24.986876,0.170862,73.341293,gene,PQ naive split,20
+pancreatic stellate cell,94.687996,0.331187,,gene,PQ naive split,20
+peritubular myoid cell,236.545105,0.534598,,gene,PQ naive split,20
+adventitial cell,61.494518,0.227199,131.788956,gene,PQ naive split,20
+intrahepatic cholangiocyte,119.869583,0.368125,,gene,PQ naive split,20
+vein endothelial cell,50.112389,0.232769,109.215332,gene,PQ naive split,20
+fibroblast of cardiac tissue,82.326279,0.310456,146.850357,gene,PQ naive split,20
+mesenchymal stem cell of adipose tissue,46.340919,0.244996,112.955444,gene,PQ naive split,20
+Schwann cell,88.094902,0.420538,104.550705,gene,PQ naive split,20
+retinal blood vessel endothelial cell,64.220406,0.302337,119.386925,gene,PQ naive split,20
+retinal pigment epithelial cell,156.498398,0.481766,,gene,PQ naive split,20
+bronchial smooth muscle cell,60.472404,0.286279,162.884064,gene,PQ naive split,20
+acinar cell of salivary gland,43.684517,0.117606,,gene,PQ naive split,20
+tongue muscle cell,74.018921,0.369808,,gene,PQ naive split,20
+ionocyte,82.872063,0.371874,,gene,PQ naive split,20
+hematopoietic precursor cell,35.774082,0.216137,60.063400,gene,PQ naive split,20
+skeletal muscle satellite stem cell,46.437866,0.309612,107.114891,gene,PQ naive split,20
+mural cell,83.908310,0.322506,,gene,PQ naive split,20
+salivary gland cell,72.482513,0.272388,,gene,PQ naive split,20
+enteroendocrine cell of small intestine,168.884842,0.480075,198.676620,gene,PQ naive split,20
+paneth cell of colon,49.529690,0.278887,,gene,PQ naive split,20
+transit amplifying cell of colon,53.045979,0.307399,73.065445,gene,PQ naive split,20
+transit amplifying cell of small intestine,39.853844,0.303582,83.405060,gene,PQ naive split,20
+intestinal crypt stem cell of small intestine,50.876549,0.279806,97.283768,gene,PQ naive split,20
+colon macrophage,35.671974,0.214639,51.630501,gene,PQ naive split,20
+tuft cell of colon,78.939598,0.427734,126.088974,gene,PQ naive split,20
+intestinal crypt stem cell of colon,47.497437,0.267305,65.464180,gene,PQ naive split,20
+myo-medullary thymic epithelial cell,72.063515,0.354084,237.549057,gene,PQ naive split,20
+neuro-medullary thymic epithelial cell,265.084869,0.499419,321.763458,gene,PQ naive split,20
+thymic fibroblast type 1,51.338688,0.235122,126.969345,gene,PQ naive split,20
+thymic fibroblast type 2,45.397938,0.214128,104.763115,gene,PQ naive split,20
+progenitor cell of mammary luminal epithelium,59.976250,0.196585,,gene,PQ naive split,20
+cardiac endothelial cell,63.709988,0.244741,117.224541,gene,PQ naive split,20
+pulmonary ionocyte,74.321800,0.432313,146.892670,gene,PQ naive split,20
+blood vessel smooth muscle cell,43.525818,0.251135,,gene,PQ naive split,20
+intestinal tuft cell,86.146011,0.408319,124.258202,gene,PQ naive split,20
+lung multiciliated epithelial cell,80.133369,0.222608,132.177063,gene,PQ naive split,20
+large intestine goblet cell,62.632397,0.290196,99.816628,gene,PQ naive split,20
+tracheal goblet cell,109.401535,0.275151,132.366531,gene,PQ naive split,20
+serous cell of epithelium of trachea,57.313354,0.361928,162.963364,gene,PQ naive split,20
+serous cell of epithelium of bronchus,90.116547,0.235254,172.360916,gene,PQ naive split,20
+enterocyte of epithelium proper of small intestine,43.100681,0.280934,,gene,PQ naive split,20
+enterocyte of epithelium proper of duodenum,40.955368,0.140642,83.229713,gene,PQ naive split,20
+enterocyte of epithelium proper of ileum,46.819569,0.147955,,gene,PQ naive split,20
+paneth cell of epithelium of small intestine,44.472092,0.150346,94.707314,gene,PQ naive split,20
+endothelial cell of arteriole,68.052513,0.297086,,gene,PQ naive split,20
+endothelial cell of artery,66.165077,0.279085,132.503326,gene,PQ naive split,20
+endothelial cell of venule,59.027668,0.278498,122.843300,gene,PQ naive split,20
+conjunctival epithelial cell,70.563950,0.298277,113.629959,gene,PQ naive split,20
+small intestine goblet cell,61.622910,0.226163,116.971779,gene,PQ naive split,20
+bladder urothelial cell,30.310497,0.196684,112.842308,gene,PQ naive split,20
+colon endothelial cell,65.658936,0.297888,105.196228,gene,PQ naive split,20
+ventricular cardiac muscle cell,58.162701,0.197222,264.207550,gene,PQ naive split,20
+ovarian surface epithelial cell,44.168804,0.336170,,gene,PQ naive split,20
+fibroblast of breast,60.401184,0.297817,,gene,PQ naive split,20
+alveolar adventitial fibroblast,80.469040,0.344765,177.469406,gene,PQ naive split,20
+BEST4+ enterocyte,70.315353,0.270793,112.404854,gene,PQ naive split,20
+enteroglial cell,88.280289,0.321526,148.663208,gene,PQ naive split,20
+male germ cell,228.172363,0.074189,,PCA80,IVF-PQ,10
+spermatocyte,177.357086,0.011030,,PCA80,IVF-PQ,10
+spermatid,74.412994,0.003901,,PCA80,IVF-PQ,10
+spermatogonium,164.364304,0.050680,,PCA80,IVF-PQ,10
+oocyte,303.791229,0.202844,,PCA80,IVF-PQ,10
+hematopoietic stem cell,24.096508,0.123421,50.535923,PCA80,IVF-PQ,10
+erythroid progenitor cell,28.301003,0.050495,36.699150,PCA80,IVF-PQ,10
+common myeloid progenitor,36.365059,0.087857,45.961193,PCA80,IVF-PQ,10
+fibroblast,15.669827,0.054129,49.988773,PCA80,IVF-PQ,10
+epithelial cell,51.680992,0.030352,100.747795,PCA80,IVF-PQ,10
+ciliated epithelial cell,127.296806,0.025527,,PCA80,IVF-PQ,10
+duct epithelial cell,25.265947,0.037259,,PCA80,IVF-PQ,10
+mesothelial cell,22.998331,0.092868,97.801712,PCA80,IVF-PQ,10
+T cell,8.099257,0.084269,17.521008,PCA80,IVF-PQ,10
+granulocyte,15.089098,0.058448,,PCA80,IVF-PQ,10
+mast cell,17.022211,0.020865,47.077549,PCA80,IVF-PQ,10
+mononuclear phagocyte,10.779123,0.032252,,PCA80,IVF-PQ,10
+endothelial cell,24.133875,0.044630,56.667526,PCA80,IVF-PQ,10
+glial cell,50.926865,0.028016,,PCA80,IVF-PQ,10
+microglial cell,23.971413,0.102665,101.513138,PCA80,IVF-PQ,10
+mesenchymal stem cell,12.479403,0.039532,46.833664,PCA80,IVF-PQ,10
+melanocyte,28.956814,0.078236,,PCA80,IVF-PQ,10
+glandular secretory epithelial cell,36.080196,0.123957,,PCA80,IVF-PQ,10
+club cell,29.662275,0.036192,96.137062,PCA80,IVF-PQ,10
+enteroendocrine cell,271.514252,0.135573,,PCA80,IVF-PQ,10
+type B pancreatic cell,387.253448,0.080589,,PCA80,IVF-PQ,10
+pancreatic A cell,886.687317,0.051232,,PCA80,IVF-PQ,10
+pancreatic D cell,423.888702,0.035926,,PCA80,IVF-PQ,10
+Leydig cell,137.597107,0.124138,,PCA80,IVF-PQ,10
+hepatocyte,19.888405,0.004870,,PCA80,IVF-PQ,10
+myoepithelial cell,39.182159,0.096433,,PCA80,IVF-PQ,10
+myofibroblast cell,19.754227,0.053874,70.633392,PCA80,IVF-PQ,10
+muscle cell,80.331841,0.008224,406.815002,PCA80,IVF-PQ,10
+slow muscle cell,223.471115,0.015823,260.349976,PCA80,IVF-PQ,10
+fast muscle cell,130.068298,0.019383,252.764481,PCA80,IVF-PQ,10
+smooth muscle cell,20.565281,0.033870,50.607201,PCA80,IVF-PQ,10
+enterocyte of epithelium of large intestine,15.473579,0.033858,43.202152,PCA80,IVF-PQ,10
+taste receptor cell,196.145889,0.086843,,PCA80,IVF-PQ,10
+erythrocyte,7.916539,0.012082,12.603804,PCA80,IVF-PQ,10
+platelet,52.765038,0.010617,76.267448,PCA80,IVF-PQ,10
+macrophage,13.542485,0.043419,44.501690,PCA80,IVF-PQ,10
+B cell,5.469104,0.058652,13.752203,PCA80,IVF-PQ,10
+stratified squamous epithelial cell,31.675409,0.013213,,PCA80,IVF-PQ,10
+eye photoreceptor cell,109.047516,0.005647,163.619537,PCA80,IVF-PQ,10
+sebocyte,58.477028,0.101602,,PCA80,IVF-PQ,10
+mucus secreting cell,72.276680,0.062061,219.753098,PCA80,IVF-PQ,10
+vascular associated smooth muscle cell,20.818453,0.052954,110.329941,PCA80,IVF-PQ,10
+tendon cell,22.744425,0.112672,75.141724,PCA80,IVF-PQ,10
+Langerhans cell,19.602360,0.075025,,PCA80,IVF-PQ,10
+stromal cell,21.582779,0.073634,,PCA80,IVF-PQ,10
+theca cell,13.148472,0.037425,,PCA80,IVF-PQ,10
+enterochromaffin-like cell,145.388107,0.042922,425.263519,PCA80,IVF-PQ,10
+neuron,130.748657,0.029716,,PCA80,IVF-PQ,10
+corneal epithelial cell,26.428827,0.014787,77.349899,PCA80,IVF-PQ,10
+monocyte,11.728933,0.050620,19.957037,PCA80,IVF-PQ,10
+acinar cell,28.692953,0.011056,81.681877,PCA80,IVF-PQ,10
+natural killer cell,10.202191,0.029800,28.109617,PCA80,IVF-PQ,10
+"CD4-positive, alpha-beta T cell",5.283398,0.069088,13.545270,PCA80,IVF-PQ,10
+"CD8-positive, alpha-beta T cell",7.879087,0.058452,21.350859,PCA80,IVF-PQ,10
+hepatic stellate cell,89.108719,0.071647,,PCA80,IVF-PQ,10
+Mueller cell,427.469513,0.043089,888.612183,PCA80,IVF-PQ,10
+basal cell,19.033125,0.037645,92.621956,PCA80,IVF-PQ,10
+pericyte,27.989540,0.028523,73.139503,PCA80,IVF-PQ,10
+radial glial cell,37.467621,0.089266,86.491928,PCA80,IVF-PQ,10
+leukocyte,50.184780,0.101076,,PCA80,IVF-PQ,10
+retina horizontal cell,177.844193,0.010116,863.161316,PCA80,IVF-PQ,10
+retinal bipolar neuron,237.918228,0.069036,1146.205811,PCA80,IVF-PQ,10
+myeloid leukocyte,22.183002,0.078136,29.264410,PCA80,IVF-PQ,10
+basophil,17.898676,0.015165,70.473564,PCA80,IVF-PQ,10
+neutrophil,9.064446,0.028249,36.121037,PCA80,IVF-PQ,10
+myeloid dendritic cell,24.101828,0.083609,24.132044,PCA80,IVF-PQ,10
+plasmacytoid dendritic cell,25.739069,0.158379,48.970528,PCA80,IVF-PQ,10
+plasma cell,24.834124,0.036948,70.344940,PCA80,IVF-PQ,10
+gamma-delta T cell,7.154639,0.077615,13.827370,PCA80,IVF-PQ,10
+"CD4-positive, alpha-beta thymocyte",3.888530,0.050010,14.214500,PCA80,IVF-PQ,10
+"CD8-positive, alpha-beta thymocyte",7.958168,0.107423,18.037312,PCA80,IVF-PQ,10
+mature NK T cell,10.919951,0.059781,25.500242,PCA80,IVF-PQ,10
+regulatory T cell,5.951261,0.057333,15.611047,PCA80,IVF-PQ,10
+vestibular dark cell,37.868877,0.234070,,PCA80,IVF-PQ,10
+classical monocyte,5.779835,0.035997,19.393105,PCA80,IVF-PQ,10
+tissue-resident macrophage,23.926723,0.070291,,PCA80,IVF-PQ,10
+non-classical monocyte,8.375860,0.081896,33.599754,PCA80,IVF-PQ,10
+thymocyte,10.188865,0.103600,27.138447,PCA80,IVF-PQ,10
+"naive thymus-derived CD4-positive, alpha-beta T cell",4.431295,0.061584,9.215503,PCA80,IVF-PQ,10
+"activated CD4-positive, alpha-beta T cell",10.783855,0.074981,18.619022,PCA80,IVF-PQ,10
+"naive thymus-derived CD8-positive, alpha-beta T cell",5.540038,0.050795,14.397818,PCA80,IVF-PQ,10
+"activated CD8-positive, alpha-beta T cell",10.170790,0.065746,21.631323,PCA80,IVF-PQ,10
+hematopoietic cell,60.537422,0.055621,,PCA80,IVF-PQ,10
+innate lymphoid cell,14.183918,0.130366,28.725842,PCA80,IVF-PQ,10
+pulmonary alveolar type 1 cell,16.058254,0.014922,81.680481,PCA80,IVF-PQ,10
+pulmonary alveolar type 2 cell,17.338863,0.013061,54.747715,PCA80,IVF-PQ,10
+pancreatic acinar cell,16.950802,0.004078,,PCA80,IVF-PQ,10
+pancreatic ductal cell,29.860811,0.014563,,PCA80,IVF-PQ,10
+interstitial cell of Cajal,41.434570,0.145016,,PCA80,IVF-PQ,10
+regular atrial cardiac myocyte,18.334326,0.010197,,PCA80,IVF-PQ,10
+stromal cell of ovary,8.664873,0.046073,,PCA80,IVF-PQ,10
+endothelial cell of lymphatic vessel,29.905312,0.041825,93.405098,PCA80,IVF-PQ,10
+endothelial cell of vascular tree,36.776432,0.141112,,PCA80,IVF-PQ,10
+capillary endothelial cell,23.012890,0.032924,74.588982,PCA80,IVF-PQ,10
+multiciliated columnar cell of tracheobronchial tree,77.308472,0.013807,291.250702,PCA80,IVF-PQ,10
+epithelial cell of uterus,34.614338,0.053038,,PCA80,IVF-PQ,10
+pancreatic PP cell,199.689896,0.134057,,PCA80,IVF-PQ,10
+type L enteroendocrine cell,134.927460,0.022163,374.037994,PCA80,IVF-PQ,10
+supporting cell of vestibular epithelium,60.166012,0.165910,,PCA80,IVF-PQ,10
+connective tissue cell,41.465382,0.058591,44.361588,PCA80,IVF-PQ,10
+luminal epithelial cell of mammary gland,18.093645,0.053925,,PCA80,IVF-PQ,10
+luminal cell of prostate epithelium,15.170428,0.019490,,PCA80,IVF-PQ,10
+basal cell of prostate epithelium,18.807739,0.058736,,PCA80,IVF-PQ,10
+keratocyte,40.265327,0.093489,107.877533,PCA80,IVF-PQ,10
+medullary thymic epithelial cell,56.964504,0.128057,169.770676,PCA80,IVF-PQ,10
+myometrial cell,15.841450,0.046007,,PCA80,IVF-PQ,10
+respiratory tract goblet cell,49.235966,0.045912,153.058365,PCA80,IVF-PQ,10
+intermediate monocyte,9.828435,0.046935,43.540848,PCA80,IVF-PQ,10
+pancreatic stellate cell,39.905109,0.053801,,PCA80,IVF-PQ,10
+peritubular myoid cell,286.474182,0.102244,,PCA80,IVF-PQ,10
+adventitial cell,28.185032,0.080430,68.004829,PCA80,IVF-PQ,10
+intrahepatic cholangiocyte,54.931992,0.037054,,PCA80,IVF-PQ,10
+vein endothelial cell,19.191904,0.029713,62.673134,PCA80,IVF-PQ,10
+fibroblast of cardiac tissue,28.272213,0.050463,103.376419,PCA80,IVF-PQ,10
+mesenchymal stem cell of adipose tissue,14.357346,0.067011,39.173790,PCA80,IVF-PQ,10
+Schwann cell,50.702045,0.048264,119.607773,PCA80,IVF-PQ,10
+retinal blood vessel endothelial cell,33.289848,0.059188,115.142120,PCA80,IVF-PQ,10
+retinal pigment epithelial cell,134.680084,0.008997,,PCA80,IVF-PQ,10
+bronchial smooth muscle cell,23.829218,0.103431,142.889496,PCA80,IVF-PQ,10
+acinar cell of salivary gland,23.649145,0.014770,,PCA80,IVF-PQ,10
+tongue muscle cell,40.321896,0.058755,,PCA80,IVF-PQ,10
+ionocyte,44.119907,0.092933,,PCA80,IVF-PQ,10
+hematopoietic precursor cell,29.053518,0.047309,44.162399,PCA80,IVF-PQ,10
+skeletal muscle satellite stem cell,17.352640,0.027152,71.627083,PCA80,IVF-PQ,10
+mural cell,33.108803,0.050961,,PCA80,IVF-PQ,10
+salivary gland cell,54.784317,0.065806,,PCA80,IVF-PQ,10
+enteroendocrine cell of small intestine,272.851654,0.059632,365.925415,PCA80,IVF-PQ,10
+paneth cell of colon,28.143776,0.029153,,PCA80,IVF-PQ,10
+transit amplifying cell of colon,36.708588,0.072334,87.720932,PCA80,IVF-PQ,10
+transit amplifying cell of small intestine,19.966549,0.080849,41.142700,PCA80,IVF-PQ,10
+intestinal crypt stem cell of small intestine,23.775879,0.056482,79.151482,PCA80,IVF-PQ,10
+colon macrophage,16.390720,0.055294,18.961090,PCA80,IVF-PQ,10
+tuft cell of colon,40.229664,0.012248,156.031815,PCA80,IVF-PQ,10
+intestinal crypt stem cell of colon,17.424971,0.040000,39.124123,PCA80,IVF-PQ,10
+myo-medullary thymic epithelial cell,59.558563,0.288752,310.801331,PCA80,IVF-PQ,10
+neuro-medullary thymic epithelial cell,244.503403,0.065114,637.675049,PCA80,IVF-PQ,10
+thymic fibroblast type 1,16.683580,0.056011,54.581192,PCA80,IVF-PQ,10
+thymic fibroblast type 2,13.948076,0.042629,42.904461,PCA80,IVF-PQ,10
+progenitor cell of mammary luminal epithelium,17.459778,0.022769,,PCA80,IVF-PQ,10
+cardiac endothelial cell,20.012756,0.026249,65.372116,PCA80,IVF-PQ,10
+pulmonary ionocyte,50.576557,0.228546,162.168335,PCA80,IVF-PQ,10
+blood vessel smooth muscle cell,13.169378,0.041387,,PCA80,IVF-PQ,10
+intestinal tuft cell,48.501831,0.006994,130.869629,PCA80,IVF-PQ,10
+lung multiciliated epithelial cell,79.149437,0.014342,161.659195,PCA80,IVF-PQ,10
+large intestine goblet cell,33.214729,0.036343,68.315521,PCA80,IVF-PQ,10
+tracheal goblet cell,110.001244,0.118449,102.278152,PCA80,IVF-PQ,10
+serous cell of epithelium of trachea,45.093037,0.093675,153.531677,PCA80,IVF-PQ,10
+serous cell of epithelium of bronchus,114.454262,0.117175,173.747101,PCA80,IVF-PQ,10
+enterocyte of epithelium proper of small intestine,14.008838,0.048308,,PCA80,IVF-PQ,10
+enterocyte of epithelium proper of duodenum,12.111217,0.009062,37.883766,PCA80,IVF-PQ,10
+enterocyte of epithelium proper of ileum,16.613255,0.011433,,PCA80,IVF-PQ,10
+paneth cell of epithelium of small intestine,13.149264,0.011649,79.442741,PCA80,IVF-PQ,10
+endothelial cell of arteriole,32.634499,0.064177,,PCA80,IVF-PQ,10
+endothelial cell of artery,26.749489,0.046843,71.749596,PCA80,IVF-PQ,10
+endothelial cell of venule,21.940825,0.041869,70.432716,PCA80,IVF-PQ,10
+conjunctival epithelial cell,38.303410,0.053878,116.657684,PCA80,IVF-PQ,10
+small intestine goblet cell,26.850260,0.013907,141.521149,PCA80,IVF-PQ,10
+bladder urothelial cell,9.374475,0.023312,61.739014,PCA80,IVF-PQ,10
+colon endothelial cell,37.199722,0.077156,52.595043,PCA80,IVF-PQ,10
+ventricular cardiac muscle cell,19.142643,0.015197,514.850403,PCA80,IVF-PQ,10
+ovarian surface epithelial cell,25.473673,0.196871,,PCA80,IVF-PQ,10
+fibroblast of breast,19.080488,0.063217,,PCA80,IVF-PQ,10
+alveolar adventitial fibroblast,26.985203,0.089827,105.100952,PCA80,IVF-PQ,10
+BEST4+ enterocyte,30.099348,0.021145,113.835251,PCA80,IVF-PQ,10
+enteroglial cell,43.644653,0.026947,79.723633,PCA80,IVF-PQ,10
+male germ cell,843.950806,0.281897,,PCA80,IVF centroid only,10
+spermatocyte,978.483826,0.061382,,PCA80,IVF centroid only,10
+spermatid,341.713165,0.017743,,PCA80,IVF centroid only,10
+spermatogonium,745.930176,0.223226,,PCA80,IVF centroid only,10
+oocyte,944.596375,0.661629,,PCA80,IVF centroid only,10
+hematopoietic stem cell,74.799179,0.363223,50.535923,PCA80,IVF centroid only,10
+erythroid progenitor cell,119.831459,0.181280,36.699150,PCA80,IVF centroid only,10
+common myeloid progenitor,137.444290,0.295864,45.961193,PCA80,IVF centroid only,10
+fibroblast,53.851627,0.183548,49.988773,PCA80,IVF centroid only,10
+epithelial cell,178.853928,0.105074,100.747795,PCA80,IVF centroid only,10
+ciliated epithelial cell,647.406067,0.121764,,PCA80,IVF centroid only,10
+duct epithelial cell,89.726074,0.124546,,PCA80,IVF centroid only,10
+mesothelial cell,74.343513,0.295998,97.801712,PCA80,IVF centroid only,10
+T cell,25.586731,0.233174,17.521008,PCA80,IVF centroid only,10
+granulocyte,53.772427,0.203709,,PCA80,IVF centroid only,10
+mast cell,58.735672,0.068813,47.077549,PCA80,IVF centroid only,10
+mononuclear phagocyte,37.463726,0.107503,,PCA80,IVF centroid only,10
+endothelial cell,94.554420,0.169297,56.667526,PCA80,IVF centroid only,10
+glial cell,206.674011,0.122197,,PCA80,IVF centroid only,10
+microglial cell,95.124619,0.372950,101.513138,PCA80,IVF centroid only,10
+mesenchymal stem cell,45.476425,0.142693,46.833664,PCA80,IVF centroid only,10
+melanocyte,104.335083,0.283038,,PCA80,IVF centroid only,10
+glandular secretory epithelial cell,115.137077,0.394199,,PCA80,IVF centroid only,10
+club cell,115.797577,0.136536,96.137062,PCA80,IVF centroid only,10
+enteroendocrine cell,743.513611,0.366905,,PCA80,IVF centroid only,10
+type B pancreatic cell,1210.513062,0.246978,,PCA80,IVF centroid only,10
+pancreatic A cell,3316.365479,0.193171,,PCA80,IVF centroid only,10
+pancreatic D cell,1472.416260,0.118522,,PCA80,IVF centroid only,10
+Leydig cell,488.988861,0.445676,,PCA80,IVF centroid only,10
+hepatocyte,98.674080,0.023398,,PCA80,IVF centroid only,10
+myoepithelial cell,143.113358,0.324902,,PCA80,IVF centroid only,10
+myofibroblast cell,69.118851,0.185348,70.633392,PCA80,IVF centroid only,10
+muscle cell,453.486511,0.047055,406.815002,PCA80,IVF centroid only,10
+slow muscle cell,1147.713379,0.083293,260.349976,PCA80,IVF centroid only,10
+fast muscle cell,651.153625,0.086303,252.764481,PCA80,IVF centroid only,10
+smooth muscle cell,81.348877,0.131221,50.607201,PCA80,IVF centroid only,10
+enterocyte of epithelium of large intestine,62.983879,0.126321,43.202152,PCA80,IVF centroid only,10
+taste receptor cell,568.315735,0.252105,,PCA80,IVF centroid only,10
+erythrocyte,41.978558,0.053877,12.603804,PCA80,IVF centroid only,10
+platelet,284.475067,0.043678,76.267448,PCA80,IVF centroid only,10
+macrophage,51.583359,0.156384,44.501690,PCA80,IVF centroid only,10
+B cell,15.982530,0.161120,13.752203,PCA80,IVF centroid only,10
+stratified squamous epithelial cell,178.651764,0.066168,,PCA80,IVF centroid only,10
+eye photoreceptor cell,706.331787,0.035955,163.619537,PCA80,IVF centroid only,10
+sebocyte,167.671005,0.294497,,PCA80,IVF centroid only,10
+mucus secreting cell,238.024139,0.207649,219.753098,PCA80,IVF centroid only,10
+vascular associated smooth muscle cell,73.789429,0.187833,110.329941,PCA80,IVF centroid only,10
+tendon cell,82.594193,0.405052,75.141724,PCA80,IVF centroid only,10
+Langerhans cell,66.090019,0.244232,,PCA80,IVF centroid only,10
+stromal cell,73.808792,0.251190,,PCA80,IVF centroid only,10
+theca cell,44.634037,0.123775,,PCA80,IVF centroid only,10
+enterochromaffin-like cell,425.781403,0.128843,425.263519,PCA80,IVF centroid only,10
+neuron,634.420227,0.142712,,PCA80,IVF centroid only,10
+corneal epithelial cell,105.443825,0.059153,77.349899,PCA80,IVF centroid only,10
+monocyte,47.569668,0.179236,19.957037,PCA80,IVF centroid only,10
+acinar cell,132.118942,0.046662,81.681877,PCA80,IVF centroid only,10
+natural killer cell,41.810734,0.106693,28.109617,PCA80,IVF centroid only,10
+"CD4-positive, alpha-beta T cell",15.684113,0.190194,13.545270,PCA80,IVF centroid only,10
+"CD8-positive, alpha-beta T cell",25.953945,0.173522,21.350859,PCA80,IVF centroid only,10
+hepatic stellate cell,433.610443,0.360397,,PCA80,IVF centroid only,10
+Mueller cell,2063.385010,0.193859,888.612183,PCA80,IVF centroid only,10
+basal cell,71.804749,0.134832,92.621956,PCA80,IVF centroid only,10
+pericyte,117.678139,0.111872,73.139503,PCA80,IVF centroid only,10
+radial glial cell,130.446503,0.305936,86.491928,PCA80,IVF centroid only,10
+leukocyte,166.644287,0.330589,,PCA80,IVF centroid only,10
+retina horizontal cell,1310.505859,0.076397,863.161316,PCA80,IVF centroid only,10
+retinal bipolar neuron,916.560303,0.238584,1146.205811,PCA80,IVF centroid only,10
+myeloid leukocyte,82.115532,0.277318,29.264410,PCA80,IVF centroid only,10
+basophil,58.811974,0.052821,70.473564,PCA80,IVF centroid only,10
+neutrophil,33.859364,0.094149,36.121037,PCA80,IVF centroid only,10
+myeloid dendritic cell,84.644859,0.296947,24.132044,PCA80,IVF centroid only,10
+plasmacytoid dendritic cell,96.211754,0.481665,48.970528,PCA80,IVF centroid only,10
+plasma cell,119.614517,0.144192,70.344940,PCA80,IVF centroid only,10
+gamma-delta T cell,22.401960,0.220883,13.827370,PCA80,IVF centroid only,10
+"CD4-positive, alpha-beta thymocyte",10.278833,0.124437,14.214500,PCA80,IVF centroid only,10
+"CD8-positive, alpha-beta thymocyte",22.986105,0.302960,18.037312,PCA80,IVF centroid only,10
+mature NK T cell,41.676632,0.194932,25.500242,PCA80,IVF centroid only,10
+regulatory T cell,17.607851,0.159707,15.611047,PCA80,IVF centroid only,10
+vestibular dark cell,116.505272,0.712534,,PCA80,IVF centroid only,10
+classical monocyte,21.730770,0.122337,19.393105,PCA80,IVF centroid only,10
+tissue-resident macrophage,92.648285,0.257725,,PCA80,IVF centroid only,10
+non-classical monocyte,31.099545,0.282227,33.599754,PCA80,IVF centroid only,10
+thymocyte,29.577295,0.303817,27.138447,PCA80,IVF centroid only,10
+"naive thymus-derived CD4-positive, alpha-beta T cell",11.987509,0.161132,9.215503,PCA80,IVF centroid only,10
+"activated CD4-positive, alpha-beta T cell",32.999893,0.218488,18.619022,PCA80,IVF centroid only,10
+"naive thymus-derived CD8-positive, alpha-beta T cell",17.208261,0.147562,14.397818,PCA80,IVF centroid only,10
+"activated CD8-positive, alpha-beta T cell",33.333717,0.208862,21.631323,PCA80,IVF centroid only,10
+hematopoietic cell,279.114624,0.235816,,PCA80,IVF centroid only,10
+innate lymphoid cell,42.842091,0.382979,28.725842,PCA80,IVF centroid only,10
+pulmonary alveolar type 1 cell,63.036278,0.058792,81.680481,PCA80,IVF centroid only,10
+pulmonary alveolar type 2 cell,66.076637,0.049989,54.747715,PCA80,IVF centroid only,10
+pancreatic acinar cell,76.093552,0.018054,,PCA80,IVF centroid only,10
+pancreatic ductal cell,107.560265,0.050807,,PCA80,IVF centroid only,10
+interstitial cell of Cajal,120.925369,0.424763,,PCA80,IVF centroid only,10
+regular atrial cardiac myocyte,72.810699,0.039662,,PCA80,IVF centroid only,10
+stromal cell of ovary,27.017756,0.138384,,PCA80,IVF centroid only,10
+endothelial cell of lymphatic vessel,117.421303,0.158761,93.405098,PCA80,IVF centroid only,10
+endothelial cell of vascular tree,124.357079,0.468264,,PCA80,IVF centroid only,10
+capillary endothelial cell,83.854118,0.119428,74.588982,PCA80,IVF centroid only,10
+multiciliated columnar cell of tracheobronchial tree,329.659851,0.057762,291.250702,PCA80,IVF centroid only,10
+epithelial cell of uterus,112.426392,0.168689,,PCA80,IVF centroid only,10
+pancreatic PP cell,847.668030,0.521630,,PCA80,IVF centroid only,10
+type L enteroendocrine cell,399.286224,0.061378,374.037994,PCA80,IVF centroid only,10
+supporting cell of vestibular epithelium,186.965607,0.510899,,PCA80,IVF centroid only,10
+connective tissue cell,185.857590,0.278572,44.361588,PCA80,IVF centroid only,10
+luminal epithelial cell of mammary gland,57.942436,0.171329,,PCA80,IVF centroid only,10
+luminal cell of prostate epithelium,55.625000,0.064677,,PCA80,IVF centroid only,10
+basal cell of prostate epithelium,61.655247,0.192189,,PCA80,IVF centroid only,10
+keratocyte,146.398300,0.308745,107.877533,PCA80,IVF centroid only,10
+medullary thymic epithelial cell,206.652863,0.439702,169.770676,PCA80,IVF centroid only,10
+myometrial cell,57.077026,0.163149,,PCA80,IVF centroid only,10
+respiratory tract goblet cell,179.967026,0.162481,153.058365,PCA80,IVF centroid only,10
+intermediate monocyte,37.753571,0.164240,43.540848,PCA80,IVF centroid only,10
+pancreatic stellate cell,233.154785,0.301775,,PCA80,IVF centroid only,10
+peritubular myoid cell,1063.009888,0.354760,,PCA80,IVF centroid only,10
+adventitial cell,114.179298,0.312198,68.004829,PCA80,IVF centroid only,10
+intrahepatic cholangiocyte,208.860580,0.143516,,PCA80,IVF centroid only,10
+vein endothelial cell,70.891869,0.108821,62.673134,PCA80,IVF centroid only,10
+fibroblast of cardiac tissue,111.013191,0.195700,103.376419,PCA80,IVF centroid only,10
+mesenchymal stem cell of adipose tissue,50.040943,0.230358,39.173790,PCA80,IVF centroid only,10
+Schwann cell,215.481842,0.182358,119.607773,PCA80,IVF centroid only,10
+retinal blood vessel endothelial cell,128.322403,0.220811,115.142120,PCA80,IVF centroid only,10
+retinal pigment epithelial cell,679.449951,0.042263,,PCA80,IVF centroid only,10
+bronchial smooth muscle cell,87.683670,0.375851,142.889496,PCA80,IVF centroid only,10
+acinar cell of salivary gland,101.105530,0.055936,,PCA80,IVF centroid only,10
+tongue muscle cell,180.078308,0.241369,,PCA80,IVF centroid only,10
+ionocyte,126.987465,0.270942,,PCA80,IVF centroid only,10
+hematopoietic precursor cell,122.469086,0.177735,44.162399,PCA80,IVF centroid only,10
+skeletal muscle satellite stem cell,65.215775,0.103037,71.627083,PCA80,IVF centroid only,10
+mural cell,158.748810,0.221876,,PCA80,IVF centroid only,10
+salivary gland cell,222.115631,0.254758,,PCA80,IVF centroid only,10
+enteroendocrine cell of small intestine,1002.299194,0.199043,365.925415,PCA80,IVF centroid only,10
+paneth cell of colon,106.326569,0.109538,,PCA80,IVF centroid only,10
+transit amplifying cell of colon,129.834549,0.250153,87.720932,PCA80,IVF centroid only,10
+transit amplifying cell of small intestine,88.153717,0.351030,41.142700,PCA80,IVF centroid only,10
+intestinal crypt stem cell of small intestine,89.505463,0.201224,79.151482,PCA80,IVF centroid only,10
+colon macrophage,61.850677,0.197570,18.961090,PCA80,IVF centroid only,10
+tuft cell of colon,184.375671,0.059960,156.031815,PCA80,IVF centroid only,10
+intestinal crypt stem cell of colon,63.968040,0.143811,39.124123,PCA80,IVF centroid only,10
+myo-medullary thymic epithelial cell,169.988403,0.824139,310.801331,PCA80,IVF centroid only,10
+neuro-medullary thymic epithelial cell,671.771179,0.179870,637.675049,PCA80,IVF centroid only,10
+thymic fibroblast type 1,56.273502,0.187209,54.581192,PCA80,IVF centroid only,10
+thymic fibroblast type 2,47.387131,0.144250,42.904461,PCA80,IVF centroid only,10
+progenitor cell of mammary luminal epithelium,54.321350,0.071870,,PCA80,IVF centroid only,10
+cardiac endothelial cell,81.593147,0.106132,65.372116,PCA80,IVF centroid only,10
+pulmonary ionocyte,150.711533,0.677399,162.168335,PCA80,IVF centroid only,10
+blood vessel smooth muscle cell,47.760136,0.146331,,PCA80,IVF centroid only,10
+intestinal tuft cell,235.908951,0.034767,130.869629,PCA80,IVF centroid only,10
+lung multiciliated epithelial cell,336.246552,0.062063,161.659195,PCA80,IVF centroid only,10
+large intestine goblet cell,145.157700,0.151547,68.315521,PCA80,IVF centroid only,10
+tracheal goblet cell,363.194000,0.392970,102.278152,PCA80,IVF centroid only,10
+serous cell of epithelium of trachea,159.580353,0.324977,153.531677,PCA80,IVF centroid only,10
+serous cell of epithelium of bronchus,389.532959,0.398669,173.747101,PCA80,IVF centroid only,10
+enterocyte of epithelium proper of small intestine,46.072163,0.157447,,PCA80,IVF centroid only,10
+enterocyte of epithelium proper of duodenum,38.085018,0.029071,37.883766,PCA80,IVF centroid only,10
+enterocyte of epithelium proper of ileum,64.218681,0.043397,,PCA80,IVF centroid only,10
+paneth cell of epithelium of small intestine,47.469055,0.042591,79.442741,PCA80,IVF centroid only,10
+endothelial cell of arteriole,131.167007,0.244925,,PCA80,IVF centroid only,10
+endothelial cell of artery,99.715118,0.174964,71.749596,PCA80,IVF centroid only,10
+endothelial cell of venule,88.191460,0.166704,70.432716,PCA80,IVF centroid only,10
+conjunctival epithelial cell,144.961212,0.194460,116.657684,PCA80,IVF centroid only,10
+small intestine goblet cell,106.498207,0.055262,141.521149,PCA80,IVF centroid only,10
+bladder urothelial cell,28.974646,0.072162,61.739014,PCA80,IVF centroid only,10
+colon endothelial cell,130.100159,0.267615,52.595043,PCA80,IVF centroid only,10
+ventricular cardiac muscle cell,81.762932,0.062697,514.850403,PCA80,IVF centroid only,10
+ovarian surface epithelial cell,77.273705,0.604703,,PCA80,IVF centroid only,10
+fibroblast of breast,64.661034,0.211596,,PCA80,IVF centroid only,10
+alveolar adventitial fibroblast,93.097870,0.306929,105.100952,PCA80,IVF centroid only,10
+BEST4+ enterocyte,114.712280,0.077092,113.835251,PCA80,IVF centroid only,10
+enteroglial cell,201.378601,0.127838,79.723633,PCA80,IVF centroid only,10
+male germ cell,110.877716,0.037039,,PCA80,IVF-PQ,20
+spermatocyte,97.841164,0.006134,,PCA80,IVF-PQ,20
+spermatid,34.691708,0.001838,,PCA80,IVF-PQ,20
+spermatogonium,79.680023,0.025011,,PCA80,IVF-PQ,20
+oocyte,175.708557,0.113940,,PCA80,IVF-PQ,20
+hematopoietic stem cell,9.721305,0.046384,50.535923,PCA80,IVF-PQ,20
+erythroid progenitor cell,13.215325,0.021406,36.699150,PCA80,IVF-PQ,20
+common myeloid progenitor,16.810612,0.037005,45.961193,PCA80,IVF-PQ,20
+fibroblast,5.980601,0.020255,49.988773,PCA80,IVF-PQ,20
+epithelial cell,24.237009,0.013032,100.747795,PCA80,IVF-PQ,20
+ciliated epithelial cell,78.365875,0.015252,,PCA80,IVF-PQ,20
+duct epithelial cell,9.860955,0.013926,,PCA80,IVF-PQ,20
+mesothelial cell,8.500761,0.033648,97.801712,PCA80,IVF-PQ,20
+T cell,3.375337,0.032838,17.521008,PCA80,IVF-PQ,20
+granulocyte,6.085694,0.022657,,PCA80,IVF-PQ,20
+mast cell,6.665559,0.008158,47.077549,PCA80,IVF-PQ,20
+mononuclear phagocyte,4.080100,0.012103,,PCA80,IVF-PQ,20
+endothelial cell,9.653548,0.017492,56.667526,PCA80,IVF-PQ,20
+glial cell,25.274086,0.014278,,PCA80,IVF-PQ,20
+microglial cell,10.506807,0.040476,101.513138,PCA80,IVF-PQ,20
+mesenchymal stem cell,4.844736,0.015259,46.833664,PCA80,IVF-PQ,20
+melanocyte,12.706837,0.034427,,PCA80,IVF-PQ,20
+glandular secretory epithelial cell,14.566499,0.048184,,PCA80,IVF-PQ,20
+club cell,12.828644,0.015024,96.137062,PCA80,IVF-PQ,20
+enteroendocrine cell,172.303787,0.084385,,PCA80,IVF-PQ,20
+type B pancreatic cell,236.398529,0.043814,,PCA80,IVF-PQ,20
+pancreatic A cell,761.390564,0.043082,,PCA80,IVF-PQ,20
+pancreatic D cell,299.902893,0.022940,,PCA80,IVF-PQ,20
+Leydig cell,55.196892,0.047600,,PCA80,IVF-PQ,20
+hepatocyte,8.974503,0.002209,,PCA80,IVF-PQ,20
+myoepithelial cell,16.499414,0.037927,,PCA80,IVF-PQ,20
+myofibroblast cell,7.660387,0.020348,70.633392,PCA80,IVF-PQ,20
+muscle cell,43.957973,0.004628,406.815002,PCA80,IVF-PQ,20
+slow muscle cell,141.480896,0.009865,260.349976,PCA80,IVF-PQ,20
+fast muscle cell,72.865379,0.010810,252.764481,PCA80,IVF-PQ,20
+smooth muscle cell,8.035115,0.013025,50.607201,PCA80,IVF-PQ,20
+enterocyte of epithelium of large intestine,6.488329,0.013641,43.202152,PCA80,IVF-PQ,20
+taste receptor cell,108.688545,0.046902,,PCA80,IVF-PQ,20
+erythrocyte,4.274735,0.006104,12.603804,PCA80,IVF-PQ,20
+platelet,31.566290,0.005664,76.267448,PCA80,IVF-PQ,20
+macrophage,5.662062,0.017178,44.501690,PCA80,IVF-PQ,20
+B cell,2.129462,0.023054,13.752203,PCA80,IVF-PQ,20
+stratified squamous epithelial cell,18.339069,0.006192,,PCA80,IVF-PQ,20
+eye photoreceptor cell,69.907097,0.003728,163.619537,PCA80,IVF-PQ,20
+sebocyte,24.005232,0.040178,,PCA80,IVF-PQ,20
+mucus secreting cell,32.489208,0.027031,219.753098,PCA80,IVF-PQ,20
+vascular associated smooth muscle cell,8.327026,0.020467,110.329941,PCA80,IVF-PQ,20
+tendon cell,8.870481,0.042612,75.141724,PCA80,IVF-PQ,20
+Langerhans cell,7.813747,0.028472,,PCA80,IVF-PQ,20
+stromal cell,8.694572,0.028085,,PCA80,IVF-PQ,20
+theca cell,4.783723,0.013423,,PCA80,IVF-PQ,20
+enterochromaffin-like cell,91.510483,0.028177,425.263519,PCA80,IVF-PQ,20
+neuron,72.302338,0.016143,,PCA80,IVF-PQ,20
+corneal epithelial cell,11.257866,0.006097,77.349899,PCA80,IVF-PQ,20
+monocyte,5.245219,0.020648,19.957037,PCA80,IVF-PQ,20
+acinar cell,13.984144,0.005086,81.681877,PCA80,IVF-PQ,20
+natural killer cell,4.431769,0.012126,28.109617,PCA80,IVF-PQ,20
+"CD4-positive, alpha-beta T cell",2.068489,0.027397,13.545270,PCA80,IVF-PQ,20
+"CD8-positive, alpha-beta T cell",3.278272,0.023157,21.350859,PCA80,IVF-PQ,20
+hepatic stellate cell,49.951187,0.038084,,PCA80,IVF-PQ,20
+Mueller cell,311.721954,0.028404,888.612183,PCA80,IVF-PQ,20
+basal cell,7.711418,0.014367,92.621956,PCA80,IVF-PQ,20
+pericyte,12.446353,0.011752,73.139503,PCA80,IVF-PQ,20
+radial glial cell,15.812974,0.036907,86.491928,PCA80,IVF-PQ,20
+leukocyte,19.524618,0.039218,,PCA80,IVF-PQ,20
+retina horizontal cell,79.832802,0.004719,863.161316,PCA80,IVF-PQ,20
+retinal bipolar neuron,145.427216,0.038241,1146.205811,PCA80,IVF-PQ,20
+myeloid leukocyte,9.777205,0.030429,29.264410,PCA80,IVF-PQ,20
+basophil,7.006635,0.006217,70.473564,PCA80,IVF-PQ,20
+neutrophil,3.908118,0.011543,36.121037,PCA80,IVF-PQ,20
+myeloid dendritic cell,10.437641,0.032731,24.132044,PCA80,IVF-PQ,20
+plasmacytoid dendritic cell,10.537856,0.059131,48.970528,PCA80,IVF-PQ,20
+plasma cell,12.727159,0.015365,70.344940,PCA80,IVF-PQ,20
+gamma-delta T cell,2.810208,0.029998,13.827370,PCA80,IVF-PQ,20
+"CD4-positive, alpha-beta thymocyte",1.620587,0.020966,14.214500,PCA80,IVF-PQ,20
+"CD8-positive, alpha-beta thymocyte",2.908524,0.038907,18.037312,PCA80,IVF-PQ,20
+mature NK T cell,4.691629,0.022717,25.500242,PCA80,IVF-PQ,20
+regulatory T cell,2.306688,0.022304,15.611047,PCA80,IVF-PQ,20
+vestibular dark cell,14.849754,0.090708,,PCA80,IVF-PQ,20
+classical monocyte,2.485038,0.015092,19.393105,PCA80,IVF-PQ,20
+tissue-resident macrophage,9.366392,0.026617,,PCA80,IVF-PQ,20
+non-classical monocyte,3.308980,0.032356,33.599754,PCA80,IVF-PQ,20
+thymocyte,4.167837,0.038068,27.138447,PCA80,IVF-PQ,20
+"naive thymus-derived CD4-positive, alpha-beta T cell",1.755812,0.024498,9.215503,PCA80,IVF-PQ,20
+"activated CD4-positive, alpha-beta T cell",4.266920,0.029272,18.619022,PCA80,IVF-PQ,20
+"naive thymus-derived CD8-positive, alpha-beta T cell",2.166448,0.019765,14.397818,PCA80,IVF-PQ,20
+"activated CD8-positive, alpha-beta T cell",4.068336,0.026070,21.631323,PCA80,IVF-PQ,20
+hematopoietic cell,31.370207,0.025855,,PCA80,IVF-PQ,20
+innate lymphoid cell,5.237671,0.047277,28.725842,PCA80,IVF-PQ,20
+pulmonary alveolar type 1 cell,6.352501,0.005934,81.680481,PCA80,IVF-PQ,20
+pulmonary alveolar type 2 cell,7.294891,0.005651,54.747715,PCA80,IVF-PQ,20
+pancreatic acinar cell,7.963271,0.001920,,PCA80,IVF-PQ,20
+pancreatic ductal cell,13.176511,0.006279,,PCA80,IVF-PQ,20
+interstitial cell of Cajal,15.010517,0.051512,,PCA80,IVF-PQ,20
+regular atrial cardiac myocyte,7.487939,0.004160,,PCA80,IVF-PQ,20
+stromal cell of ovary,3.228388,0.016712,,PCA80,IVF-PQ,20
+endothelial cell of lymphatic vessel,12.389824,0.017289,93.405098,PCA80,IVF-PQ,20
+endothelial cell of vascular tree,14.648872,0.055393,,PCA80,IVF-PQ,20
+capillary endothelial cell,8.956893,0.012649,74.588982,PCA80,IVF-PQ,20
+multiciliated columnar cell of tracheobronchial tree,40.534107,0.007407,291.250702,PCA80,IVF-PQ,20
+epithelial cell of uterus,13.918314,0.021038,,PCA80,IVF-PQ,20
+pancreatic PP cell,147.396790,0.094844,,PCA80,IVF-PQ,20
+type L enteroendocrine cell,77.397247,0.012399,374.037994,PCA80,IVF-PQ,20
+supporting cell of vestibular epithelium,26.085569,0.065519,,PCA80,IVF-PQ,20
+connective tissue cell,22.771984,0.030447,44.361588,PCA80,IVF-PQ,20
+luminal epithelial cell of mammary gland,6.809441,0.019578,,PCA80,IVF-PQ,20
+luminal cell of prostate epithelium,6.431324,0.007760,,PCA80,IVF-PQ,20
+basal cell of prostate epithelium,7.453652,0.022693,,PCA80,IVF-PQ,20
+keratocyte,17.919538,0.037080,107.877533,PCA80,IVF-PQ,20
+medullary thymic epithelial cell,28.177090,0.056091,169.770676,PCA80,IVF-PQ,20
+myometrial cell,6.017972,0.017362,,PCA80,IVF-PQ,20
+respiratory tract goblet cell,22.602282,0.019541,153.058365,PCA80,IVF-PQ,20
+intermediate monocyte,4.170776,0.019201,43.540848,PCA80,IVF-PQ,20
+pancreatic stellate cell,20.911997,0.026321,,PCA80,IVF-PQ,20
+peritubular myoid cell,152.517319,0.050966,,PCA80,IVF-PQ,20
+adventitial cell,12.954052,0.034691,68.004829,PCA80,IVF-PQ,20
+intrahepatic cholangiocyte,27.295206,0.018254,,PCA80,IVF-PQ,20
+vein endothelial cell,7.494606,0.011500,62.673134,PCA80,IVF-PQ,20
+fibroblast of cardiac tissue,11.312126,0.019919,103.376419,PCA80,IVF-PQ,20
+mesenchymal stem cell of adipose tissue,5.432451,0.025010,39.173790,PCA80,IVF-PQ,20
+Schwann cell,25.108770,0.021908,119.607773,PCA80,IVF-PQ,20
+retinal blood vessel endothelial cell,14.729994,0.024464,115.142120,PCA80,IVF-PQ,20
+retinal pigment epithelial cell,89.627838,0.006297,,PCA80,IVF-PQ,20
+bronchial smooth muscle cell,9.799431,0.042576,142.889496,PCA80,IVF-PQ,20
+acinar cell of salivary gland,11.226467,0.006212,,PCA80,IVF-PQ,20
+tongue muscle cell,18.373692,0.024790,,PCA80,IVF-PQ,20
+ionocyte,16.458605,0.034541,,PCA80,IVF-PQ,20
+hematopoietic precursor cell,13.690326,0.019707,44.162399,PCA80,IVF-PQ,20
+skeletal muscle satellite stem cell,7.303438,0.010946,71.627083,PCA80,IVF-PQ,20
+mural cell,14.821743,0.021291,,PCA80,IVF-PQ,20
+salivary gland cell,25.199165,0.029254,,PCA80,IVF-PQ,20
+enteroendocrine cell of small intestine,178.587906,0.035244,365.925415,PCA80,IVF-PQ,20
+paneth cell of colon,12.267306,0.012392,,PCA80,IVF-PQ,20
+transit amplifying cell of colon,17.604019,0.030702,87.720932,PCA80,IVF-PQ,20
+transit amplifying cell of small intestine,8.566733,0.033857,41.142700,PCA80,IVF-PQ,20
+intestinal crypt stem cell of small intestine,10.285386,0.022386,79.151482,PCA80,IVF-PQ,20
+colon macrophage,6.477423,0.021311,18.961090,PCA80,IVF-PQ,20
+tuft cell of colon,19.344221,0.006060,156.031815,PCA80,IVF-PQ,20
+intestinal crypt stem cell of colon,7.471878,0.016482,39.124123,PCA80,IVF-PQ,20
+myo-medullary thymic epithelial cell,15.983075,0.077489,310.801331,PCA80,IVF-PQ,20
+neuro-medullary thymic epithelial cell,134.456589,0.032079,637.675049,PCA80,IVF-PQ,20
+thymic fibroblast type 1,6.208652,0.020654,54.581192,PCA80,IVF-PQ,20
+thymic fibroblast type 2,5.261036,0.015984,42.904461,PCA80,IVF-PQ,20
+progenitor cell of mammary luminal epithelium,6.323133,0.008357,,PCA80,IVF-PQ,20
+cardiac endothelial cell,7.856736,0.010241,65.372116,PCA80,IVF-PQ,20
+pulmonary ionocyte,17.459139,0.079429,162.168335,PCA80,IVF-PQ,20
+blood vessel smooth muscle cell,5.059452,0.015680,,PCA80,IVF-PQ,20
+intestinal tuft cell,28.780968,0.003835,130.869629,PCA80,IVF-PQ,20
+lung multiciliated epithelial cell,43.433781,0.008202,161.659195,PCA80,IVF-PQ,20
+large intestine goblet cell,15.521680,0.016726,68.315521,PCA80,IVF-PQ,20
+tracheal goblet cell,53.792126,0.056275,102.278152,PCA80,IVF-PQ,20
+serous cell of epithelium of trachea,19.520832,0.038096,153.531677,PCA80,IVF-PQ,20
+serous cell of epithelium of bronchus,64.221657,0.065396,173.747101,PCA80,IVF-PQ,20
+enterocyte of epithelium proper of small intestine,5.223449,0.018035,,PCA80,IVF-PQ,20
+enterocyte of epithelium proper of duodenum,4.611867,0.003467,37.883766,PCA80,IVF-PQ,20
+enterocyte of epithelium proper of ileum,6.970606,0.004809,,PCA80,IVF-PQ,20
+paneth cell of epithelium of small intestine,5.084193,0.004531,79.442741,PCA80,IVF-PQ,20
+endothelial cell of arteriole,14.498176,0.027582,,PCA80,IVF-PQ,20
+endothelial cell of artery,10.687997,0.018380,71.749596,PCA80,IVF-PQ,20
+endothelial cell of venule,8.781077,0.016623,70.432716,PCA80,IVF-PQ,20
+conjunctival epithelial cell,16.816906,0.022309,116.657684,PCA80,IVF-PQ,20
+small intestine goblet cell,12.042430,0.006267,141.521149,PCA80,IVF-PQ,20
+bladder urothelial cell,3.603945,0.008803,61.739014,PCA80,IVF-PQ,20
+colon endothelial cell,15.302123,0.031286,52.595043,PCA80,IVF-PQ,20
+ventricular cardiac muscle cell,7.830917,0.005974,514.850403,PCA80,IVF-PQ,20
+ovarian surface epithelial cell,9.312267,0.071088,,PCA80,IVF-PQ,20
+fibroblast of breast,7.098161,0.023229,,PCA80,IVF-PQ,20
+alveolar adventitial fibroblast,10.731660,0.035391,105.100952,PCA80,IVF-PQ,20
+BEST4+ enterocyte,13.186639,0.009311,113.835251,PCA80,IVF-PQ,20
+enteroglial cell,20.079529,0.012692,79.723633,PCA80,IVF-PQ,20
+male germ cell,843.950806,0.281897,,PCA80,IVF centroid only,20
+spermatocyte,978.483826,0.061382,,PCA80,IVF centroid only,20
+spermatid,341.713165,0.017743,,PCA80,IVF centroid only,20
+spermatogonium,745.930176,0.223226,,PCA80,IVF centroid only,20
+oocyte,944.596375,0.661629,,PCA80,IVF centroid only,20
+hematopoietic stem cell,74.799179,0.363223,50.535923,PCA80,IVF centroid only,20
+erythroid progenitor cell,119.831459,0.181280,36.699150,PCA80,IVF centroid only,20
+common myeloid progenitor,137.444290,0.295864,45.961193,PCA80,IVF centroid only,20
+fibroblast,53.851627,0.183548,49.988773,PCA80,IVF centroid only,20
+epithelial cell,178.853928,0.105074,100.747795,PCA80,IVF centroid only,20
+ciliated epithelial cell,647.406067,0.121764,,PCA80,IVF centroid only,20
+duct epithelial cell,89.726074,0.124546,,PCA80,IVF centroid only,20
+mesothelial cell,74.343513,0.295998,97.801712,PCA80,IVF centroid only,20
+T cell,25.586731,0.233174,17.521008,PCA80,IVF centroid only,20
+granulocyte,53.772427,0.203709,,PCA80,IVF centroid only,20
+mast cell,58.735672,0.068813,47.077549,PCA80,IVF centroid only,20
+mononuclear phagocyte,37.463726,0.107503,,PCA80,IVF centroid only,20
+endothelial cell,94.554420,0.169297,56.667526,PCA80,IVF centroid only,20
+glial cell,206.674011,0.122197,,PCA80,IVF centroid only,20
+microglial cell,95.124619,0.372950,101.513138,PCA80,IVF centroid only,20
+mesenchymal stem cell,45.476425,0.142693,46.833664,PCA80,IVF centroid only,20
+melanocyte,104.335083,0.283038,,PCA80,IVF centroid only,20
+glandular secretory epithelial cell,115.137077,0.394199,,PCA80,IVF centroid only,20
+club cell,115.797577,0.136536,96.137062,PCA80,IVF centroid only,20
+enteroendocrine cell,743.513611,0.366905,,PCA80,IVF centroid only,20
+type B pancreatic cell,1210.513062,0.246978,,PCA80,IVF centroid only,20
+pancreatic A cell,3316.365479,0.193171,,PCA80,IVF centroid only,20
+pancreatic D cell,1472.416260,0.118522,,PCA80,IVF centroid only,20
+Leydig cell,488.988861,0.445676,,PCA80,IVF centroid only,20
+hepatocyte,98.674080,0.023398,,PCA80,IVF centroid only,20
+myoepithelial cell,143.113358,0.324902,,PCA80,IVF centroid only,20
+myofibroblast cell,69.118851,0.185348,70.633392,PCA80,IVF centroid only,20
+muscle cell,453.486511,0.047055,406.815002,PCA80,IVF centroid only,20
+slow muscle cell,1147.713379,0.083293,260.349976,PCA80,IVF centroid only,20
+fast muscle cell,651.153625,0.086303,252.764481,PCA80,IVF centroid only,20
+smooth muscle cell,81.348877,0.131221,50.607201,PCA80,IVF centroid only,20
+enterocyte of epithelium of large intestine,62.983879,0.126321,43.202152,PCA80,IVF centroid only,20
+taste receptor cell,568.315735,0.252105,,PCA80,IVF centroid only,20
+erythrocyte,41.978558,0.053877,12.603804,PCA80,IVF centroid only,20
+platelet,284.475067,0.043678,76.267448,PCA80,IVF centroid only,20
+macrophage,51.583359,0.156384,44.501690,PCA80,IVF centroid only,20
+B cell,15.982530,0.161120,13.752203,PCA80,IVF centroid only,20
+stratified squamous epithelial cell,178.651764,0.066168,,PCA80,IVF centroid only,20
+eye photoreceptor cell,706.331787,0.035955,163.619537,PCA80,IVF centroid only,20
+sebocyte,167.671005,0.294497,,PCA80,IVF centroid only,20
+mucus secreting cell,238.024139,0.207649,219.753098,PCA80,IVF centroid only,20
+vascular associated smooth muscle cell,73.789429,0.187833,110.329941,PCA80,IVF centroid only,20
+tendon cell,82.594193,0.405052,75.141724,PCA80,IVF centroid only,20
+Langerhans cell,66.090019,0.244232,,PCA80,IVF centroid only,20
+stromal cell,73.808792,0.251190,,PCA80,IVF centroid only,20
+theca cell,44.634037,0.123775,,PCA80,IVF centroid only,20
+enterochromaffin-like cell,425.781403,0.128843,425.263519,PCA80,IVF centroid only,20
+neuron,634.420227,0.142712,,PCA80,IVF centroid only,20
+corneal epithelial cell,105.443825,0.059153,77.349899,PCA80,IVF centroid only,20
+monocyte,47.569668,0.179236,19.957037,PCA80,IVF centroid only,20
+acinar cell,132.118942,0.046662,81.681877,PCA80,IVF centroid only,20
+natural killer cell,41.810734,0.106693,28.109617,PCA80,IVF centroid only,20
+"CD4-positive, alpha-beta T cell",15.684113,0.190194,13.545270,PCA80,IVF centroid only,20
+"CD8-positive, alpha-beta T cell",25.953945,0.173522,21.350859,PCA80,IVF centroid only,20
+hepatic stellate cell,433.610443,0.360397,,PCA80,IVF centroid only,20
+Mueller cell,2063.385010,0.193859,888.612183,PCA80,IVF centroid only,20
+basal cell,71.804749,0.134832,92.621956,PCA80,IVF centroid only,20
+pericyte,117.678139,0.111872,73.139503,PCA80,IVF centroid only,20
+radial glial cell,130.446503,0.305936,86.491928,PCA80,IVF centroid only,20
+leukocyte,166.644287,0.330589,,PCA80,IVF centroid only,20
+retina horizontal cell,1310.505859,0.076397,863.161316,PCA80,IVF centroid only,20
+retinal bipolar neuron,916.560303,0.238584,1146.205811,PCA80,IVF centroid only,20
+myeloid leukocyte,82.115532,0.277318,29.264410,PCA80,IVF centroid only,20
+basophil,58.811974,0.052821,70.473564,PCA80,IVF centroid only,20
+neutrophil,33.859364,0.094149,36.121037,PCA80,IVF centroid only,20
+myeloid dendritic cell,84.644859,0.296947,24.132044,PCA80,IVF centroid only,20
+plasmacytoid dendritic cell,96.211754,0.481665,48.970528,PCA80,IVF centroid only,20
+plasma cell,119.614517,0.144192,70.344940,PCA80,IVF centroid only,20
+gamma-delta T cell,22.401960,0.220883,13.827370,PCA80,IVF centroid only,20
+"CD4-positive, alpha-beta thymocyte",10.278833,0.124437,14.214500,PCA80,IVF centroid only,20
+"CD8-positive, alpha-beta thymocyte",22.986105,0.302960,18.037312,PCA80,IVF centroid only,20
+mature NK T cell,41.676632,0.194932,25.500242,PCA80,IVF centroid only,20
+regulatory T cell,17.607851,0.159707,15.611047,PCA80,IVF centroid only,20
+vestibular dark cell,116.505272,0.712534,,PCA80,IVF centroid only,20
+classical monocyte,21.730770,0.122337,19.393105,PCA80,IVF centroid only,20
+tissue-resident macrophage,92.648285,0.257725,,PCA80,IVF centroid only,20
+non-classical monocyte,31.099545,0.282227,33.599754,PCA80,IVF centroid only,20
+thymocyte,29.577295,0.303817,27.138447,PCA80,IVF centroid only,20
+"naive thymus-derived CD4-positive, alpha-beta T cell",11.987509,0.161132,9.215503,PCA80,IVF centroid only,20
+"activated CD4-positive, alpha-beta T cell",32.999893,0.218488,18.619022,PCA80,IVF centroid only,20
+"naive thymus-derived CD8-positive, alpha-beta T cell",17.208261,0.147562,14.397818,PCA80,IVF centroid only,20
+"activated CD8-positive, alpha-beta T cell",33.333717,0.208862,21.631323,PCA80,IVF centroid only,20
+hematopoietic cell,279.114624,0.235816,,PCA80,IVF centroid only,20
+innate lymphoid cell,42.842091,0.382979,28.725842,PCA80,IVF centroid only,20
+pulmonary alveolar type 1 cell,63.036278,0.058792,81.680481,PCA80,IVF centroid only,20
+pulmonary alveolar type 2 cell,66.076637,0.049989,54.747715,PCA80,IVF centroid only,20
+pancreatic acinar cell,76.093552,0.018054,,PCA80,IVF centroid only,20
+pancreatic ductal cell,107.560265,0.050807,,PCA80,IVF centroid only,20
+interstitial cell of Cajal,120.925369,0.424763,,PCA80,IVF centroid only,20
+regular atrial cardiac myocyte,72.810699,0.039662,,PCA80,IVF centroid only,20
+stromal cell of ovary,27.017756,0.138384,,PCA80,IVF centroid only,20
+endothelial cell of lymphatic vessel,117.421303,0.158761,93.405098,PCA80,IVF centroid only,20
+endothelial cell of vascular tree,124.357079,0.468264,,PCA80,IVF centroid only,20
+capillary endothelial cell,83.854118,0.119428,74.588982,PCA80,IVF centroid only,20
+multiciliated columnar cell of tracheobronchial tree,329.659851,0.057762,291.250702,PCA80,IVF centroid only,20
+epithelial cell of uterus,112.426392,0.168689,,PCA80,IVF centroid only,20
+pancreatic PP cell,847.668030,0.521630,,PCA80,IVF centroid only,20
+type L enteroendocrine cell,399.286224,0.061378,374.037994,PCA80,IVF centroid only,20
+supporting cell of vestibular epithelium,186.965607,0.510899,,PCA80,IVF centroid only,20
+connective tissue cell,185.857590,0.278572,44.361588,PCA80,IVF centroid only,20
+luminal epithelial cell of mammary gland,57.942436,0.171329,,PCA80,IVF centroid only,20
+luminal cell of prostate epithelium,55.625000,0.064677,,PCA80,IVF centroid only,20
+basal cell of prostate epithelium,61.655247,0.192189,,PCA80,IVF centroid only,20
+keratocyte,146.398300,0.308745,107.877533,PCA80,IVF centroid only,20
+medullary thymic epithelial cell,206.652863,0.439702,169.770676,PCA80,IVF centroid only,20
+myometrial cell,57.077026,0.163149,,PCA80,IVF centroid only,20
+respiratory tract goblet cell,179.967026,0.162481,153.058365,PCA80,IVF centroid only,20
+intermediate monocyte,37.753571,0.164240,43.540848,PCA80,IVF centroid only,20
+pancreatic stellate cell,233.154785,0.301775,,PCA80,IVF centroid only,20
+peritubular myoid cell,1063.009888,0.354760,,PCA80,IVF centroid only,20
+adventitial cell,114.179298,0.312198,68.004829,PCA80,IVF centroid only,20
+intrahepatic cholangiocyte,208.860580,0.143516,,PCA80,IVF centroid only,20
+vein endothelial cell,70.891869,0.108821,62.673134,PCA80,IVF centroid only,20
+fibroblast of cardiac tissue,111.013191,0.195700,103.376419,PCA80,IVF centroid only,20
+mesenchymal stem cell of adipose tissue,50.040943,0.230358,39.173790,PCA80,IVF centroid only,20
+Schwann cell,215.481842,0.182358,119.607773,PCA80,IVF centroid only,20
+retinal blood vessel endothelial cell,128.322403,0.220811,115.142120,PCA80,IVF centroid only,20
+retinal pigment epithelial cell,679.449951,0.042263,,PCA80,IVF centroid only,20
+bronchial smooth muscle cell,87.683670,0.375851,142.889496,PCA80,IVF centroid only,20
+acinar cell of salivary gland,101.105530,0.055936,,PCA80,IVF centroid only,20
+tongue muscle cell,180.078308,0.241369,,PCA80,IVF centroid only,20
+ionocyte,126.987465,0.270942,,PCA80,IVF centroid only,20
+hematopoietic precursor cell,122.469086,0.177735,44.162399,PCA80,IVF centroid only,20
+skeletal muscle satellite stem cell,65.215775,0.103037,71.627083,PCA80,IVF centroid only,20
+mural cell,158.748810,0.221876,,PCA80,IVF centroid only,20
+salivary gland cell,222.115631,0.254758,,PCA80,IVF centroid only,20
+enteroendocrine cell of small intestine,1002.299194,0.199043,365.925415,PCA80,IVF centroid only,20
+paneth cell of colon,106.326569,0.109538,,PCA80,IVF centroid only,20
+transit amplifying cell of colon,129.834549,0.250153,87.720932,PCA80,IVF centroid only,20
+transit amplifying cell of small intestine,88.153717,0.351030,41.142700,PCA80,IVF centroid only,20
+intestinal crypt stem cell of small intestine,89.505463,0.201224,79.151482,PCA80,IVF centroid only,20
+colon macrophage,61.850677,0.197570,18.961090,PCA80,IVF centroid only,20
+tuft cell of colon,184.375671,0.059960,156.031815,PCA80,IVF centroid only,20
+intestinal crypt stem cell of colon,63.968040,0.143811,39.124123,PCA80,IVF centroid only,20
+myo-medullary thymic epithelial cell,169.988403,0.824139,310.801331,PCA80,IVF centroid only,20
+neuro-medullary thymic epithelial cell,671.771179,0.179870,637.675049,PCA80,IVF centroid only,20
+thymic fibroblast type 1,56.273502,0.187209,54.581192,PCA80,IVF centroid only,20
+thymic fibroblast type 2,47.387131,0.144250,42.904461,PCA80,IVF centroid only,20
+progenitor cell of mammary luminal epithelium,54.321350,0.071870,,PCA80,IVF centroid only,20
+cardiac endothelial cell,81.593147,0.106132,65.372116,PCA80,IVF centroid only,20
+pulmonary ionocyte,150.711533,0.677399,162.168335,PCA80,IVF centroid only,20
+blood vessel smooth muscle cell,47.760136,0.146331,,PCA80,IVF centroid only,20
+intestinal tuft cell,235.908951,0.034767,130.869629,PCA80,IVF centroid only,20
+lung multiciliated epithelial cell,336.246552,0.062063,161.659195,PCA80,IVF centroid only,20
+large intestine goblet cell,145.157700,0.151547,68.315521,PCA80,IVF centroid only,20
+tracheal goblet cell,363.194000,0.392970,102.278152,PCA80,IVF centroid only,20
+serous cell of epithelium of trachea,159.580353,0.324977,153.531677,PCA80,IVF centroid only,20
+serous cell of epithelium of bronchus,389.532959,0.398669,173.747101,PCA80,IVF centroid only,20
+enterocyte of epithelium proper of small intestine,46.072163,0.157447,,PCA80,IVF centroid only,20
+enterocyte of epithelium proper of duodenum,38.085018,0.029071,37.883766,PCA80,IVF centroid only,20
+enterocyte of epithelium proper of ileum,64.218681,0.043397,,PCA80,IVF centroid only,20
+paneth cell of epithelium of small intestine,47.469055,0.042591,79.442741,PCA80,IVF centroid only,20
+endothelial cell of arteriole,131.167007,0.244925,,PCA80,IVF centroid only,20
+endothelial cell of artery,99.715118,0.174964,71.749596,PCA80,IVF centroid only,20
+endothelial cell of venule,88.191460,0.166704,70.432716,PCA80,IVF centroid only,20
+conjunctival epithelial cell,144.961212,0.194460,116.657684,PCA80,IVF centroid only,20
+small intestine goblet cell,106.498207,0.055262,141.521149,PCA80,IVF centroid only,20
+bladder urothelial cell,28.974646,0.072162,61.739014,PCA80,IVF centroid only,20
+colon endothelial cell,130.100159,0.267615,52.595043,PCA80,IVF centroid only,20
+ventricular cardiac muscle cell,81.762932,0.062697,514.850403,PCA80,IVF centroid only,20
+ovarian surface epithelial cell,77.273705,0.604703,,PCA80,IVF centroid only,20
+fibroblast of breast,64.661034,0.211596,,PCA80,IVF centroid only,20
+alveolar adventitial fibroblast,93.097870,0.306929,105.100952,PCA80,IVF centroid only,20
+BEST4+ enterocyte,114.712280,0.077092,113.835251,PCA80,IVF centroid only,20
+enteroglial cell,201.378601,0.127838,79.723633,PCA80,IVF centroid only,20
+male germ cell,205.472336,0.561029,,gene,IVF-PQ,10
+spermatocyte,132.295334,0.207051,,gene,IVF-PQ,10
+spermatid,111.429047,0.130236,,gene,IVF-PQ,10
+spermatogonium,147.716797,0.526447,,gene,IVF-PQ,10
+oocyte,118.323639,0.780184,,gene,IVF-PQ,10
+hematopoietic stem cell,39.180752,0.364259,59.803555,gene,IVF-PQ,10
+erythroid progenitor cell,28.722662,0.245417,41.387875,gene,IVF-PQ,10
+common myeloid progenitor,38.231724,0.354543,47.840122,gene,IVF-PQ,10
+fibroblast,52.457851,0.260643,110.862556,gene,IVF-PQ,10
+epithelial cell,62.557655,0.269058,131.051315,gene,IVF-PQ,10
+ciliated epithelial cell,81.747124,0.280072,,gene,IVF-PQ,10
+duct epithelial cell,52.230141,0.212255,,gene,IVF-PQ,10
+mesothelial cell,53.219582,0.245880,111.667953,gene,IVF-PQ,10
+T cell,20.194702,0.312370,44.464043,gene,IVF-PQ,10
+granulocyte,47.373814,0.299031,,gene,IVF-PQ,10
+mast cell,39.451916,0.269663,83.789444,gene,IVF-PQ,10
+mononuclear phagocyte,37.391884,0.215072,,gene,IVF-PQ,10
+endothelial cell,64.153320,0.292436,107.976425,gene,IVF-PQ,10
+glial cell,86.784187,0.338151,,gene,IVF-PQ,10
+microglial cell,47.149990,0.334212,97.675972,gene,IVF-PQ,10
+mesenchymal stem cell,45.753586,0.238612,110.573097,gene,IVF-PQ,10
+melanocyte,58.176449,0.394890,,gene,IVF-PQ,10
+glandular secretory epithelial cell,69.228241,0.490093,,gene,IVF-PQ,10
+club cell,59.155540,0.264085,126.156151,gene,IVF-PQ,10
+enteroendocrine cell,158.929413,0.576239,,gene,IVF-PQ,10
+type B pancreatic cell,114.197273,0.389579,,gene,IVF-PQ,10
+pancreatic A cell,185.688354,0.519105,,gene,IVF-PQ,10
+pancreatic D cell,139.787140,0.439979,,gene,IVF-PQ,10
+Leydig cell,224.207062,0.600100,,gene,IVF-PQ,10
+hepatocyte,55.454536,0.117739,,gene,IVF-PQ,10
+myoepithelial cell,81.153236,0.321768,,gene,IVF-PQ,10
+myofibroblast cell,64.255379,0.313579,153.289337,gene,IVF-PQ,10
+muscle cell,79.799736,0.160860,181.419647,gene,IVF-PQ,10
+slow muscle cell,137.908432,0.235604,165.475525,gene,IVF-PQ,10
+fast muscle cell,108.566277,0.218586,191.331299,gene,IVF-PQ,10
+smooth muscle cell,57.665710,0.236438,102.219635,gene,IVF-PQ,10
+enterocyte of epithelium of large intestine,34.614506,0.198427,71.734871,gene,IVF-PQ,10
+taste receptor cell,178.113220,0.464773,,gene,IVF-PQ,10
+erythrocyte,12.528790,0.063824,18.502607,gene,IVF-PQ,10
+platelet,57.720398,0.187840,78.275711,gene,IVF-PQ,10
+macrophage,37.013504,0.223716,79.975830,gene,IVF-PQ,10
+B cell,17.391153,0.245853,37.061680,gene,IVF-PQ,10
+stratified squamous epithelial cell,47.311527,0.118332,,gene,IVF-PQ,10
+eye photoreceptor cell,75.255234,0.154750,102.029953,gene,IVF-PQ,10
+sebocyte,63.730854,0.301119,,gene,IVF-PQ,10
+mucus secreting cell,78.581314,0.305676,179.813492,gene,IVF-PQ,10
+vascular associated smooth muscle cell,64.719254,0.303044,155.663071,gene,IVF-PQ,10
+tendon cell,72.978104,0.376975,156.742920,gene,IVF-PQ,10
+Langerhans cell,40.072430,0.339481,,gene,IVF-PQ,10
+stromal cell,63.495911,0.277190,,gene,IVF-PQ,10
+theca cell,39.899574,0.272391,,gene,IVF-PQ,10
+enterochromaffin-like cell,112.493500,0.487388,214.024612,gene,IVF-PQ,10
+neuron,113.741959,0.303634,,gene,IVF-PQ,10
+corneal epithelial cell,44.313755,0.174824,92.085930,gene,IVF-PQ,10
+monocyte,30.993229,0.193428,52.475189,gene,IVF-PQ,10
+acinar cell,37.781090,0.101307,90.771294,gene,IVF-PQ,10
+natural killer cell,28.027044,0.226809,65.635971,gene,IVF-PQ,10
+"CD4-positive, alpha-beta T cell",16.425898,0.300805,37.488522,gene,IVF-PQ,10
+"CD8-positive, alpha-beta T cell",23.576752,0.295161,53.654591,gene,IVF-PQ,10
+hepatic stellate cell,120.963242,0.357090,,gene,IVF-PQ,10
+Mueller cell,150.551987,0.369739,241.636658,gene,IVF-PQ,10
+basal cell,42.865902,0.218925,123.540665,gene,IVF-PQ,10
+pericyte,65.888382,0.254003,136.034088,gene,IVF-PQ,10
+radial glial cell,61.804909,0.329134,116.375412,gene,IVF-PQ,10
+leukocyte,49.166119,0.264754,,gene,IVF-PQ,10
+retina horizontal cell,92.835648,0.234148,223.751175,gene,IVF-PQ,10
+retinal bipolar neuron,288.585388,0.654402,245.559204,gene,IVF-PQ,10
+myeloid leukocyte,45.899002,0.278361,67.260124,gene,IVF-PQ,10
+basophil,38.899673,0.233481,102.697418,gene,IVF-PQ,10
+neutrophil,34.182899,0.180189,86.674728,gene,IVF-PQ,10
+myeloid dendritic cell,40.985069,0.293844,45.960869,gene,IVF-PQ,10
+plasmacytoid dendritic cell,50.849682,0.388018,55.154724,gene,IVF-PQ,10
+plasma cell,40.213886,0.175665,76.541260,gene,IVF-PQ,10
+gamma-delta T cell,20.073551,0.249084,44.056679,gene,IVF-PQ,10
+"CD4-positive, alpha-beta thymocyte",13.183396,0.338939,46.287842,gene,IVF-PQ,10
+"CD8-positive, alpha-beta thymocyte",24.227800,0.356371,50.959282,gene,IVF-PQ,10
+mature NK T cell,28.579033,0.274667,62.303288,gene,IVF-PQ,10
+regulatory T cell,18.883778,0.292505,39.611843,gene,IVF-PQ,10
+vestibular dark cell,92.111580,0.607729,,gene,IVF-PQ,10
+classical monocyte,18.021484,0.131261,47.241631,gene,IVF-PQ,10
+tissue-resident macrophage,64.278610,0.263166,,gene,IVF-PQ,10
+non-classical monocyte,24.614363,0.266848,61.108707,gene,IVF-PQ,10
+thymocyte,26.672672,0.384774,61.538223,gene,IVF-PQ,10
+"naive thymus-derived CD4-positive, alpha-beta T cell",14.441841,0.304628,28.824883,gene,IVF-PQ,10
+"activated CD4-positive, alpha-beta T cell",27.981861,0.308339,51.667248,gene,IVF-PQ,10
+"naive thymus-derived CD8-positive, alpha-beta T cell",18.127813,0.290208,45.134388,gene,IVF-PQ,10
+"activated CD8-positive, alpha-beta T cell",29.616367,0.333418,51.746670,gene,IVF-PQ,10
+hematopoietic cell,98.358643,0.485341,,gene,IVF-PQ,10
+innate lymphoid cell,35.189091,0.360218,64.929131,gene,IVF-PQ,10
+pulmonary alveolar type 1 cell,46.489281,0.215846,122.911499,gene,IVF-PQ,10
+pulmonary alveolar type 2 cell,38.443661,0.139562,83.741379,gene,IVF-PQ,10
+pancreatic acinar cell,29.424040,0.051087,,gene,IVF-PQ,10
+pancreatic ductal cell,53.502254,0.167767,,gene,IVF-PQ,10
+interstitial cell of Cajal,109.520500,0.386711,,gene,IVF-PQ,10
+regular atrial cardiac myocyte,45.033401,0.155891,,gene,IVF-PQ,10
+stromal cell of ovary,34.011307,0.315529,,gene,IVF-PQ,10
+endothelial cell of lymphatic vessel,70.801369,0.327217,141.819000,gene,IVF-PQ,10
+endothelial cell of vascular tree,104.237129,0.475678,,gene,IVF-PQ,10
+capillary endothelial cell,64.657516,0.272603,148.403076,gene,IVF-PQ,10
+multiciliated columnar cell of tracheobronchial tree,75.658417,0.201983,172.909225,gene,IVF-PQ,10
+epithelial cell of uterus,59.662384,0.394763,,gene,IVF-PQ,10
+pancreatic PP cell,147.200653,0.555307,,gene,IVF-PQ,10
+type L enteroendocrine cell,161.464691,0.618561,188.328278,gene,IVF-PQ,10
+supporting cell of vestibular epithelium,97.274651,0.568273,,gene,IVF-PQ,10
+connective tissue cell,85.365417,0.296398,113.638451,gene,IVF-PQ,10
+luminal epithelial cell of mammary gland,45.752113,0.288050,,gene,IVF-PQ,10
+luminal cell of prostate epithelium,34.736881,0.161206,,gene,IVF-PQ,10
+basal cell of prostate epithelium,43.389961,0.256901,,gene,IVF-PQ,10
+keratocyte,87.829964,0.363599,138.750427,gene,IVF-PQ,10
+medullary thymic epithelial cell,129.666199,0.520808,183.796982,gene,IVF-PQ,10
+myometrial cell,50.140182,0.263247,,gene,IVF-PQ,10
+respiratory tract goblet cell,58.507252,0.241203,143.675613,gene,IVF-PQ,10
+intermediate monocyte,27.398916,0.192456,73.341293,gene,IVF-PQ,10
+pancreatic stellate cell,73.109886,0.258728,,gene,IVF-PQ,10
+peritubular myoid cell,247.217758,0.580776,,gene,IVF-PQ,10
+adventitial cell,66.367989,0.250584,131.788956,gene,IVF-PQ,10
+intrahepatic cholangiocyte,82.035194,0.254002,,gene,IVF-PQ,10
+vein endothelial cell,53.576942,0.249783,109.215332,gene,IVF-PQ,10
+fibroblast of cardiac tissue,80.228226,0.309188,146.850357,gene,IVF-PQ,10
+mesenchymal stem cell of adipose tissue,51.031643,0.272155,112.955444,gene,IVF-PQ,10
+Schwann cell,98.504799,0.481613,104.550705,gene,IVF-PQ,10
+retinal blood vessel endothelial cell,71.213310,0.341180,119.386925,gene,IVF-PQ,10
+retinal pigment epithelial cell,72.082253,0.229616,,gene,IVF-PQ,10
+bronchial smooth muscle cell,74.469597,0.357762,162.884064,gene,IVF-PQ,10
+acinar cell of salivary gland,40.080654,0.108308,,gene,IVF-PQ,10
+tongue muscle cell,83.560356,0.424569,,gene,IVF-PQ,10
+ionocyte,80.332848,0.365784,,gene,IVF-PQ,10
+hematopoietic precursor cell,39.440407,0.244832,60.063400,gene,IVF-PQ,10
+skeletal muscle satellite stem cell,44.762325,0.302361,107.114891,gene,IVF-PQ,10
+mural cell,87.917854,0.343729,,gene,IVF-PQ,10
+salivary gland cell,66.835648,0.255351,,gene,IVF-PQ,10
+enteroendocrine cell of small intestine,136.239304,0.393768,198.676620,gene,IVF-PQ,10
+paneth cell of colon,49.236755,0.279273,,gene,IVF-PQ,10
+transit amplifying cell of colon,52.710495,0.306597,73.065445,gene,IVF-PQ,10
+transit amplifying cell of small intestine,35.625694,0.280401,83.405060,gene,IVF-PQ,10
+intestinal crypt stem cell of small intestine,45.036194,0.249338,97.283768,gene,IVF-PQ,10
+colon macrophage,41.069168,0.248456,51.630501,gene,IVF-PQ,10
+tuft cell of colon,71.884445,0.395848,126.088974,gene,IVF-PQ,10
+intestinal crypt stem cell of colon,41.189518,0.231549,65.464180,gene,IVF-PQ,10
+myo-medullary thymic epithelial cell,88.218872,0.433463,237.549057,gene,IVF-PQ,10
+neuro-medullary thymic epithelial cell,233.478256,0.457123,321.763458,gene,IVF-PQ,10
+thymic fibroblast type 1,58.922546,0.272107,126.969345,gene,IVF-PQ,10
+thymic fibroblast type 2,48.514420,0.231366,104.763115,gene,IVF-PQ,10
+progenitor cell of mammary luminal epithelium,55.327599,0.182338,,gene,IVF-PQ,10
+cardiac endothelial cell,65.370590,0.254059,117.224541,gene,IVF-PQ,10
+pulmonary ionocyte,91.821960,0.535269,146.892670,gene,IVF-PQ,10
+blood vessel smooth muscle cell,47.808468,0.276852,,gene,IVF-PQ,10
+intestinal tuft cell,60.284374,0.290301,124.258202,gene,IVF-PQ,10
+lung multiciliated epithelial cell,75.134964,0.210539,132.177063,gene,IVF-PQ,10
+large intestine goblet cell,62.436489,0.292748,99.816628,gene,IVF-PQ,10
+tracheal goblet cell,107.310310,0.294654,132.366531,gene,IVF-PQ,10
+serous cell of epithelium of trachea,60.711353,0.392847,162.963364,gene,IVF-PQ,10
+serous cell of epithelium of bronchus,108.881042,0.279829,172.360916,gene,IVF-PQ,10
+enterocyte of epithelium proper of small intestine,39.513870,0.257136,,gene,IVF-PQ,10
+enterocyte of epithelium proper of duodenum,37.610374,0.129570,83.229713,gene,IVF-PQ,10
+enterocyte of epithelium proper of ileum,39.565083,0.127360,,gene,IVF-PQ,10
+paneth cell of epithelium of small intestine,34.354111,0.115900,94.707314,gene,IVF-PQ,10
+endothelial cell of arteriole,80.773468,0.356416,,gene,IVF-PQ,10
+endothelial cell of artery,69.220261,0.294635,132.503326,gene,IVF-PQ,10
+endothelial cell of venule,67.295624,0.320283,122.843300,gene,IVF-PQ,10
+conjunctival epithelial cell,66.527039,0.289079,113.629959,gene,IVF-PQ,10
+small intestine goblet cell,51.053398,0.192597,116.971779,gene,IVF-PQ,10
+bladder urothelial cell,30.500286,0.200639,112.842308,gene,IVF-PQ,10
+colon endothelial cell,80.640770,0.369083,105.196228,gene,IVF-PQ,10
+ventricular cardiac muscle cell,46.426479,0.168453,264.207550,gene,IVF-PQ,10
+ovarian surface epithelial cell,54.110283,0.414235,,gene,IVF-PQ,10
+fibroblast of breast,65.173279,0.326580,,gene,IVF-PQ,10
+alveolar adventitial fibroblast,89.106613,0.385309,177.469406,gene,IVF-PQ,10
+BEST4+ enterocyte,60.684166,0.240793,112.404854,gene,IVF-PQ,10
+enteroglial cell,92.271080,0.341140,148.663208,gene,IVF-PQ,10
+male germ cell,235.088989,0.641639,,gene,IVF centroid only,10
+spermatocyte,153.375259,0.242382,,gene,IVF centroid only,10
+spermatid,123.737152,0.144580,,gene,IVF centroid only,10
+spermatogonium,168.811737,0.601747,,gene,IVF centroid only,10
+oocyte,142.102676,0.934728,,gene,IVF centroid only,10
+hematopoietic stem cell,58.302559,0.545791,59.803555,gene,IVF centroid only,10
+erythroid progenitor cell,46.216896,0.392731,41.387875,gene,IVF centroid only,10
+common myeloid progenitor,58.229538,0.546590,47.840122,gene,IVF centroid only,10
+fibroblast,79.088913,0.394294,110.862556,gene,IVF centroid only,10
+epithelial cell,85.754860,0.366577,131.051315,gene,IVF centroid only,10
+ciliated epithelial cell,104.096359,0.356152,,gene,IVF centroid only,10
+duct epithelial cell,77.161690,0.305030,,gene,IVF centroid only,10
+mesothelial cell,80.608955,0.372620,111.667953,gene,IVF centroid only,10
+T cell,37.445087,0.625697,44.464043,gene,IVF centroid only,10
+granulocyte,73.068962,0.468503,,gene,IVF centroid only,10
+mast cell,60.671654,0.419996,83.789444,gene,IVF centroid only,10
+mononuclear phagocyte,62.502655,0.359713,,gene,IVF centroid only,10
+endothelial cell,94.272499,0.431000,107.976425,gene,IVF centroid only,10
+glial cell,112.748703,0.440264,,gene,IVF centroid only,10
+microglial cell,78.046326,0.554916,97.675972,gene,IVF centroid only,10
+mesenchymal stem cell,66.848213,0.349962,110.573097,gene,IVF centroid only,10
+melanocyte,87.852699,0.591491,,gene,IVF centroid only,10
+glandular secretory epithelial cell,90.218086,0.644452,,gene,IVF centroid only,10
+club cell,81.968948,0.364870,126.156151,gene,IVF centroid only,10
+enteroendocrine cell,207.204391,0.751794,,gene,IVF centroid only,10
+type B pancreatic cell,182.647995,0.641013,,gene,IVF centroid only,10
+pancreatic A cell,212.721481,0.594305,,gene,IVF centroid only,10
+pancreatic D cell,188.364426,0.599792,,gene,IVF centroid only,10
+Leydig cell,293.921448,0.785829,,gene,IVF centroid only,10
+hepatocyte,70.732048,0.149760,,gene,IVF centroid only,10
+myoepithelial cell,117.419312,0.454337,,gene,IVF centroid only,10
+myofibroblast cell,90.983765,0.443675,153.289337,gene,IVF centroid only,10
+muscle cell,114.276970,0.230072,181.419647,gene,IVF centroid only,10
+slow muscle cell,205.102814,0.348790,165.475525,gene,IVF centroid only,10
+fast muscle cell,141.629456,0.283132,191.331299,gene,IVF centroid only,10
+smooth muscle cell,82.626274,0.340424,102.219635,gene,IVF centroid only,10
+enterocyte of epithelium of large intestine,49.961658,0.286085,71.734871,gene,IVF centroid only,10
+taste receptor cell,207.700958,0.545609,,gene,IVF centroid only,10
+erythrocyte,20.380686,0.106091,18.502607,gene,IVF centroid only,10
+platelet,77.648964,0.258834,78.275711,gene,IVF centroid only,10
+macrophage,60.686199,0.368377,79.975830,gene,IVF centroid only,10
+B cell,31.526699,0.452138,37.061680,gene,IVF centroid only,10
+stratified squamous epithelial cell,68.282829,0.170104,,gene,IVF centroid only,10
+eye photoreceptor cell,91.415367,0.188229,102.029953,gene,IVF centroid only,10
+sebocyte,149.405792,0.661407,,gene,IVF centroid only,10
+mucus secreting cell,115.058212,0.446140,179.813492,gene,IVF centroid only,10
+vascular associated smooth muscle cell,96.201057,0.450784,155.663071,gene,IVF centroid only,10
+tendon cell,112.773499,0.581811,156.742920,gene,IVF centroid only,10
+Langerhans cell,73.281921,0.621305,,gene,IVF centroid only,10
+stromal cell,91.464630,0.402392,,gene,IVF centroid only,10
+theca cell,58.678001,0.396898,,gene,IVF centroid only,10
+enterochromaffin-like cell,144.858353,0.628454,214.024612,gene,IVF centroid only,10
+neuron,152.289871,0.406417,,gene,IVF centroid only,10
+corneal epithelial cell,63.751869,0.250568,92.085930,gene,IVF centroid only,10
+monocyte,52.676281,0.337627,52.475189,gene,IVF centroid only,10
+acinar cell,63.785103,0.169526,90.771294,gene,IVF centroid only,10
+natural killer cell,48.535175,0.396352,65.635971,gene,IVF centroid only,10
+"CD4-positive, alpha-beta T cell",30.476757,0.579987,37.488522,gene,IVF centroid only,10
+"CD8-positive, alpha-beta T cell",40.944927,0.532763,53.654591,gene,IVF centroid only,10
+hepatic stellate cell,182.639908,0.542667,,gene,IVF centroid only,10
+Mueller cell,186.462936,0.456673,241.636658,gene,IVF centroid only,10
+basal cell,60.962475,0.310978,123.540665,gene,IVF centroid only,10
+pericyte,91.815620,0.355460,136.034088,gene,IVF centroid only,10
+radial glial cell,95.679840,0.508845,116.375412,gene,IVF centroid only,10
+leukocyte,82.640091,0.442423,,gene,IVF centroid only,10
+retina horizontal cell,109.250793,0.275351,223.751175,gene,IVF centroid only,10
+retinal bipolar neuron,339.463654,0.768775,245.559204,gene,IVF centroid only,10
+myeloid leukocyte,76.354805,0.461672,67.260124,gene,IVF centroid only,10
+basophil,56.600307,0.340697,102.697418,gene,IVF centroid only,10
+neutrophil,59.719101,0.319652,86.674728,gene,IVF centroid only,10
+myeloid dendritic cell,67.176857,0.506264,45.960869,gene,IVF centroid only,10
+plasmacytoid dendritic cell,85.390488,0.660927,55.154724,gene,IVF centroid only,10
+plasma cell,69.150505,0.304989,76.541260,gene,IVF centroid only,10
+gamma-delta T cell,35.263222,0.442131,44.056679,gene,IVF centroid only,10
+"CD4-positive, alpha-beta thymocyte",23.983473,0.620566,46.287842,gene,IVF centroid only,10
+"CD8-positive, alpha-beta thymocyte",43.325314,0.640228,50.959282,gene,IVF centroid only,10
+mature NK T cell,49.243454,0.479353,62.303288,gene,IVF centroid only,10
+regulatory T cell,35.076561,0.556261,39.611843,gene,IVF centroid only,10
+vestibular dark cell,132.086914,0.879717,,gene,IVF centroid only,10
+classical monocyte,31.355253,0.228347,47.241631,gene,IVF centroid only,10
+tissue-resident macrophage,94.799156,0.387940,,gene,IVF centroid only,10
+non-classical monocyte,45.696804,0.504601,61.108707,gene,IVF centroid only,10
+thymocyte,45.394073,0.675307,61.538223,gene,IVF centroid only,10
+"naive thymus-derived CD4-positive, alpha-beta T cell",26.976336,0.574801,28.824883,gene,IVF centroid only,10
+"activated CD4-positive, alpha-beta T cell",47.161098,0.541635,51.667248,gene,IVF centroid only,10
+"naive thymus-derived CD8-positive, alpha-beta T cell",32.676281,0.527461,45.134388,gene,IVF centroid only,10
+"activated CD8-positive, alpha-beta T cell",48.593380,0.553538,51.746670,gene,IVF centroid only,10
+hematopoietic cell,132.092621,0.657944,,gene,IVF centroid only,10
+innate lymphoid cell,60.307816,0.624362,64.929131,gene,IVF centroid only,10
+pulmonary alveolar type 1 cell,64.855186,0.300250,122.911499,gene,IVF centroid only,10
+pulmonary alveolar type 2 cell,54.404358,0.196639,83.741379,gene,IVF centroid only,10
+pancreatic acinar cell,37.537144,0.065527,,gene,IVF centroid only,10
+pancreatic ductal cell,68.953201,0.216700,,gene,IVF centroid only,10
+interstitial cell of Cajal,158.373260,0.559413,,gene,IVF centroid only,10
+regular atrial cardiac myocyte,58.262943,0.202409,,gene,IVF centroid only,10
+stromal cell of ovary,51.027935,0.474012,,gene,IVF centroid only,10
+endothelial cell of lymphatic vessel,103.693375,0.476770,141.819000,gene,IVF centroid only,10
+endothelial cell of vascular tree,149.737518,0.687045,,gene,IVF centroid only,10
+capillary endothelial cell,92.863762,0.392890,148.403076,gene,IVF centroid only,10
+multiciliated columnar cell of tracheobronchial tree,101.377068,0.268873,172.909225,gene,IVF centroid only,10
+epithelial cell of uterus,81.936676,0.542539,,gene,IVF centroid only,10
+pancreatic PP cell,175.645981,0.659676,,gene,IVF centroid only,10
+type L enteroendocrine cell,187.893127,0.715563,188.328278,gene,IVF centroid only,10
+supporting cell of vestibular epithelium,138.130875,0.809917,,gene,IVF centroid only,10
+connective tissue cell,138.805710,0.480544,113.638451,gene,IVF centroid only,10
+luminal epithelial cell of mammary gland,68.141815,0.427187,,gene,IVF centroid only,10
+luminal cell of prostate epithelium,49.307785,0.229607,,gene,IVF centroid only,10
+basal cell of prostate epithelium,61.338139,0.365030,,gene,IVF centroid only,10
+keratocyte,124.434860,0.517192,138.750427,gene,IVF centroid only,10
+medullary thymic epithelial cell,172.479935,0.708025,183.796982,gene,IVF centroid only,10
+myometrial cell,75.515137,0.395342,,gene,IVF centroid only,10
+respiratory tract goblet cell,82.832939,0.341773,143.675613,gene,IVF centroid only,10
+intermediate monocyte,46.756638,0.330746,73.341293,gene,IVF centroid only,10
+pancreatic stellate cell,101.742889,0.361683,,gene,IVF centroid only,10
+peritubular myoid cell,304.620270,0.723815,,gene,IVF centroid only,10
+adventitial cell,102.563957,0.385498,131.788956,gene,IVF centroid only,10
+intrahepatic cholangiocyte,110.394348,0.343469,,gene,IVF centroid only,10
+vein endothelial cell,80.144081,0.373173,109.215332,gene,IVF centroid only,10
+fibroblast of cardiac tissue,109.496460,0.423882,146.850357,gene,IVF centroid only,10
+mesenchymal stem cell of adipose tissue,76.952095,0.412740,112.955444,gene,IVF centroid only,10
+Schwann cell,132.600952,0.649466,104.550705,gene,IVF centroid only,10
+retinal blood vessel endothelial cell,102.827820,0.492234,119.386925,gene,IVF centroid only,10
+retinal pigment epithelial cell,89.509995,0.284231,,gene,IVF centroid only,10
+bronchial smooth muscle cell,104.823952,0.505342,162.884064,gene,IVF centroid only,10
+acinar cell of salivary gland,60.679920,0.162308,,gene,IVF centroid only,10
+tongue muscle cell,120.734688,0.616946,,gene,IVF centroid only,10
+ionocyte,132.631683,0.604076,,gene,IVF centroid only,10
+hematopoietic precursor cell,63.787357,0.396029,60.063400,gene,IVF centroid only,10
+skeletal muscle satellite stem cell,65.198868,0.444073,107.114891,gene,IVF centroid only,10
+mural cell,126.291496,0.490435,,gene,IVF centroid only,10
+salivary gland cell,100.351410,0.376612,,gene,IVF centroid only,10
+enteroendocrine cell of small intestine,178.015518,0.514504,198.676620,gene,IVF centroid only,10
+paneth cell of colon,69.812531,0.395373,,gene,IVF centroid only,10
+transit amplifying cell of colon,72.384727,0.422532,73.065445,gene,IVF centroid only,10
+transit amplifying cell of small intestine,49.609844,0.389980,83.405060,gene,IVF centroid only,10
+intestinal crypt stem cell of small intestine,63.161739,0.346952,97.283768,gene,IVF centroid only,10
+colon macrophage,70.072250,0.425050,51.630501,gene,IVF centroid only,10
+tuft cell of colon,94.953217,0.520825,126.088974,gene,IVF centroid only,10
+intestinal crypt stem cell of colon,58.432396,0.328123,65.464180,gene,IVF centroid only,10
+myo-medullary thymic epithelial cell,142.829300,0.701791,237.549057,gene,IVF centroid only,10
+neuro-medullary thymic epithelial cell,268.412445,0.539993,321.763458,gene,IVF centroid only,10
+thymic fibroblast type 1,89.686684,0.413707,126.969345,gene,IVF centroid only,10
+thymic fibroblast type 2,72.890160,0.347133,104.763115,gene,IVF centroid only,10
+progenitor cell of mammary luminal epithelium,66.699394,0.220679,,gene,IVF centroid only,10
+cardiac endothelial cell,91.732468,0.357085,117.224541,gene,IVF centroid only,10
+pulmonary ionocyte,147.644485,0.860508,146.892670,gene,IVF centroid only,10
+blood vessel smooth muscle cell,72.656654,0.421950,,gene,IVF centroid only,10
+intestinal tuft cell,81.021729,0.388511,124.258202,gene,IVF centroid only,10
+lung multiciliated epithelial cell,99.708961,0.277528,132.177063,gene,IVF centroid only,10
+large intestine goblet cell,88.264862,0.412876,99.816628,gene,IVF centroid only,10
+tracheal goblet cell,158.751404,0.446574,132.366531,gene,IVF centroid only,10
+serous cell of epithelium of trachea,83.025299,0.537606,162.963364,gene,IVF centroid only,10
+serous cell of epithelium of bronchus,155.614532,0.399906,172.360916,gene,IVF centroid only,10
+enterocyte of epithelium proper of small intestine,53.719517,0.348764,,gene,IVF centroid only,10
+enterocyte of epithelium proper of duodenum,50.079113,0.171945,83.229713,gene,IVF centroid only,10
+enterocyte of epithelium proper of ileum,54.396252,0.175063,,gene,IVF centroid only,10
+paneth cell of epithelium of small intestine,49.202805,0.165702,94.707314,gene,IVF centroid only,10
+endothelial cell of arteriole,119.839241,0.530650,,gene,IVF centroid only,10
+endothelial cell of artery,103.254402,0.438875,132.503326,gene,IVF centroid only,10
+endothelial cell of venule,101.346161,0.482578,122.843300,gene,IVF centroid only,10
+conjunctival epithelial cell,93.284386,0.405903,113.629959,gene,IVF centroid only,10
+small intestine goblet cell,70.002968,0.263754,116.971779,gene,IVF centroid only,10
+bladder urothelial cell,44.457603,0.291478,112.842308,gene,IVF centroid only,10
+colon endothelial cell,120.624763,0.552659,105.196228,gene,IVF centroid only,10
+ventricular cardiac muscle cell,61.040039,0.222847,264.207550,gene,IVF centroid only,10
+ovarian surface epithelial cell,80.904274,0.622982,,gene,IVF centroid only,10
+fibroblast of breast,99.787079,0.500255,,gene,IVF centroid only,10
+alveolar adventitial fibroblast,127.307785,0.550903,177.469406,gene,IVF centroid only,10
+BEST4+ enterocyte,82.095757,0.325575,112.404854,gene,IVF centroid only,10
+enteroglial cell,127.615807,0.471103,148.663208,gene,IVF centroid only,10
+male germ cell,186.752136,0.509758,,gene,IVF-PQ,20
+spermatocyte,120.832184,0.188667,,gene,IVF-PQ,20
+spermatid,101.384338,0.118527,,gene,IVF-PQ,20
+spermatogonium,134.482269,0.479637,,gene,IVF-PQ,20
+oocyte,104.368805,0.688542,,gene,IVF-PQ,20
+hematopoietic stem cell,31.348583,0.290074,59.803555,gene,IVF-PQ,20
+erythroid progenitor cell,22.557323,0.191711,41.387875,gene,IVF-PQ,20
+common myeloid progenitor,30.652298,0.282301,47.840122,gene,IVF-PQ,20
+fibroblast,40.996490,0.203170,110.862556,gene,IVF-PQ,20
+epithelial cell,48.157150,0.207446,131.051315,gene,IVF-PQ,20
+ciliated epithelial cell,69.220192,0.238088,,gene,IVF-PQ,20
+duct epithelial cell,41.665359,0.169339,,gene,IVF-PQ,20
+mesothelial cell,40.888485,0.189181,111.667953,gene,IVF-PQ,20
+T cell,13.542771,0.198249,44.464043,gene,IVF-PQ,20
+granulocyte,35.574497,0.220216,,gene,IVF-PQ,20
+mast cell,28.705709,0.194826,83.789444,gene,IVF-PQ,20
+mononuclear phagocyte,27.247400,0.156606,,gene,IVF-PQ,20
+endothelial cell,50.025620,0.226460,107.976425,gene,IVF-PQ,20
+glial cell,70.501205,0.274760,,gene,IVF-PQ,20
+microglial cell,35.361382,0.247779,97.675972,gene,IVF-PQ,20
+mesenchymal stem cell,36.934158,0.192208,110.573097,gene,IVF-PQ,20
+melanocyte,44.582661,0.302015,,gene,IVF-PQ,20
+glandular secretory epithelial cell,56.729198,0.399761,,gene,IVF-PQ,20
+club cell,46.373516,0.206862,126.156151,gene,IVF-PQ,20
+enteroendocrine cell,135.709610,0.492138,,gene,IVF-PQ,20
+type B pancreatic cell,101.108704,0.347439,,gene,IVF-PQ,20
+pancreatic A cell,151.247879,0.422433,,gene,IVF-PQ,20
+pancreatic D cell,127.086617,0.401389,,gene,IVF-PQ,20
+Leydig cell,195.147217,0.521707,,gene,IVF-PQ,20
+hepatocyte,46.867725,0.099449,,gene,IVF-PQ,20
+myoepithelial cell,65.801346,0.259280,,gene,IVF-PQ,20
+myofibroblast cell,51.581184,0.251695,153.289337,gene,IVF-PQ,20
+muscle cell,72.421326,0.145980,181.419647,gene,IVF-PQ,20
+slow muscle cell,107.599281,0.183526,165.475525,gene,IVF-PQ,20
+fast muscle cell,93.254326,0.188141,191.331299,gene,IVF-PQ,20
+smooth muscle cell,45.691711,0.186734,102.219635,gene,IVF-PQ,20
+enterocyte of epithelium of large intestine,27.410645,0.156663,71.734871,gene,IVF-PQ,20
+taste receptor cell,160.379227,0.416752,,gene,IVF-PQ,20
+erythrocyte,8.796160,0.043332,18.502607,gene,IVF-PQ,20
+platelet,47.273693,0.150281,78.275711,gene,IVF-PQ,20
+macrophage,27.437721,0.164289,79.975830,gene,IVF-PQ,20
+B cell,11.687395,0.164038,37.061680,gene,IVF-PQ,20
+stratified squamous epithelial cell,38.174274,0.095095,,gene,IVF-PQ,20
+eye photoreceptor cell,64.512794,0.132512,102.029953,gene,IVF-PQ,20
+sebocyte,56.642967,0.262011,,gene,IVF-PQ,20
+mucus secreting cell,62.928101,0.245703,179.813492,gene,IVF-PQ,20
+vascular associated smooth muscle cell,50.224220,0.234733,155.663071,gene,IVF-PQ,20
+tendon cell,58.674828,0.301839,156.742920,gene,IVF-PQ,20
+Langerhans cell,29.799805,0.249826,,gene,IVF-PQ,20
+stromal cell,51.444756,0.223076,,gene,IVF-PQ,20
+theca cell,31.351469,0.215616,,gene,IVF-PQ,20
+enterochromaffin-like cell,93.878021,0.407470,214.024612,gene,IVF-PQ,20
+neuron,93.546982,0.249689,,gene,IVF-PQ,20
+corneal epithelial cell,35.703266,0.140885,92.085930,gene,IVF-PQ,20
+monocyte,23.069450,0.142480,52.475189,gene,IVF-PQ,20
+acinar cell,31.047012,0.082865,90.771294,gene,IVF-PQ,20
+natural killer cell,20.272137,0.161223,65.635971,gene,IVF-PQ,20
+"CD4-positive, alpha-beta T cell",10.697854,0.190811,37.488522,gene,IVF-PQ,20
+"CD8-positive, alpha-beta T cell",16.171703,0.195437,53.654591,gene,IVF-PQ,20
+hepatic stellate cell,99.133842,0.292262,,gene,IVF-PQ,20
+Mueller cell,127.261871,0.313568,241.636658,gene,IVF-PQ,20
+basal cell,34.174614,0.174352,123.540665,gene,IVF-PQ,20
+pericyte,52.995098,0.203824,136.034088,gene,IVF-PQ,20
+radial glial cell,48.392151,0.257911,116.375412,gene,IVF-PQ,20
+leukocyte,38.554905,0.206495,,gene,IVF-PQ,20
+retina horizontal cell,77.469635,0.197389,223.751175,gene,IVF-PQ,20
+retinal bipolar neuron,253.646912,0.574422,245.559204,gene,IVF-PQ,20
+myeloid leukocyte,33.797775,0.204032,67.260124,gene,IVF-PQ,20
+basophil,29.546570,0.177056,102.697418,gene,IVF-PQ,20
+neutrophil,23.849039,0.123993,86.674728,gene,IVF-PQ,20
+myeloid dendritic cell,31.578438,0.224188,45.960869,gene,IVF-PQ,20
+plasmacytoid dendritic cell,39.568401,0.297063,55.154724,gene,IVF-PQ,20
+plasma cell,31.980818,0.137745,76.541260,gene,IVF-PQ,20
+gamma-delta T cell,13.686001,0.168090,44.056679,gene,IVF-PQ,20
+"CD4-positive, alpha-beta thymocyte",8.247575,0.209031,46.287842,gene,IVF-PQ,20
+"CD8-positive, alpha-beta thymocyte",16.610657,0.243631,50.959282,gene,IVF-PQ,20
+mature NK T cell,20.703176,0.195648,62.303288,gene,IVF-PQ,20
+regulatory T cell,12.452467,0.188084,39.611843,gene,IVF-PQ,20
+vestibular dark cell,72.652641,0.477197,,gene,IVF-PQ,20
+classical monocyte,13.073464,0.094612,47.241631,gene,IVF-PQ,20
+tissue-resident macrophage,50.961548,0.208357,,gene,IVF-PQ,20
+non-classical monocyte,18.062143,0.193776,61.108707,gene,IVF-PQ,20
+thymocyte,18.604952,0.259442,61.538223,gene,IVF-PQ,20
+"naive thymus-derived CD4-positive, alpha-beta T cell",9.381801,0.196070,28.824883,gene,IVF-PQ,20
+"activated CD4-positive, alpha-beta T cell",20.479488,0.216608,51.667248,gene,IVF-PQ,20
+"naive thymus-derived CD8-positive, alpha-beta T cell",12.197135,0.194788,45.134388,gene,IVF-PQ,20
+"activated CD8-positive, alpha-beta T cell",21.680611,0.240937,51.746670,gene,IVF-PQ,20
+hematopoietic cell,79.004219,0.387991,,gene,IVF-PQ,20
+innate lymphoid cell,25.061668,0.254149,64.929131,gene,IVF-PQ,20
+pulmonary alveolar type 1 cell,36.336262,0.168838,122.911499,gene,IVF-PQ,20
+pulmonary alveolar type 2 cell,30.631933,0.111352,83.741379,gene,IVF-PQ,20
+pancreatic acinar cell,23.649393,0.041148,,gene,IVF-PQ,20
+pancreatic ductal cell,44.821953,0.140747,,gene,IVF-PQ,20
+interstitial cell of Cajal,84.034004,0.296136,,gene,IVF-PQ,20
+regular atrial cardiac myocyte,37.106140,0.127856,,gene,IVF-PQ,20
+stromal cell of ovary,25.828751,0.238085,,gene,IVF-PQ,20
+endothelial cell of lymphatic vessel,56.069908,0.258605,141.819000,gene,IVF-PQ,20
+endothelial cell of vascular tree,82.292580,0.374106,,gene,IVF-PQ,20
+capillary endothelial cell,50.194752,0.211207,148.403076,gene,IVF-PQ,20
+multiciliated columnar cell of tracheobronchial tree,64.584961,0.172604,172.909225,gene,IVF-PQ,20
+epithelial cell of uterus,48.119686,0.318576,,gene,IVF-PQ,20
+pancreatic PP cell,120.211731,0.459148,,gene,IVF-PQ,20
+type L enteroendocrine cell,143.334732,0.550638,188.328278,gene,IVF-PQ,20
+supporting cell of vestibular epithelium,79.894249,0.463935,,gene,IVF-PQ,20
+connective tissue cell,63.708965,0.220774,113.638451,gene,IVF-PQ,20
+luminal epithelial cell of mammary gland,35.914871,0.225422,,gene,IVF-PQ,20
+luminal cell of prostate epithelium,26.359400,0.122216,,gene,IVF-PQ,20
+basal cell of prostate epithelium,34.382179,0.203663,,gene,IVF-PQ,20
+keratocyte,70.391289,0.291214,138.750427,gene,IVF-PQ,20
+medullary thymic epithelial cell,106.555290,0.422092,183.796982,gene,IVF-PQ,20
+myometrial cell,38.842037,0.203997,,gene,IVF-PQ,20
+respiratory tract goblet cell,47.027431,0.193639,143.675613,gene,IVF-PQ,20
+intermediate monocyte,20.439653,0.141858,73.341293,gene,IVF-PQ,20
+pancreatic stellate cell,59.515099,0.210502,,gene,IVF-PQ,20
+peritubular myoid cell,218.967621,0.511941,,gene,IVF-PQ,20
+adventitial cell,52.512787,0.196915,131.788956,gene,IVF-PQ,20
+intrahepatic cholangiocyte,68.641182,0.211240,,gene,IVF-PQ,20
+vein endothelial cell,41.105343,0.191676,109.215332,gene,IVF-PQ,20
+fibroblast of cardiac tissue,65.490211,0.251837,146.850357,gene,IVF-PQ,20
+mesenchymal stem cell of adipose tissue,39.803688,0.211580,112.955444,gene,IVF-PQ,20
+Schwann cell,79.719055,0.388181,104.550705,gene,IVF-PQ,20
+retinal blood vessel endothelial cell,55.567207,0.265104,119.386925,gene,IVF-PQ,20
+retinal pigment epithelial cell,60.025333,0.191281,,gene,IVF-PQ,20
+bronchial smooth muscle cell,58.247601,0.278967,162.884064,gene,IVF-PQ,20
+acinar cell of salivary gland,31.041454,0.084304,,gene,IVF-PQ,20
+tongue muscle cell,66.151093,0.333413,,gene,IVF-PQ,20
+ionocyte,72.649811,0.330541,,gene,IVF-PQ,20
+hematopoietic precursor cell,29.864208,0.184798,60.063400,gene,IVF-PQ,20
+skeletal muscle satellite stem cell,35.711411,0.239881,107.114891,gene,IVF-PQ,20
+mural cell,70.870285,0.275946,,gene,IVF-PQ,20
+salivary gland cell,55.277756,0.210597,,gene,IVF-PQ,20
+enteroendocrine cell of small intestine,118.764534,0.342686,198.676620,gene,IVF-PQ,20
+paneth cell of colon,37.683048,0.213568,,gene,IVF-PQ,20
+transit amplifying cell of colon,41.591503,0.241378,73.065445,gene,IVF-PQ,20
+transit amplifying cell of small intestine,28.682251,0.225478,83.405060,gene,IVF-PQ,20
+intestinal crypt stem cell of small intestine,36.055931,0.199542,97.283768,gene,IVF-PQ,20
+colon macrophage,29.804945,0.180065,51.630501,gene,IVF-PQ,20
+tuft cell of colon,57.756985,0.318233,126.088974,gene,IVF-PQ,20
+intestinal crypt stem cell of colon,32.079681,0.180409,65.464180,gene,IVF-PQ,20
+myo-medullary thymic epithelial cell,68.784134,0.337971,237.549057,gene,IVF-PQ,20
+neuro-medullary thymic epithelial cell,213.797424,0.411249,321.763458,gene,IVF-PQ,20
+thymic fibroblast type 1,45.176056,0.208593,126.969345,gene,IVF-PQ,20
+thymic fibroblast type 2,37.816113,0.180293,104.763115,gene,IVF-PQ,20
+progenitor cell of mammary luminal epithelium,46.397255,0.152588,,gene,IVF-PQ,20
+cardiac endothelial cell,51.146671,0.198678,117.224541,gene,IVF-PQ,20
+pulmonary ionocyte,76.330376,0.446126,146.892670,gene,IVF-PQ,20
+blood vessel smooth muscle cell,36.227127,0.209068,,gene,IVF-PQ,20
+intestinal tuft cell,48.183197,0.232228,124.258202,gene,IVF-PQ,20
+lung multiciliated epithelial cell,64.194756,0.180286,132.177063,gene,IVF-PQ,20
+large intestine goblet cell,48.997280,0.229580,99.816628,gene,IVF-PQ,20
+tracheal goblet cell,85.675140,0.233717,132.366531,gene,IVF-PQ,20
+serous cell of epithelium of trachea,48.470051,0.313124,162.963364,gene,IVF-PQ,20
+serous cell of epithelium of bronchus,87.346947,0.224597,172.360916,gene,IVF-PQ,20
+enterocyte of epithelium proper of small intestine,31.669794,0.207499,,gene,IVF-PQ,20
+enterocyte of epithelium proper of duodenum,30.498863,0.104825,83.229713,gene,IVF-PQ,20
+enterocyte of epithelium proper of ileum,32.702324,0.105231,,gene,IVF-PQ,20
+paneth cell of epithelium of small intestine,27.552868,0.092885,94.707314,gene,IVF-PQ,20
+endothelial cell of arteriole,64.498772,0.283962,,gene,IVF-PQ,20
+endothelial cell of artery,53.656406,0.228318,132.503326,gene,IVF-PQ,20
+endothelial cell of venule,53.662224,0.255320,122.843300,gene,IVF-PQ,20
+conjunctival epithelial cell,53.373192,0.230992,113.629959,gene,IVF-PQ,20
+small intestine goblet cell,41.612076,0.156532,116.971779,gene,IVF-PQ,20
+bladder urothelial cell,23.997131,0.157642,112.842308,gene,IVF-PQ,20
+colon endothelial cell,61.950211,0.283001,105.196228,gene,IVF-PQ,20
+ventricular cardiac muscle cell,37.489632,0.136138,264.207550,gene,IVF-PQ,20
+ovarian surface epithelial cell,41.580662,0.317582,,gene,IVF-PQ,20
+fibroblast of breast,50.797508,0.254275,,gene,IVF-PQ,20
+alveolar adventitial fibroblast,71.528656,0.309077,177.469406,gene,IVF-PQ,20
+BEST4+ enterocyte,48.534100,0.192585,112.404854,gene,IVF-PQ,20
+enteroglial cell,73.945366,0.273532,148.663208,gene,IVF-PQ,20
+male germ cell,235.088989,0.641639,,gene,IVF centroid only,20
+spermatocyte,153.375259,0.242382,,gene,IVF centroid only,20
+spermatid,123.737152,0.144580,,gene,IVF centroid only,20
+spermatogonium,168.811737,0.601747,,gene,IVF centroid only,20
+oocyte,142.102676,0.934728,,gene,IVF centroid only,20
+hematopoietic stem cell,58.302559,0.545791,59.803555,gene,IVF centroid only,20
+erythroid progenitor cell,46.216896,0.392731,41.387875,gene,IVF centroid only,20
+common myeloid progenitor,58.229538,0.546590,47.840122,gene,IVF centroid only,20
+fibroblast,79.088913,0.394294,110.862556,gene,IVF centroid only,20
+epithelial cell,85.754860,0.366577,131.051315,gene,IVF centroid only,20
+ciliated epithelial cell,104.096359,0.356152,,gene,IVF centroid only,20
+duct epithelial cell,77.161690,0.305030,,gene,IVF centroid only,20
+mesothelial cell,80.608955,0.372620,111.667953,gene,IVF centroid only,20
+T cell,37.445087,0.625697,44.464043,gene,IVF centroid only,20
+granulocyte,73.068962,0.468503,,gene,IVF centroid only,20
+mast cell,60.671654,0.419996,83.789444,gene,IVF centroid only,20
+mononuclear phagocyte,62.502655,0.359713,,gene,IVF centroid only,20
+endothelial cell,94.272499,0.431000,107.976425,gene,IVF centroid only,20
+glial cell,112.748703,0.440264,,gene,IVF centroid only,20
+microglial cell,78.046326,0.554916,97.675972,gene,IVF centroid only,20
+mesenchymal stem cell,66.848213,0.349962,110.573097,gene,IVF centroid only,20
+melanocyte,87.852699,0.591491,,gene,IVF centroid only,20
+glandular secretory epithelial cell,90.218086,0.644452,,gene,IVF centroid only,20
+club cell,81.968948,0.364870,126.156151,gene,IVF centroid only,20
+enteroendocrine cell,207.204391,0.751794,,gene,IVF centroid only,20
+type B pancreatic cell,182.647995,0.641013,,gene,IVF centroid only,20
+pancreatic A cell,212.721481,0.594305,,gene,IVF centroid only,20
+pancreatic D cell,188.364426,0.599792,,gene,IVF centroid only,20
+Leydig cell,293.921448,0.785829,,gene,IVF centroid only,20
+hepatocyte,70.732048,0.149760,,gene,IVF centroid only,20
+myoepithelial cell,117.419312,0.454337,,gene,IVF centroid only,20
+myofibroblast cell,90.983765,0.443675,153.289337,gene,IVF centroid only,20
+muscle cell,114.276970,0.230072,181.419647,gene,IVF centroid only,20
+slow muscle cell,205.102814,0.348790,165.475525,gene,IVF centroid only,20
+fast muscle cell,141.629456,0.283132,191.331299,gene,IVF centroid only,20
+smooth muscle cell,82.626274,0.340424,102.219635,gene,IVF centroid only,20
+enterocyte of epithelium of large intestine,49.961658,0.286085,71.734871,gene,IVF centroid only,20
+taste receptor cell,207.700958,0.545609,,gene,IVF centroid only,20
+erythrocyte,20.380686,0.106091,18.502607,gene,IVF centroid only,20
+platelet,77.648964,0.258834,78.275711,gene,IVF centroid only,20
+macrophage,60.686199,0.368377,79.975830,gene,IVF centroid only,20
+B cell,31.526699,0.452138,37.061680,gene,IVF centroid only,20
+stratified squamous epithelial cell,68.282829,0.170104,,gene,IVF centroid only,20
+eye photoreceptor cell,91.415367,0.188229,102.029953,gene,IVF centroid only,20
+sebocyte,149.405792,0.661407,,gene,IVF centroid only,20
+mucus secreting cell,115.058212,0.446140,179.813492,gene,IVF centroid only,20
+vascular associated smooth muscle cell,96.201057,0.450784,155.663071,gene,IVF centroid only,20
+tendon cell,112.773499,0.581811,156.742920,gene,IVF centroid only,20
+Langerhans cell,73.281921,0.621305,,gene,IVF centroid only,20
+stromal cell,91.464630,0.402392,,gene,IVF centroid only,20
+theca cell,58.678001,0.396898,,gene,IVF centroid only,20
+enterochromaffin-like cell,144.858353,0.628454,214.024612,gene,IVF centroid only,20
+neuron,152.289871,0.406417,,gene,IVF centroid only,20
+corneal epithelial cell,63.751869,0.250568,92.085930,gene,IVF centroid only,20
+monocyte,52.676281,0.337627,52.475189,gene,IVF centroid only,20
+acinar cell,63.785103,0.169526,90.771294,gene,IVF centroid only,20
+natural killer cell,48.535175,0.396352,65.635971,gene,IVF centroid only,20
+"CD4-positive, alpha-beta T cell",30.476757,0.579987,37.488522,gene,IVF centroid only,20
+"CD8-positive, alpha-beta T cell",40.944927,0.532763,53.654591,gene,IVF centroid only,20
+hepatic stellate cell,182.639908,0.542667,,gene,IVF centroid only,20
+Mueller cell,186.462936,0.456673,241.636658,gene,IVF centroid only,20
+basal cell,60.962475,0.310978,123.540665,gene,IVF centroid only,20
+pericyte,91.815620,0.355460,136.034088,gene,IVF centroid only,20
+radial glial cell,95.679840,0.508845,116.375412,gene,IVF centroid only,20
+leukocyte,82.640091,0.442423,,gene,IVF centroid only,20
+retina horizontal cell,109.250793,0.275351,223.751175,gene,IVF centroid only,20
+retinal bipolar neuron,339.463654,0.768775,245.559204,gene,IVF centroid only,20
+myeloid leukocyte,76.354805,0.461672,67.260124,gene,IVF centroid only,20
+basophil,56.600307,0.340697,102.697418,gene,IVF centroid only,20
+neutrophil,59.719101,0.319652,86.674728,gene,IVF centroid only,20
+myeloid dendritic cell,67.176857,0.506264,45.960869,gene,IVF centroid only,20
+plasmacytoid dendritic cell,85.390488,0.660927,55.154724,gene,IVF centroid only,20
+plasma cell,69.150505,0.304989,76.541260,gene,IVF centroid only,20
+gamma-delta T cell,35.263222,0.442131,44.056679,gene,IVF centroid only,20
+"CD4-positive, alpha-beta thymocyte",23.983473,0.620566,46.287842,gene,IVF centroid only,20
+"CD8-positive, alpha-beta thymocyte",43.325314,0.640228,50.959282,gene,IVF centroid only,20
+mature NK T cell,49.243454,0.479353,62.303288,gene,IVF centroid only,20
+regulatory T cell,35.076561,0.556261,39.611843,gene,IVF centroid only,20
+vestibular dark cell,132.086914,0.879717,,gene,IVF centroid only,20
+classical monocyte,31.355253,0.228347,47.241631,gene,IVF centroid only,20
+tissue-resident macrophage,94.799156,0.387940,,gene,IVF centroid only,20
+non-classical monocyte,45.696804,0.504601,61.108707,gene,IVF centroid only,20
+thymocyte,45.394073,0.675307,61.538223,gene,IVF centroid only,20
+"naive thymus-derived CD4-positive, alpha-beta T cell",26.976336,0.574801,28.824883,gene,IVF centroid only,20
+"activated CD4-positive, alpha-beta T cell",47.161098,0.541635,51.667248,gene,IVF centroid only,20
+"naive thymus-derived CD8-positive, alpha-beta T cell",32.676281,0.527461,45.134388,gene,IVF centroid only,20
+"activated CD8-positive, alpha-beta T cell",48.593380,0.553538,51.746670,gene,IVF centroid only,20
+hematopoietic cell,132.092621,0.657944,,gene,IVF centroid only,20
+innate lymphoid cell,60.307816,0.624362,64.929131,gene,IVF centroid only,20
+pulmonary alveolar type 1 cell,64.855186,0.300250,122.911499,gene,IVF centroid only,20
+pulmonary alveolar type 2 cell,54.404358,0.196639,83.741379,gene,IVF centroid only,20
+pancreatic acinar cell,37.537144,0.065527,,gene,IVF centroid only,20
+pancreatic ductal cell,68.953201,0.216700,,gene,IVF centroid only,20
+interstitial cell of Cajal,158.373260,0.559413,,gene,IVF centroid only,20
+regular atrial cardiac myocyte,58.262943,0.202409,,gene,IVF centroid only,20
+stromal cell of ovary,51.027935,0.474012,,gene,IVF centroid only,20
+endothelial cell of lymphatic vessel,103.693375,0.476770,141.819000,gene,IVF centroid only,20
+endothelial cell of vascular tree,149.737518,0.687045,,gene,IVF centroid only,20
+capillary endothelial cell,92.863762,0.392890,148.403076,gene,IVF centroid only,20
+multiciliated columnar cell of tracheobronchial tree,101.377068,0.268873,172.909225,gene,IVF centroid only,20
+epithelial cell of uterus,81.936676,0.542539,,gene,IVF centroid only,20
+pancreatic PP cell,175.645981,0.659676,,gene,IVF centroid only,20
+type L enteroendocrine cell,187.893127,0.715563,188.328278,gene,IVF centroid only,20
+supporting cell of vestibular epithelium,138.130875,0.809917,,gene,IVF centroid only,20
+connective tissue cell,138.805710,0.480544,113.638451,gene,IVF centroid only,20
+luminal epithelial cell of mammary gland,68.141815,0.427187,,gene,IVF centroid only,20
+luminal cell of prostate epithelium,49.307785,0.229607,,gene,IVF centroid only,20
+basal cell of prostate epithelium,61.338139,0.365030,,gene,IVF centroid only,20
+keratocyte,124.434860,0.517192,138.750427,gene,IVF centroid only,20
+medullary thymic epithelial cell,172.479935,0.708025,183.796982,gene,IVF centroid only,20
+myometrial cell,75.515137,0.395342,,gene,IVF centroid only,20
+respiratory tract goblet cell,82.832939,0.341773,143.675613,gene,IVF centroid only,20
+intermediate monocyte,46.756638,0.330746,73.341293,gene,IVF centroid only,20
+pancreatic stellate cell,101.742889,0.361683,,gene,IVF centroid only,20
+peritubular myoid cell,304.620270,0.723815,,gene,IVF centroid only,20
+adventitial cell,102.563957,0.385498,131.788956,gene,IVF centroid only,20
+intrahepatic cholangiocyte,110.394348,0.343469,,gene,IVF centroid only,20
+vein endothelial cell,80.144081,0.373173,109.215332,gene,IVF centroid only,20
+fibroblast of cardiac tissue,109.496460,0.423882,146.850357,gene,IVF centroid only,20
+mesenchymal stem cell of adipose tissue,76.952095,0.412740,112.955444,gene,IVF centroid only,20
+Schwann cell,132.600952,0.649466,104.550705,gene,IVF centroid only,20
+retinal blood vessel endothelial cell,102.827820,0.492234,119.386925,gene,IVF centroid only,20
+retinal pigment epithelial cell,89.509995,0.284231,,gene,IVF centroid only,20
+bronchial smooth muscle cell,104.823952,0.505342,162.884064,gene,IVF centroid only,20
+acinar cell of salivary gland,60.679920,0.162308,,gene,IVF centroid only,20
+tongue muscle cell,120.734688,0.616946,,gene,IVF centroid only,20
+ionocyte,132.631683,0.604076,,gene,IVF centroid only,20
+hematopoietic precursor cell,63.787357,0.396029,60.063400,gene,IVF centroid only,20
+skeletal muscle satellite stem cell,65.198868,0.444073,107.114891,gene,IVF centroid only,20
+mural cell,126.291496,0.490435,,gene,IVF centroid only,20
+salivary gland cell,100.351410,0.376612,,gene,IVF centroid only,20
+enteroendocrine cell of small intestine,178.015518,0.514504,198.676620,gene,IVF centroid only,20
+paneth cell of colon,69.812531,0.395373,,gene,IVF centroid only,20
+transit amplifying cell of colon,72.384727,0.422532,73.065445,gene,IVF centroid only,20
+transit amplifying cell of small intestine,49.609844,0.389980,83.405060,gene,IVF centroid only,20
+intestinal crypt stem cell of small intestine,63.161739,0.346952,97.283768,gene,IVF centroid only,20
+colon macrophage,70.072250,0.425050,51.630501,gene,IVF centroid only,20
+tuft cell of colon,94.953217,0.520825,126.088974,gene,IVF centroid only,20
+intestinal crypt stem cell of colon,58.432396,0.328123,65.464180,gene,IVF centroid only,20
+myo-medullary thymic epithelial cell,142.829300,0.701791,237.549057,gene,IVF centroid only,20
+neuro-medullary thymic epithelial cell,268.412445,0.539993,321.763458,gene,IVF centroid only,20
+thymic fibroblast type 1,89.686684,0.413707,126.969345,gene,IVF centroid only,20
+thymic fibroblast type 2,72.890160,0.347133,104.763115,gene,IVF centroid only,20
+progenitor cell of mammary luminal epithelium,66.699394,0.220679,,gene,IVF centroid only,20
+cardiac endothelial cell,91.732468,0.357085,117.224541,gene,IVF centroid only,20
+pulmonary ionocyte,147.644485,0.860508,146.892670,gene,IVF centroid only,20
+blood vessel smooth muscle cell,72.656654,0.421950,,gene,IVF centroid only,20
+intestinal tuft cell,81.021729,0.388511,124.258202,gene,IVF centroid only,20
+lung multiciliated epithelial cell,99.708961,0.277528,132.177063,gene,IVF centroid only,20
+large intestine goblet cell,88.264862,0.412876,99.816628,gene,IVF centroid only,20
+tracheal goblet cell,158.751404,0.446574,132.366531,gene,IVF centroid only,20
+serous cell of epithelium of trachea,83.025299,0.537606,162.963364,gene,IVF centroid only,20
+serous cell of epithelium of bronchus,155.614532,0.399906,172.360916,gene,IVF centroid only,20
+enterocyte of epithelium proper of small intestine,53.719517,0.348764,,gene,IVF centroid only,20
+enterocyte of epithelium proper of duodenum,50.079113,0.171945,83.229713,gene,IVF centroid only,20
+enterocyte of epithelium proper of ileum,54.396252,0.175063,,gene,IVF centroid only,20
+paneth cell of epithelium of small intestine,49.202805,0.165702,94.707314,gene,IVF centroid only,20
+endothelial cell of arteriole,119.839241,0.530650,,gene,IVF centroid only,20
+endothelial cell of artery,103.254402,0.438875,132.503326,gene,IVF centroid only,20
+endothelial cell of venule,101.346161,0.482578,122.843300,gene,IVF centroid only,20
+conjunctival epithelial cell,93.284386,0.405903,113.629959,gene,IVF centroid only,20
+small intestine goblet cell,70.002968,0.263754,116.971779,gene,IVF centroid only,20
+bladder urothelial cell,44.457603,0.291478,112.842308,gene,IVF centroid only,20
+colon endothelial cell,120.624763,0.552659,105.196228,gene,IVF centroid only,20
+ventricular cardiac muscle cell,61.040039,0.222847,264.207550,gene,IVF centroid only,20
+ovarian surface epithelial cell,80.904274,0.622982,,gene,IVF centroid only,20
+fibroblast of breast,99.787079,0.500255,,gene,IVF centroid only,20
+alveolar adventitial fibroblast,127.307785,0.550903,177.469406,gene,IVF centroid only,20
+BEST4+ enterocyte,82.095757,0.325575,112.404854,gene,IVF centroid only,20
+enteroglial cell,127.615807,0.471103,148.663208,gene,IVF centroid only,20

@@ -1,0 +1,21 @@
+# Raw & preprocessed datasets (downloaded from CZ CELLxGENE Discover / Census)
+data/
+*.h5ad
+*.f32
+*.npy
+*.npz
+
+# Pretrained foundation model weights & third-party external packages
+models/
+external/
+
+# Census download progress marker
+census/done.txt
+
+# Python / R caches & logs
+__pycache__/
+*.py[cod]
+.ruff_cache/
+*.log
+.Rhistory
+.RData

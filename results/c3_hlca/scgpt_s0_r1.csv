@@ -1,0 +1,3 @@
+space,method,bytes,R@10,macroF1,LP@10,rare_LP@10,ms/query,bACC common>1%,bACC mid0.1-1%,bACC rare<0.1%,n_missing,code_B,ser_B,disk_B,build_s,rare_R@10
+scGPT,exact,2048,1.0000,0.7073,0.6497,0.5427,0.9569,0.8179,0.6233,0.5555,0,2048,2048.0000,0.0000,,1.0000
+scGPT,OPQ,16,0.5370,0.6855,0.6300,0.5076,0.2502,0.8142,0.5967,0.5272,0,16,18.9231,0.0000,131.7604,0.5919

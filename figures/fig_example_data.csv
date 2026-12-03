@@ -1,0 +1,168 @@
+cell_type,atlas,share,delta
+hematopoietic stem cell,Tabula Sapiens (10x),0.00039733,-0.03
+erythroid progenitor cell,Tabula Sapiens (10x),0.000626478,-0.11
+common myeloid progenitor,Tabula Sapiens (10x),0.00033216,-0.0266
+fibroblast,Tabula Sapiens (10x),0.0791728,0
+epithelial cell,Tabula Sapiens (10x),0.00171125,-0.0322
+mesothelial cell,Tabula Sapiens (10x),0.000345824,0.1334
+T cell,Tabula Sapiens (10x),0.00560572,-0.005
+mast cell,Tabula Sapiens (10x),0.00533137,-0.12
+endothelial cell,Tabula Sapiens (10x),0.0295664,0.075
+microglial cell,Tabula Sapiens (10x),0.000301677,0
+mesenchymal stem cell,Tabula Sapiens (10x),0.0151868,-0.045
+club cell,Tabula Sapiens (10x),0.000547643,0.005
+myofibroblast cell,Tabula Sapiens (10x),0.00347611,0.06
+muscle cell,Tabula Sapiens (10x),0.000416251,-0.6
+slow muscle cell,Tabula Sapiens (10x),0.000109318,-0.0417
+fast muscle cell,Tabula Sapiens (10x),0.000420455,0.0416
+smooth muscle cell,Tabula Sapiens (10x),0.0153308,0.03
+enterocyte of epithelium of large intestine,Tabula Sapiens (10x),0.00149787,-0.075
+erythrocyte,Tabula Sapiens (10x),0.0146644,0.005
+platelet,Tabula Sapiens (10x),0.000345824,0.0085
+macrophage,Tabula Sapiens (10x),0.0597257,-0.04
+B cell,Tabula Sapiens (10x),0.105063,0.005
+eye photoreceptor cell,Tabula Sapiens (10x),0.00121827,0
+mucus secreting cell,Tabula Sapiens (10x),0.000146108,-0.1539
+vascular associated smooth muscle cell,Tabula Sapiens (10x),0.00497083,-0.2692
+tendon cell,Tabula Sapiens (10x),0.000265938,-0.1652
+enterochromaffin-like cell,Tabula Sapiens (10x),9.46024e-06,-0.8236
+corneal epithelial cell,Tabula Sapiens (10x),0.00284438,0
+monocyte,Tabula Sapiens (10x),0.0155358,0.03
+acinar cell,Tabula Sapiens (10x),0.00125191,-0.0093
+natural killer cell,Tabula Sapiens (10x),0.0113617,0.05
+"CD4-positive, alpha-beta T cell",Tabula Sapiens (10x),0.0882567,-0.065
+"CD8-positive, alpha-beta T cell",Tabula Sapiens (10x),0.0693331,0.16
+Mueller cell,Tabula Sapiens (10x),0.000172387,-0.36
+basal cell,Tabula Sapiens (10x),0.022097,-0.01
+pericyte,Tabula Sapiens (10x),0.00881169,-0.02
+radial glial cell,Tabula Sapiens (10x),2.10228e-06,0
+retina horizontal cell,Tabula Sapiens (10x),2.10228e-06,0
+retinal bipolar neuron,Tabula Sapiens (10x),4.73012e-05,-0.1
+myeloid leukocyte,Tabula Sapiens (10x),0.00105114,0
+basophil,Tabula Sapiens (10x),0.00141483,-0.31
+neutrophil,Tabula Sapiens (10x),0.0708992,0.05
+myeloid dendritic cell,Tabula Sapiens (10x),0.000289063,-0.0362
+plasmacytoid dendritic cell,Tabula Sapiens (10x),9.1449e-05,-0.1429
+plasma cell,Tabula Sapiens (10x),0.0256404,0.015
+gamma-delta T cell,Tabula Sapiens (10x),0.00204972,-0.1875
+"CD4-positive, alpha-beta thymocyte",Tabula Sapiens (10x),0.00398802,0.295
+"CD8-positive, alpha-beta thymocyte",Tabula Sapiens (10x),0.000449887,0.12
+mature NK T cell,Tabula Sapiens (10x),0.00477952,0.075
+regulatory T cell,Tabula Sapiens (10x),0.00264992,0.0233
+classical monocyte,Tabula Sapiens (10x),0.0152415,-0.01
+non-classical monocyte,Tabula Sapiens (10x),0.000605455,-0.1
+thymocyte,Tabula Sapiens (10x),0.000368949,0.4459
+"naive thymus-derived CD4-positive, alpha-beta T cell",Tabula Sapiens (10x),0.00843433,-0.005
+"activated CD4-positive, alpha-beta T cell",Tabula Sapiens (10x),0.000543438,0
+"naive thymus-derived CD8-positive, alpha-beta T cell",Tabula Sapiens (10x),0.000482472,-0.04
+"activated CD8-positive, alpha-beta T cell",Tabula Sapiens (10x),0.00103537,0.0621
+innate lymphoid cell,Tabula Sapiens (10x),0.000195512,0
+pulmonary alveolar type 1 cell,Tabula Sapiens (10x),0.00316077,0
+pulmonary alveolar type 2 cell,Tabula Sapiens (10x),0.00731066,0.01
+endothelial cell of lymphatic vessel,Tabula Sapiens (10x),0.00227151,0.037
+capillary endothelial cell,Tabula Sapiens (10x),0.00870447,0.015
+multiciliated columnar cell of tracheobronchial tree,Tabula Sapiens (10x),0.000610711,-0.2143
+type L enteroendocrine cell,Tabula Sapiens (10x),1.15625e-05,-0.0626
+connective tissue cell,Tabula Sapiens (10x),4.20455e-06,0
+keratocyte,Tabula Sapiens (10x),0.00056341,-0.085
+medullary thymic epithelial cell,Tabula Sapiens (10x),7.35796e-06,0
+respiratory tract goblet cell,Tabula Sapiens (10x),0.000523467,-0.055
+intermediate monocyte,Tabula Sapiens (10x),0.00370526,0.015
+adventitial cell,Tabula Sapiens (10x),0.000613865,0
+vein endothelial cell,Tabula Sapiens (10x),0.0031881,-0.11
+fibroblast of cardiac tissue,Tabula Sapiens (10x),0.00198455,0.4
+mesenchymal stem cell of adipose tissue,Tabula Sapiens (10x),0.0039281,0
+Schwann cell,Tabula Sapiens (10x),0.000235455,0.0115
+retinal blood vessel endothelial cell,Tabula Sapiens (10x),0.00154938,-0.08
+bronchial smooth muscle cell,Tabula Sapiens (10x),0.000154517,-0.2
+hematopoietic precursor cell,Tabula Sapiens (10x),0.0020287,-0.235
+skeletal muscle satellite stem cell,Tabula Sapiens (10x),0.00313554,0.075
+enteroendocrine cell of small intestine,Tabula Sapiens (10x),0.000199716,-0.0678
+transit amplifying cell of colon,Tabula Sapiens (10x),0.000115625,0.0236
+transit amplifying cell of small intestine,Tabula Sapiens (10x),3.15341e-05,0
+intestinal crypt stem cell of small intestine,Tabula Sapiens (10x),0.000293267,0.16
+colon macrophage,Tabula Sapiens (10x),0.000324802,0
+tuft cell of colon,Tabula Sapiens (10x),7.56819e-05,-0.36
+intestinal crypt stem cell of colon,Tabula Sapiens (10x),0.000419404,-0.03
+myo-medullary thymic epithelial cell,Tabula Sapiens (10x),1.05114e-06,0
+neuro-medullary thymic epithelial cell,Tabula Sapiens (10x),4.83523e-05,0.8652
+thymic fibroblast type 1,Tabula Sapiens (10x),0.00288012,0.12
+thymic fibroblast type 2,Tabula Sapiens (10x),0.00433699,0.038
+cardiac endothelial cell,Tabula Sapiens (10x),0.010155,-0.01
+pulmonary ionocyte,Tabula Sapiens (10x),6.30683e-06,0.1176
+intestinal tuft cell,Tabula Sapiens (10x),0.000370001,0.012
+lung multiciliated epithelial cell,Tabula Sapiens (10x),0.000743154,0.025
+large intestine goblet cell,Tabula Sapiens (10x),0.00126347,0.04
+tracheal goblet cell,Tabula Sapiens (10x),0.000155568,0
+serous cell of epithelium of trachea,Tabula Sapiens (10x),0.000322699,-0.0526
+serous cell of epithelium of bronchus,Tabula Sapiens (10x),5.25569e-06,0
+enterocyte of epithelium proper of duodenum,Tabula Sapiens (10x),0.0116235,0.06
+paneth cell of epithelium of small intestine,Tabula Sapiens (10x),0.00112156,-0.175
+endothelial cell of artery,Tabula Sapiens (10x),0.00270563,-0.155
+endothelial cell of venule,Tabula Sapiens (10x),2.83807e-05,-0.0417
+conjunctival epithelial cell,Tabula Sapiens (10x),0.00980081,-0.01
+small intestine goblet cell,Tabula Sapiens (10x),0.00190466,-0.173
+bladder urothelial cell,Tabula Sapiens (10x),0.0270048,0.02
+colon endothelial cell,Tabula Sapiens (10x),0.000243864,0
+ventricular cardiac muscle cell,Tabula Sapiens (10x),0.00272665,0
+alveolar adventitial fibroblast,Tabula Sapiens (10x),0.000886109,-0.0059
+BEST4+ enterocyte,Tabula Sapiens (10x),0.00160614,0.005
+enteroglial cell,Tabula Sapiens (10x),0.000973354,0
+Basal resting,HLCA core,0.0654282,0.01
+Suprabasal,HLCA core,0.0729505,-0.035
+Hillock-like,HLCA core,0.00835483,0.0577
+Deuterosomal,HLCA core,0.00161856,-0.1504
+Multiciliated (nasal),HLCA core,0.0079999,-0.035
+Multiciliated (non-nasal),HLCA core,0.0578631,0.045
+Club (non-nasal),HLCA core,0.0143013,-0.02
+Club (nasal),HLCA core,0.0417816,-0.055
+Goblet (nasal),HLCA core,0.0572908,-0.015
+Goblet (bronchial),HLCA core,0.00309589,0
+Goblet (subsegmental),HLCA core,0.00170033,-0.0189
+AT0,HLCA core,0.00234887,-0.0057
+pre-TB secretory,HLCA core,0.00715066,-0.045
+Ionocyte,HLCA core,0.000968164,-0.025
+Tuft,HLCA core,0.000282459,0
+Neuroendocrine,HLCA core,0.000286175,-0.8
+SMG serous (bronchial),HLCA core,0.00259602,0
+SMG mucous,HLCA core,0.000981172,0.1111
+SMG duct,HLCA core,0.00233957,0
+AT1,HLCA core,0.0137122,0.03
+AT2,HLCA core,0.104458,-0.005
+AT2 proliferating,HLCA core,0.00163529,-0.25
+EC arterial,HLCA core,0.0126084,0.05
+EC aerocyte capillary,HLCA core,0.0119376,0.05
+EC general capillary,HLCA core,0.0275676,0.205
+EC venous systemic,HLCA core,0.0117741,-0.03
+EC venous pulmonary,HLCA core,0.0102726,0.15
+Lymphatic EC mature,HLCA core,0.00608029,0.03
+Lymphatic EC proliferating,HLCA core,2.97325e-05,0
+Lymphatic EC differentiating,HLCA core,0.00103135,0.1818
+Peribronchial fibroblasts,HLCA core,0.00283388,0.2708
+Adventitial fibroblasts,HLCA core,0.0185401,0.05
+Alveolar fibroblasts,HLCA core,0.00934343,0.0909
+Pericytes,HLCA core,0.00542804,0.1081
+Subpleural fibroblasts,HLCA core,0.000438554,-0.525
+Myofibroblasts,HLCA core,0.00128965,-0.0909
+Smooth muscle,HLCA core,0.00531654,0.1333
+Smooth muscle FAM83D+,HLCA core,0.000537043,0
+Mesothelium,HLCA core,0.000256443,0
+B cells,HLCA core,0.00812626,0.0942
+Plasma cells,HLCA core,0.00307174,-0.0166
+CD4 T cells,HLCA core,0.0386206,0.07
+CD8 T cells,HLCA core,0.0526655,0.265
+T cells proliferating,HLCA core,0.000899408,-0.75
+NK cells,HLCA core,0.0311634,0.015
+DC1,HLCA core,0.000587217,-0.1667
+DC2,HLCA core,0.0160332,0.085
+Migratory DCs,HLCA core,0.000566775,-0.1429
+Plasmacytoid DCs,HLCA core,0.00100905,0.1111
+Alveolar macrophages,HLCA core,0.113303,-0.025
+Alveolar Mph CCL3+,HLCA core,0.0149257,-0.0909
+Alveolar Mph MT-positive,HLCA core,0.00221507,-0.0909
+Alveolar Mph proliferating,HLCA core,0.00175979,-0.1667
+Monocyte-derived Mph,HLCA core,0.048241,0
+Interstitial Mph perivascular,HLCA core,0.0086057,0.2298
+Classical monocytes,HLCA core,0.0319903,0.02
+Non-classical monocytes,HLCA core,0.0157545,0.06
+Mast cells,HLCA core,0.0121532,0.0241

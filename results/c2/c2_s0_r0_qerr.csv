@@ -1,0 +1,2041 @@
+cell_type,qerr,qerr_rel,d10_query,space,method,bytes
+male germ cell,449.897095,0.146932,,PCA80,PQ,10
+spermatocyte,1123.072754,0.058388,,PCA80,PQ,10
+spermatid,455.869751,0.023395,,PCA80,PQ,10
+spermatogonium,451.567810,0.110724,,PCA80,PQ,10
+oocyte,413.668427,0.293518,,PCA80,PQ,10
+hematopoietic stem cell,67.116859,0.312843,50.535923,PCA80,PQ,10
+erythroid progenitor cell,93.404861,0.145063,36.699150,PCA80,PQ,10
+common myeloid progenitor,95.270653,0.207149,45.961193,PCA80,PQ,10
+fibroblast,36.654751,0.112216,49.988773,PCA80,PQ,10
+epithelial cell,157.222443,0.083483,100.747795,PCA80,PQ,10
+ciliated epithelial cell,362.416107,0.079880,,PCA80,PQ,10
+duct epithelial cell,63.409290,0.093690,,PCA80,PQ,10
+mesothelial cell,70.794464,0.300892,97.801712,PCA80,PQ,10
+T cell,16.425724,0.148328,17.521008,PCA80,PQ,10
+granulocyte,35.174805,0.123584,,PCA80,PQ,10
+mast cell,42.575653,0.046431,47.077549,PCA80,PQ,10
+mononuclear phagocyte,26.770353,0.075717,,PCA80,PQ,10
+endothelial cell,61.964272,0.099916,56.667526,PCA80,PQ,10
+glial cell,112.819542,0.059972,,PCA80,PQ,10
+microglial cell,54.663879,0.181904,101.513138,PCA80,PQ,10
+mesenchymal stem cell,28.852995,0.086379,46.833664,PCA80,PQ,10
+melanocyte,99.653419,0.206865,,PCA80,PQ,10
+glandular secretory epithelial cell,79.662941,0.249392,,PCA80,PQ,10
+club cell,64.197639,0.078796,96.137062,PCA80,PQ,10
+enteroendocrine cell,434.727020,0.202671,,PCA80,PQ,10
+type B pancreatic cell,846.959106,0.138015,,PCA80,PQ,10
+pancreatic A cell,3579.115479,0.209049,,PCA80,PQ,10
+pancreatic D cell,1583.200806,0.128533,,PCA80,PQ,10
+Leydig cell,266.929535,0.269462,,PCA80,PQ,10
+hepatocyte,64.039230,0.014237,,PCA80,PQ,10
+myoepithelial cell,102.522835,0.253143,,PCA80,PQ,10
+myofibroblast cell,51.785812,0.133112,70.633392,PCA80,PQ,10
+muscle cell,274.553009,0.025562,406.815002,PCA80,PQ,10
+slow muscle cell,563.335083,0.042226,260.349976,PCA80,PQ,10
+fast muscle cell,414.158020,0.050272,252.764481,PCA80,PQ,10
+smooth muscle cell,52.984921,0.081455,50.607201,PCA80,PQ,10
+enterocyte of epithelium of large intestine,48.847401,0.095749,43.202152,PCA80,PQ,10
+taste receptor cell,466.855194,0.189107,,PCA80,PQ,10
+erythrocyte,23.613436,0.036020,12.603804,PCA80,PQ,10
+platelet,339.581390,0.041595,76.267448,PCA80,PQ,10
+macrophage,30.200491,0.091205,44.501690,PCA80,PQ,10
+B cell,10.469499,0.102633,13.752203,PCA80,PQ,10
+stratified squamous epithelial cell,97.015511,0.035144,,PCA80,PQ,10
+eye photoreceptor cell,369.566895,0.018205,163.619537,PCA80,PQ,10
+sebocyte,93.610069,0.157088,,PCA80,PQ,10
+mucus secreting cell,176.739273,0.137923,219.753098,PCA80,PQ,10
+vascular associated smooth muscle cell,49.814926,0.120559,110.329941,PCA80,PQ,10
+tendon cell,35.141449,0.170061,75.141724,PCA80,PQ,10
+Langerhans cell,51.669689,0.199168,,PCA80,PQ,10
+stromal cell,58.336224,0.191680,,PCA80,PQ,10
+theca cell,38.854889,0.093113,,PCA80,PQ,10
+enterochromaffin-like cell,365.811188,0.101610,425.263519,PCA80,PQ,10
+neuron,218.447357,0.051171,,PCA80,PQ,10
+corneal epithelial cell,90.934608,0.049366,77.349899,PCA80,PQ,10
+monocyte,34.056091,0.105208,19.957037,PCA80,PQ,10
+acinar cell,105.430069,0.038441,81.681877,PCA80,PQ,10
+natural killer cell,27.735111,0.072481,28.109617,PCA80,PQ,10
+"CD4-positive, alpha-beta T cell",10.254208,0.123944,13.545270,PCA80,PQ,10
+"CD8-positive, alpha-beta T cell",16.628941,0.109750,21.350859,PCA80,PQ,10
+hepatic stellate cell,149.707291,0.122412,,PCA80,PQ,10
+Mueller cell,1030.897583,0.099116,888.612183,PCA80,PQ,10
+basal cell,51.822659,0.098805,92.621956,PCA80,PQ,10
+pericyte,80.234291,0.067549,73.139503,PCA80,PQ,10
+radial glial cell,53.914322,0.130438,86.491928,PCA80,PQ,10
+leukocyte,79.641495,0.156290,,PCA80,PQ,10
+retina horizontal cell,518.558105,0.034168,863.161316,PCA80,PQ,10
+retinal bipolar neuron,793.552002,0.220714,1146.205811,PCA80,PQ,10
+myeloid leukocyte,44.526253,0.144119,29.264410,PCA80,PQ,10
+basophil,44.060246,0.036222,70.473564,PCA80,PQ,10
+neutrophil,21.557476,0.060369,36.121037,PCA80,PQ,10
+myeloid dendritic cell,58.768814,0.159112,24.132044,PCA80,PQ,10
+plasmacytoid dendritic cell,47.063152,0.217069,48.970528,PCA80,PQ,10
+plasma cell,62.423950,0.079797,70.344940,PCA80,PQ,10
+gamma-delta T cell,14.216795,0.148460,13.827370,PCA80,PQ,10
+"CD4-positive, alpha-beta thymocyte",7.348243,0.090701,14.214500,PCA80,PQ,10
+"CD8-positive, alpha-beta thymocyte",14.516910,0.185487,18.037312,PCA80,PQ,10
+mature NK T cell,24.137518,0.118268,25.500242,PCA80,PQ,10
+regulatory T cell,12.738274,0.109246,15.611047,PCA80,PQ,10
+vestibular dark cell,62.434944,0.332040,,PCA80,PQ,10
+classical monocyte,14.496561,0.082391,19.393105,PCA80,PQ,10
+tissue-resident macrophage,57.306915,0.145994,,PCA80,PQ,10
+non-classical monocyte,16.301292,0.155081,33.599754,PCA80,PQ,10
+thymocyte,19.747356,0.183348,27.138447,PCA80,PQ,10
+"naive thymus-derived CD4-positive, alpha-beta T cell",8.049963,0.106395,9.215503,PCA80,PQ,10
+"activated CD4-positive, alpha-beta T cell",23.424894,0.139803,18.619022,PCA80,PQ,10
+"naive thymus-derived CD8-positive, alpha-beta T cell",10.605708,0.090700,14.397818,PCA80,PQ,10
+"activated CD8-positive, alpha-beta T cell",22.525211,0.137296,21.631323,PCA80,PQ,10
+hematopoietic cell,146.142197,0.122881,,PCA80,PQ,10
+innate lymphoid cell,27.809761,0.240814,28.725842,PCA80,PQ,10
+pulmonary alveolar type 1 cell,52.601624,0.047004,81.680481,PCA80,PQ,10
+pulmonary alveolar type 2 cell,42.039333,0.027737,54.747715,PCA80,PQ,10
+pancreatic acinar cell,59.292187,0.014147,,PCA80,PQ,10
+pancreatic ductal cell,106.018250,0.049123,,PCA80,PQ,10
+interstitial cell of Cajal,65.666626,0.226190,,PCA80,PQ,10
+regular atrial cardiac myocyte,66.494720,0.035587,,PCA80,PQ,10
+stromal cell of ovary,17.005877,0.088005,,PCA80,PQ,10
+endothelial cell of lymphatic vessel,77.558083,0.095803,93.405098,PCA80,PQ,10
+endothelial cell of vascular tree,63.610359,0.234234,,PCA80,PQ,10
+capillary endothelial cell,56.341686,0.076968,74.588982,PCA80,PQ,10
+multiciliated columnar cell of tracheobronchial tree,232.126846,0.039748,291.250702,PCA80,PQ,10
+epithelial cell of uterus,103.024300,0.126469,,PCA80,PQ,10
+pancreatic PP cell,384.309448,0.230531,,PCA80,PQ,10
+type L enteroendocrine cell,438.729584,0.065726,374.037994,PCA80,PQ,10
+supporting cell of vestibular epithelium,102.215050,0.267957,,PCA80,PQ,10
+connective tissue cell,68.193535,0.115871,44.361588,PCA80,PQ,10
+luminal epithelial cell of mammary gland,46.837635,0.134265,,PCA80,PQ,10
+luminal cell of prostate epithelium,47.996696,0.050749,,PCA80,PQ,10
+basal cell of prostate epithelium,45.712189,0.140442,,PCA80,PQ,10
+keratocyte,75.995010,0.161157,107.877533,PCA80,PQ,10
+medullary thymic epithelial cell,103.653664,0.268515,169.770676,PCA80,PQ,10
+myometrial cell,44.128098,0.130122,,PCA80,PQ,10
+respiratory tract goblet cell,143.790161,0.116384,153.058365,PCA80,PQ,10
+intermediate monocyte,21.274624,0.098596,43.540848,PCA80,PQ,10
+pancreatic stellate cell,84.203270,0.132515,,PCA80,PQ,10
+peritubular myoid cell,489.133270,0.200890,,PCA80,PQ,10
+adventitial cell,51.640591,0.147419,68.004829,PCA80,PQ,10
+intrahepatic cholangiocyte,183.972733,0.115918,,PCA80,PQ,10
+vein endothelial cell,43.246975,0.064500,62.673134,PCA80,PQ,10
+fibroblast of cardiac tissue,83.580093,0.133544,103.376419,PCA80,PQ,10
+mesenchymal stem cell of adipose tissue,28.247595,0.132213,39.173790,PCA80,PQ,10
+Schwann cell,217.406509,0.150734,119.607773,PCA80,PQ,10
+retinal blood vessel endothelial cell,69.719803,0.115185,115.142120,PCA80,PQ,10
+retinal pigment epithelial cell,820.516235,0.041630,,PCA80,PQ,10
+bronchial smooth muscle cell,46.722618,0.194170,142.889496,PCA80,PQ,10
+acinar cell of salivary gland,70.351402,0.035854,,PCA80,PQ,10
+tongue muscle cell,90.817307,0.124940,,PCA80,PQ,10
+ionocyte,97.866982,0.190890,,PCA80,PQ,10
+hematopoietic precursor cell,86.097237,0.117510,44.162399,PCA80,PQ,10
+skeletal muscle satellite stem cell,53.096382,0.076166,71.627083,PCA80,PQ,10
+mural cell,67.267738,0.100001,,PCA80,PQ,10
+salivary gland cell,131.647125,0.140517,,PCA80,PQ,10
+enteroendocrine cell of small intestine,692.514160,0.125042,365.925415,PCA80,PQ,10
+paneth cell of colon,94.507011,0.093664,,PCA80,PQ,10
+transit amplifying cell of colon,77.356918,0.152378,87.720932,PCA80,PQ,10
+transit amplifying cell of small intestine,37.516033,0.151281,41.142700,PCA80,PQ,10
+intestinal crypt stem cell of small intestine,54.793465,0.115262,79.151482,PCA80,PQ,10
+colon macrophage,33.502884,0.109361,18.961090,PCA80,PQ,10
+tuft cell of colon,226.917816,0.070092,156.031815,PCA80,PQ,10
+intestinal crypt stem cell of colon,51.978104,0.119062,39.124123,PCA80,PQ,10
+myo-medullary thymic epithelial cell,76.812393,0.372402,310.801331,PCA80,PQ,10
+neuro-medullary thymic epithelial cell,979.975647,0.180918,637.675049,PCA80,PQ,10
+thymic fibroblast type 1,35.794525,0.117447,54.581192,PCA80,PQ,10
+thymic fibroblast type 2,32.651325,0.093458,42.904461,PCA80,PQ,10
+progenitor cell of mammary luminal epithelium,49.978436,0.062299,,PCA80,PQ,10
+cardiac endothelial cell,54.256134,0.065414,65.372116,PCA80,PQ,10
+pulmonary ionocyte,65.638359,0.287369,162.168335,PCA80,PQ,10
+blood vessel smooth muscle cell,33.135235,0.099258,,PCA80,PQ,10
+intestinal tuft cell,333.048920,0.043739,130.869629,PCA80,PQ,10
+lung multiciliated epithelial cell,228.577759,0.041170,161.659195,PCA80,PQ,10
+large intestine goblet cell,83.327904,0.084326,68.315521,PCA80,PQ,10
+tracheal goblet cell,201.303864,0.197045,102.278152,PCA80,PQ,10
+serous cell of epithelium of trachea,100.949028,0.196832,153.531677,PCA80,PQ,10
+serous cell of epithelium of bronchus,174.226105,0.177396,173.747101,PCA80,PQ,10
+enterocyte of epithelium proper of small intestine,30.220322,0.099797,,PCA80,PQ,10
+enterocyte of epithelium proper of duodenum,29.690840,0.022401,37.883766,PCA80,PQ,10
+enterocyte of epithelium proper of ileum,38.800529,0.025356,,PCA80,PQ,10
+paneth cell of epithelium of small intestine,35.315609,0.030281,79.442741,PCA80,PQ,10
+endothelial cell of arteriole,59.833195,0.113883,,PCA80,PQ,10
+endothelial cell of artery,56.353966,0.094035,71.749596,PCA80,PQ,10
+endothelial cell of venule,49.202602,0.091340,70.432716,PCA80,PQ,10
+conjunctival epithelial cell,93.888031,0.124141,116.657684,PCA80,PQ,10
+small intestine goblet cell,92.366356,0.041595,141.521149,PCA80,PQ,10
+bladder urothelial cell,21.356947,0.051339,61.739014,PCA80,PQ,10
+colon endothelial cell,57.230145,0.113368,52.595043,PCA80,PQ,10
+ventricular cardiac muscle cell,72.889664,0.046032,514.850403,PCA80,PQ,10
+ovarian surface epithelial cell,39.463585,0.302381,,PCA80,PQ,10
+fibroblast of breast,46.598789,0.139616,,PCA80,PQ,10
+alveolar adventitial fibroblast,52.031235,0.171628,105.100952,PCA80,PQ,10
+BEST4+ enterocyte,112.449532,0.061643,113.835251,PCA80,PQ,10
+enteroglial cell,111.492744,0.062944,79.723633,PCA80,PQ,10
+male germ cell,437.938232,0.140206,,PCA80,PQ balanced,10
+spermatocyte,678.985779,0.039046,,PCA80,PQ balanced,10
+spermatid,483.795837,0.025226,,PCA80,PQ balanced,10
+spermatogonium,442.929413,0.115200,,PCA80,PQ balanced,10
+oocyte,349.734467,0.255430,,PCA80,PQ balanced,10
+hematopoietic stem cell,52.540367,0.255527,50.535923,PCA80,PQ balanced,10
+erythroid progenitor cell,84.404099,0.129289,36.699150,PCA80,PQ balanced,10
+common myeloid progenitor,73.819153,0.177443,45.961193,PCA80,PQ balanced,10
+fibroblast,36.034161,0.112770,49.988773,PCA80,PQ balanced,10
+epithelial cell,111.905609,0.062117,100.747795,PCA80,PQ balanced,10
+ciliated epithelial cell,359.510620,0.078366,,PCA80,PQ balanced,10
+duct epithelial cell,75.318108,0.110782,,PCA80,PQ balanced,10
+mesothelial cell,65.327065,0.278796,97.801712,PCA80,PQ balanced,10
+T cell,16.638552,0.169192,17.521008,PCA80,PQ balanced,10
+granulocyte,31.874798,0.120095,,PCA80,PQ balanced,10
+mast cell,49.030910,0.055060,47.077549,PCA80,PQ balanced,10
+mononuclear phagocyte,27.577198,0.079087,,PCA80,PQ balanced,10
+endothelial cell,56.810143,0.097058,56.667526,PCA80,PQ balanced,10
+glial cell,103.345276,0.054606,,PCA80,PQ balanced,10
+microglial cell,40.426151,0.182630,101.513138,PCA80,PQ balanced,10
+mesenchymal stem cell,28.630352,0.089139,46.833664,PCA80,PQ balanced,10
+melanocyte,72.647552,0.164930,,PCA80,PQ balanced,10
+glandular secretory epithelial cell,76.356720,0.254789,,PCA80,PQ balanced,10
+club cell,69.384659,0.085322,96.137062,PCA80,PQ balanced,10
+enteroendocrine cell,319.729187,0.143178,,PCA80,PQ balanced,10
+type B pancreatic cell,289.987854,0.067392,,PCA80,PQ balanced,10
+pancreatic A cell,274.381714,0.018798,,PCA80,PQ balanced,10
+pancreatic D cell,295.089691,0.031802,,PCA80,PQ balanced,10
+Leydig cell,171.228928,0.169715,,PCA80,PQ balanced,10
+hepatocyte,62.197365,0.014325,,PCA80,PQ balanced,10
+myoepithelial cell,100.106361,0.247710,,PCA80,PQ balanced,10
+myofibroblast cell,48.798107,0.127792,70.633392,PCA80,PQ balanced,10
+muscle cell,266.757904,0.023919,406.815002,PCA80,PQ balanced,10
+slow muscle cell,299.370972,0.024100,260.349976,PCA80,PQ balanced,10
+fast muscle cell,322.393555,0.036440,252.764481,PCA80,PQ balanced,10
+smooth muscle cell,48.487156,0.076781,50.607201,PCA80,PQ balanced,10
+enterocyte of epithelium of large intestine,47.646305,0.094145,43.202152,PCA80,PQ balanced,10
+taste receptor cell,342.507599,0.141002,,PCA80,PQ balanced,10
+erythrocyte,31.045517,0.051967,12.603804,PCA80,PQ balanced,10
+platelet,246.108963,0.031524,76.267448,PCA80,PQ balanced,10
+macrophage,29.744280,0.093048,44.501690,PCA80,PQ balanced,10
+B cell,11.831827,0.118119,13.752203,PCA80,PQ balanced,10
+stratified squamous epithelial cell,82.054932,0.035914,,PCA80,PQ balanced,10
+eye photoreceptor cell,230.915909,0.010946,163.619537,PCA80,PQ balanced,10
+sebocyte,82.549339,0.146348,,PCA80,PQ balanced,10
+mucus secreting cell,164.067719,0.129430,219.753098,PCA80,PQ balanced,10
+vascular associated smooth muscle cell,49.746284,0.121004,110.329941,PCA80,PQ balanced,10
+tendon cell,34.625435,0.171925,75.141724,PCA80,PQ balanced,10
+Langerhans cell,46.690075,0.187602,,PCA80,PQ balanced,10
+stromal cell,53.893700,0.190661,,PCA80,PQ balanced,10
+theca cell,33.071915,0.085624,,PCA80,PQ balanced,10
+enterochromaffin-like cell,235.934113,0.059941,425.263519,PCA80,PQ balanced,10
+neuron,211.518127,0.049453,,PCA80,PQ balanced,10
+corneal epithelial cell,103.977562,0.060274,77.349899,PCA80,PQ balanced,10
+monocyte,30.336969,0.112486,19.957037,PCA80,PQ balanced,10
+acinar cell,120.970375,0.040923,81.681877,PCA80,PQ balanced,10
+natural killer cell,28.939026,0.075029,28.109617,PCA80,PQ balanced,10
+"CD4-positive, alpha-beta T cell",11.173182,0.141145,13.545270,PCA80,PQ balanced,10
+"CD8-positive, alpha-beta T cell",16.630074,0.117062,21.350859,PCA80,PQ balanced,10
+hepatic stellate cell,140.942734,0.114729,,PCA80,PQ balanced,10
+Mueller cell,464.450928,0.052352,888.612183,PCA80,PQ balanced,10
+basal cell,54.052811,0.104067,92.621956,PCA80,PQ balanced,10
+pericyte,68.338928,0.062288,73.139503,PCA80,PQ balanced,10
+radial glial cell,70.196716,0.165043,86.491928,PCA80,PQ balanced,10
+leukocyte,77.861809,0.152795,,PCA80,PQ balanced,10
+retina horizontal cell,279.789917,0.016927,863.161316,PCA80,PQ balanced,10
+retinal bipolar neuron,492.078003,0.154419,1146.205811,PCA80,PQ balanced,10
+myeloid leukocyte,41.059402,0.142717,29.264410,PCA80,PQ balanced,10
+basophil,53.376400,0.040797,70.473564,PCA80,PQ balanced,10
+neutrophil,22.034573,0.065276,36.121037,PCA80,PQ balanced,10
+myeloid dendritic cell,50.231548,0.162854,24.132044,PCA80,PQ balanced,10
+plasmacytoid dendritic cell,48.780296,0.224211,48.970528,PCA80,PQ balanced,10
+plasma cell,58.402931,0.086873,70.344940,PCA80,PQ balanced,10
+gamma-delta T cell,14.361453,0.158569,13.827370,PCA80,PQ balanced,10
+"CD4-positive, alpha-beta thymocyte",8.635375,0.108575,14.214500,PCA80,PQ balanced,10
+"CD8-positive, alpha-beta thymocyte",15.497008,0.198356,18.037312,PCA80,PQ balanced,10
+mature NK T cell,25.150446,0.124868,25.500242,PCA80,PQ balanced,10
+regulatory T cell,13.917474,0.121918,15.611047,PCA80,PQ balanced,10
+vestibular dark cell,55.268017,0.320915,,PCA80,PQ balanced,10
+classical monocyte,15.674297,0.093145,19.393105,PCA80,PQ balanced,10
+tissue-resident macrophage,57.611431,0.147368,,PCA80,PQ balanced,10
+non-classical monocyte,18.162903,0.177419,33.599754,PCA80,PQ balanced,10
+thymocyte,19.768785,0.196055,27.138447,PCA80,PQ balanced,10
+"naive thymus-derived CD4-positive, alpha-beta T cell",9.291003,0.124335,9.215503,PCA80,PQ balanced,10
+"activated CD4-positive, alpha-beta T cell",22.208488,0.147071,18.619022,PCA80,PQ balanced,10
+"naive thymus-derived CD8-positive, alpha-beta T cell",11.544675,0.099622,14.397818,PCA80,PQ balanced,10
+"activated CD8-positive, alpha-beta T cell",22.573837,0.141924,21.631323,PCA80,PQ balanced,10
+hematopoietic cell,113.912498,0.098901,,PCA80,PQ balanced,10
+innate lymphoid cell,27.127825,0.242656,28.725842,PCA80,PQ balanced,10
+pulmonary alveolar type 1 cell,65.517639,0.058695,81.680481,PCA80,PQ balanced,10
+pulmonary alveolar type 2 cell,52.972202,0.035104,54.747715,PCA80,PQ balanced,10
+pancreatic acinar cell,59.258266,0.013616,,PCA80,PQ balanced,10
+pancreatic ductal cell,122.057991,0.059096,,PCA80,PQ balanced,10
+interstitial cell of Cajal,61.293987,0.211869,,PCA80,PQ balanced,10
+regular atrial cardiac myocyte,54.103588,0.027824,,PCA80,PQ balanced,10
+stromal cell of ovary,18.511005,0.098628,,PCA80,PQ balanced,10
+endothelial cell of lymphatic vessel,71.076851,0.089576,93.405098,PCA80,PQ balanced,10
+endothelial cell of vascular tree,59.835197,0.221822,,PCA80,PQ balanced,10
+capillary endothelial cell,59.557968,0.079265,74.588982,PCA80,PQ balanced,10
+multiciliated columnar cell of tracheobronchial tree,254.910812,0.039783,291.250702,PCA80,PQ balanced,10
+epithelial cell of uterus,102.850922,0.123879,,PCA80,PQ balanced,10
+pancreatic PP cell,205.028168,0.124582,,PCA80,PQ balanced,10
+type L enteroendocrine cell,347.301147,0.058294,374.037994,PCA80,PQ balanced,10
+supporting cell of vestibular epithelium,90.804588,0.245212,,PCA80,PQ balanced,10
+connective tissue cell,80.882957,0.131462,44.361588,PCA80,PQ balanced,10
+luminal epithelial cell of mammary gland,47.360836,0.139179,,PCA80,PQ balanced,10
+luminal cell of prostate epithelium,44.261261,0.048910,,PCA80,PQ balanced,10
+basal cell of prostate epithelium,48.488945,0.154347,,PCA80,PQ balanced,10
+keratocyte,63.591686,0.153025,107.877533,PCA80,PQ balanced,10
+medullary thymic epithelial cell,101.806038,0.255613,169.770676,PCA80,PQ balanced,10
+myometrial cell,44.213146,0.131537,,PCA80,PQ balanced,10
+respiratory tract goblet cell,126.390495,0.106181,153.058365,PCA80,PQ balanced,10
+intermediate monocyte,23.107256,0.107876,43.540848,PCA80,PQ balanced,10
+pancreatic stellate cell,62.952694,0.093608,,PCA80,PQ balanced,10
+peritubular myoid cell,433.907867,0.149051,,PCA80,PQ balanced,10
+adventitial cell,49.562355,0.146814,68.004829,PCA80,PQ balanced,10
+intrahepatic cholangiocyte,194.036133,0.122507,,PCA80,PQ balanced,10
+vein endothelial cell,46.240421,0.068743,62.673134,PCA80,PQ balanced,10
+fibroblast of cardiac tissue,71.155731,0.118104,103.376419,PCA80,PQ balanced,10
+mesenchymal stem cell of adipose tissue,28.602116,0.134674,39.173790,PCA80,PQ balanced,10
+Schwann cell,135.903000,0.108423,119.607773,PCA80,PQ balanced,10
+retinal blood vessel endothelial cell,67.652145,0.113527,115.142120,PCA80,PQ balanced,10
+retinal pigment epithelial cell,511.185699,0.027983,,PCA80,PQ balanced,10
+bronchial smooth muscle cell,47.238476,0.197754,142.889496,PCA80,PQ balanced,10
+acinar cell of salivary gland,79.028404,0.048504,,PCA80,PQ balanced,10
+tongue muscle cell,94.893036,0.129662,,PCA80,PQ balanced,10
+ionocyte,108.389885,0.209355,,PCA80,PQ balanced,10
+hematopoietic precursor cell,73.646072,0.104247,44.162399,PCA80,PQ balanced,10
+skeletal muscle satellite stem cell,59.303593,0.085419,71.627083,PCA80,PQ balanced,10
+mural cell,68.098343,0.101119,,PCA80,PQ balanced,10
+salivary gland cell,131.135559,0.142412,,PCA80,PQ balanced,10
+enteroendocrine cell of small intestine,346.990417,0.080156,365.925415,PCA80,PQ balanced,10
+paneth cell of colon,69.741798,0.076100,,PCA80,PQ balanced,10
+transit amplifying cell of colon,62.988171,0.141955,87.720932,PCA80,PQ balanced,10
+transit amplifying cell of small intestine,36.575005,0.146309,41.142700,PCA80,PQ balanced,10
+intestinal crypt stem cell of small intestine,45.131657,0.110971,79.151482,PCA80,PQ balanced,10
+colon macrophage,31.869698,0.107069,18.961090,PCA80,PQ balanced,10
+tuft cell of colon,178.159210,0.051008,156.031815,PCA80,PQ balanced,10
+intestinal crypt stem cell of colon,46.975765,0.111205,39.124123,PCA80,PQ balanced,10
+myo-medullary thymic epithelial cell,80.361702,0.389610,310.801331,PCA80,PQ balanced,10
+neuro-medullary thymic epithelial cell,562.174438,0.121632,637.675049,PCA80,PQ balanced,10
+thymic fibroblast type 1,36.388027,0.119884,54.581192,PCA80,PQ balanced,10
+thymic fibroblast type 2,32.442039,0.094177,42.904461,PCA80,PQ balanced,10
+progenitor cell of mammary luminal epithelium,49.057011,0.060089,,PCA80,PQ balanced,10
+cardiac endothelial cell,48.625034,0.060458,65.372116,PCA80,PQ balanced,10
+pulmonary ionocyte,58.986378,0.261771,162.168335,PCA80,PQ balanced,10
+blood vessel smooth muscle cell,34.340446,0.103926,,PCA80,PQ balanced,10
+intestinal tuft cell,156.678665,0.022856,130.869629,PCA80,PQ balanced,10
+lung multiciliated epithelial cell,269.022278,0.043553,161.659195,PCA80,PQ balanced,10
+large intestine goblet cell,76.857132,0.077603,68.315521,PCA80,PQ balanced,10
+tracheal goblet cell,206.030823,0.206971,102.278152,PCA80,PQ balanced,10
+serous cell of epithelium of trachea,87.941551,0.181770,153.531677,PCA80,PQ balanced,10
+serous cell of epithelium of bronchus,176.586258,0.180759,173.747101,PCA80,PQ balanced,10
+enterocyte of epithelium proper of small intestine,28.873167,0.098919,,PCA80,PQ balanced,10
+enterocyte of epithelium proper of duodenum,26.406698,0.020024,37.883766,PCA80,PQ balanced,10
+enterocyte of epithelium proper of ileum,33.674213,0.022279,,PCA80,PQ balanced,10
+paneth cell of epithelium of small intestine,30.845472,0.026734,79.442741,PCA80,PQ balanced,10
+endothelial cell of arteriole,56.407864,0.108511,,PCA80,PQ balanced,10
+endothelial cell of artery,56.804291,0.093943,71.749596,PCA80,PQ balanced,10
+endothelial cell of venule,46.115009,0.084750,70.432716,PCA80,PQ balanced,10
+conjunctival epithelial cell,94.419502,0.131010,116.657684,PCA80,PQ balanced,10
+small intestine goblet cell,89.392242,0.037703,141.521149,PCA80,PQ balanced,10
+bladder urothelial cell,21.072371,0.051029,61.739014,PCA80,PQ balanced,10
+colon endothelial cell,53.333000,0.107225,52.595043,PCA80,PQ balanced,10
+ventricular cardiac muscle cell,60.948917,0.037697,514.850403,PCA80,PQ balanced,10
+ovarian surface epithelial cell,39.887066,0.307937,,PCA80,PQ balanced,10
+fibroblast of breast,46.353977,0.140978,,PCA80,PQ balanced,10
+alveolar adventitial fibroblast,50.029629,0.165494,105.100952,PCA80,PQ balanced,10
+BEST4+ enterocyte,93.602333,0.050700,113.835251,PCA80,PQ balanced,10
+enteroglial cell,109.771431,0.061289,79.723633,PCA80,PQ balanced,10
+male germ cell,669.445862,0.247966,,PCA80,OPQ,10
+spermatocyte,862.995422,0.049800,,PCA80,OPQ,10
+spermatid,429.359528,0.021633,,PCA80,OPQ,10
+spermatogonium,696.217224,0.191454,,PCA80,OPQ,10
+oocyte,514.425110,0.379518,,PCA80,OPQ,10
+hematopoietic stem cell,64.801453,0.306874,50.535923,PCA80,OPQ,10
+erythroid progenitor cell,100.388824,0.157815,36.699150,PCA80,OPQ,10
+common myeloid progenitor,131.383072,0.251750,45.961193,PCA80,OPQ,10
+fibroblast,36.774437,0.112369,49.988773,PCA80,OPQ,10
+epithelial cell,215.171204,0.125644,100.747795,PCA80,OPQ,10
+ciliated epithelial cell,455.984070,0.098204,,PCA80,OPQ,10
+duct epithelial cell,74.474174,0.105427,,PCA80,OPQ,10
+mesothelial cell,73.959061,0.306230,97.801712,PCA80,OPQ,10
+T cell,18.513891,0.161303,17.521008,PCA80,OPQ,10
+granulocyte,45.415417,0.164414,,PCA80,OPQ,10
+mast cell,65.898773,0.070280,47.077549,PCA80,OPQ,10
+mononuclear phagocyte,25.056505,0.072999,,PCA80,OPQ,10
+endothelial cell,72.738213,0.119298,56.667526,PCA80,OPQ,10
+glial cell,160.732162,0.084868,,PCA80,OPQ,10
+microglial cell,70.730354,0.228112,101.513138,PCA80,OPQ,10
+mesenchymal stem cell,32.584789,0.097399,46.833664,PCA80,OPQ,10
+melanocyte,114.968819,0.231903,,PCA80,OPQ,10
+glandular secretory epithelial cell,105.569260,0.331465,,PCA80,OPQ,10
+club cell,117.610420,0.140289,96.137062,PCA80,OPQ,10
+enteroendocrine cell,690.501038,0.309863,,PCA80,OPQ,10
+type B pancreatic cell,1146.483276,0.183641,,PCA80,OPQ,10
+pancreatic A cell,4225.988770,0.248662,,PCA80,OPQ,10
+pancreatic D cell,2040.395386,0.170405,,PCA80,OPQ,10
+Leydig cell,406.325134,0.363018,,PCA80,OPQ,10
+hepatocyte,89.192200,0.020286,,PCA80,OPQ,10
+myoepithelial cell,96.653885,0.232484,,PCA80,OPQ,10
+myofibroblast cell,53.481876,0.134824,70.633392,PCA80,OPQ,10
+muscle cell,563.502686,0.052443,406.815002,PCA80,OPQ,10
+slow muscle cell,808.954956,0.063765,260.349976,PCA80,OPQ,10
+fast muscle cell,718.179138,0.079988,252.764481,PCA80,OPQ,10
+smooth muscle cell,55.284447,0.085424,50.607201,PCA80,OPQ,10
+enterocyte of epithelium of large intestine,67.430809,0.131014,43.202152,PCA80,OPQ,10
+taste receptor cell,455.566284,0.187048,,PCA80,OPQ,10
+erythrocyte,29.920534,0.045897,12.603804,PCA80,OPQ,10
+platelet,329.421509,0.043752,76.267448,PCA80,OPQ,10
+macrophage,35.887871,0.105536,44.501690,PCA80,OPQ,10
+B cell,11.285830,0.110925,13.752203,PCA80,OPQ,10
+stratified squamous epithelial cell,100.903473,0.039763,,PCA80,OPQ,10
+eye photoreceptor cell,540.737427,0.028028,163.619537,PCA80,OPQ,10
+sebocyte,102.281746,0.173269,,PCA80,OPQ,10
+mucus secreting cell,171.462173,0.138308,219.753098,PCA80,OPQ,10
+vascular associated smooth muscle cell,49.162388,0.120141,110.329941,PCA80,OPQ,10
+tendon cell,38.827774,0.185550,75.141724,PCA80,OPQ,10
+Langerhans cell,70.516289,0.251478,,PCA80,OPQ,10
+stromal cell,64.639801,0.202089,,PCA80,OPQ,10
+theca cell,44.979939,0.106012,,PCA80,OPQ,10
+enterochromaffin-like cell,614.959717,0.170313,425.263519,PCA80,OPQ,10
+neuron,278.770660,0.064744,,PCA80,OPQ,10
+corneal epithelial cell,104.290871,0.055804,77.349899,PCA80,OPQ,10
+monocyte,33.566540,0.118659,19.957037,PCA80,OPQ,10
+acinar cell,117.985016,0.043435,81.681877,PCA80,OPQ,10
+natural killer cell,29.195677,0.078740,28.109617,PCA80,OPQ,10
+"CD4-positive, alpha-beta T cell",11.407351,0.133746,13.545270,PCA80,OPQ,10
+"CD8-positive, alpha-beta T cell",20.150246,0.124312,21.350859,PCA80,OPQ,10
+hepatic stellate cell,229.727875,0.183178,,PCA80,OPQ,10
+Mueller cell,1490.918945,0.128310,888.612183,PCA80,OPQ,10
+basal cell,55.885456,0.106228,92.621956,PCA80,OPQ,10
+pericyte,89.771179,0.074416,73.139503,PCA80,OPQ,10
+radial glial cell,59.432343,0.139947,86.491928,PCA80,OPQ,10
+leukocyte,82.095238,0.162098,,PCA80,OPQ,10
+retina horizontal cell,1048.074951,0.064674,863.161316,PCA80,OPQ,10
+retinal bipolar neuron,1154.496826,0.294503,1146.205811,PCA80,OPQ,10
+myeloid leukocyte,50.211815,0.159969,29.264410,PCA80,OPQ,10
+basophil,63.824402,0.052110,70.473564,PCA80,OPQ,10
+neutrophil,24.845881,0.072446,36.121037,PCA80,OPQ,10
+myeloid dendritic cell,51.091873,0.176186,24.132044,PCA80,OPQ,10
+plasmacytoid dendritic cell,67.020409,0.314717,48.970528,PCA80,OPQ,10
+plasma cell,65.243271,0.084041,70.344940,PCA80,OPQ,10
+gamma-delta T cell,17.021013,0.162855,13.827370,PCA80,OPQ,10
+"CD4-positive, alpha-beta thymocyte",8.057386,0.098544,14.214500,PCA80,OPQ,10
+"CD8-positive, alpha-beta thymocyte",15.605944,0.199607,18.037312,PCA80,OPQ,10
+mature NK T cell,28.098473,0.134397,25.500242,PCA80,OPQ,10
+regulatory T cell,12.945936,0.114708,15.611047,PCA80,OPQ,10
+vestibular dark cell,69.223297,0.384514,,PCA80,OPQ,10
+classical monocyte,16.347486,0.093271,19.393105,PCA80,OPQ,10
+tissue-resident macrophage,57.375546,0.143891,,PCA80,OPQ,10
+non-classical monocyte,21.256069,0.192050,33.599754,PCA80,OPQ,10
+thymocyte,22.382710,0.201980,27.138447,PCA80,OPQ,10
+"naive thymus-derived CD4-positive, alpha-beta T cell",8.795765,0.116169,9.215503,PCA80,OPQ,10
+"activated CD4-positive, alpha-beta T cell",30.359049,0.170896,18.619022,PCA80,OPQ,10
+"naive thymus-derived CD8-positive, alpha-beta T cell",12.138340,0.101253,14.397818,PCA80,OPQ,10
+"activated CD8-positive, alpha-beta T cell",31.080517,0.187325,21.631323,PCA80,OPQ,10
+hematopoietic cell,197.998413,0.164674,,PCA80,OPQ,10
+innate lymphoid cell,34.516525,0.289887,28.725842,PCA80,OPQ,10
+pulmonary alveolar type 1 cell,81.341949,0.077350,81.680481,PCA80,OPQ,10
+pulmonary alveolar type 2 cell,70.458290,0.049503,54.747715,PCA80,OPQ,10
+pancreatic acinar cell,119.278397,0.028225,,PCA80,OPQ,10
+pancreatic ductal cell,155.323715,0.067155,,PCA80,OPQ,10
+interstitial cell of Cajal,69.282532,0.236394,,PCA80,OPQ,10
+regular atrial cardiac myocyte,91.969223,0.047236,,PCA80,OPQ,10
+stromal cell of ovary,18.931261,0.096779,,PCA80,OPQ,10
+endothelial cell of lymphatic vessel,102.479858,0.120216,93.405098,PCA80,OPQ,10
+endothelial cell of vascular tree,68.466820,0.250066,,PCA80,OPQ,10
+capillary endothelial cell,60.912163,0.083249,74.588982,PCA80,OPQ,10
+multiciliated columnar cell of tracheobronchial tree,307.177094,0.050820,291.250702,PCA80,OPQ,10
+epithelial cell of uterus,126.005066,0.160265,,PCA80,OPQ,10
+pancreatic PP cell,474.290894,0.281720,,PCA80,OPQ,10
+type L enteroendocrine cell,791.656067,0.122380,374.037994,PCA80,OPQ,10
+supporting cell of vestibular epithelium,130.066055,0.339447,,PCA80,OPQ,10
+connective tissue cell,122.236008,0.180789,44.361588,PCA80,OPQ,10
+luminal epithelial cell of mammary gland,49.588505,0.140172,,PCA80,OPQ,10
+luminal cell of prostate epithelium,63.815800,0.069690,,PCA80,OPQ,10
+basal cell of prostate epithelium,57.614811,0.173663,,PCA80,OPQ,10
+keratocyte,95.965134,0.175143,107.877533,PCA80,OPQ,10
+medullary thymic epithelial cell,118.917107,0.283653,169.770676,PCA80,OPQ,10
+myometrial cell,42.322639,0.125109,,PCA80,OPQ,10
+respiratory tract goblet cell,148.828903,0.121391,153.058365,PCA80,OPQ,10
+intermediate monocyte,24.695873,0.116829,43.540848,PCA80,OPQ,10
+pancreatic stellate cell,140.736984,0.185109,,PCA80,OPQ,10
+peritubular myoid cell,696.438416,0.288330,,PCA80,OPQ,10
+adventitial cell,52.840828,0.154680,68.004829,PCA80,OPQ,10
+intrahepatic cholangiocyte,195.469635,0.120418,,PCA80,OPQ,10
+vein endothelial cell,50.093479,0.074178,62.673134,PCA80,OPQ,10
+fibroblast of cardiac tissue,80.470352,0.133322,103.376419,PCA80,OPQ,10
+mesenchymal stem cell of adipose tissue,29.411917,0.136712,39.173790,PCA80,OPQ,10
+Schwann cell,251.956268,0.184531,119.607773,PCA80,OPQ,10
+retinal blood vessel endothelial cell,82.105865,0.132763,115.142120,PCA80,OPQ,10
+retinal pigment epithelial cell,882.751465,0.046452,,PCA80,OPQ,10
+bronchial smooth muscle cell,52.657036,0.211085,142.889496,PCA80,OPQ,10
+acinar cell of salivary gland,90.649879,0.041398,,PCA80,OPQ,10
+tongue muscle cell,139.970978,0.177458,,PCA80,OPQ,10
+ionocyte,115.145805,0.227455,,PCA80,OPQ,10
+hematopoietic precursor cell,85.878738,0.118196,44.162399,PCA80,OPQ,10
+skeletal muscle satellite stem cell,67.226448,0.097986,71.627083,PCA80,OPQ,10
+mural cell,88.420792,0.126486,,PCA80,OPQ,10
+salivary gland cell,135.445190,0.143391,,PCA80,OPQ,10
+enteroendocrine cell of small intestine,1180.368530,0.210654,365.925415,PCA80,OPQ,10
+paneth cell of colon,104.107513,0.109624,,PCA80,OPQ,10
+transit amplifying cell of colon,128.322540,0.226645,87.720932,PCA80,OPQ,10
+transit amplifying cell of small intestine,64.872490,0.267343,41.142700,PCA80,OPQ,10
+intestinal crypt stem cell of small intestine,91.848740,0.198300,79.151482,PCA80,OPQ,10
+colon macrophage,41.567173,0.130828,18.961090,PCA80,OPQ,10
+tuft cell of colon,385.726044,0.138283,156.031815,PCA80,OPQ,10
+intestinal crypt stem cell of colon,74.760071,0.164926,39.124123,PCA80,OPQ,10
+myo-medullary thymic epithelial cell,90.047806,0.436570,310.801331,PCA80,OPQ,10
+neuro-medullary thymic epithelial cell,767.584656,0.162328,637.675049,PCA80,OPQ,10
+thymic fibroblast type 1,35.284374,0.115824,54.581192,PCA80,OPQ,10
+thymic fibroblast type 2,34.391853,0.099124,42.904461,PCA80,OPQ,10
+progenitor cell of mammary luminal epithelium,56.636929,0.070504,,PCA80,OPQ,10
+cardiac endothelial cell,63.767128,0.077669,65.372116,PCA80,OPQ,10
+pulmonary ionocyte,83.892082,0.364707,162.168335,PCA80,OPQ,10
+blood vessel smooth muscle cell,35.326305,0.105607,,PCA80,OPQ,10
+intestinal tuft cell,411.129883,0.057756,130.869629,PCA80,OPQ,10
+lung multiciliated epithelial cell,331.280975,0.059423,161.659195,PCA80,OPQ,10
+large intestine goblet cell,114.509010,0.113356,68.315521,PCA80,OPQ,10
+tracheal goblet cell,194.631165,0.185980,102.278152,PCA80,OPQ,10
+serous cell of epithelium of trachea,109.765366,0.215546,153.531677,PCA80,OPQ,10
+serous cell of epithelium of bronchus,176.160400,0.178597,173.747101,PCA80,OPQ,10
+enterocyte of epithelium proper of small intestine,56.486015,0.186426,,PCA80,OPQ,10
+enterocyte of epithelium proper of duodenum,43.518005,0.033867,37.883766,PCA80,OPQ,10
+enterocyte of epithelium proper of ileum,73.179047,0.048769,,PCA80,OPQ,10
+paneth cell of epithelium of small intestine,64.097298,0.054161,79.442741,PCA80,OPQ,10
+endothelial cell of arteriole,81.043495,0.150278,,PCA80,OPQ,10
+endothelial cell of artery,60.560158,0.102313,71.749596,PCA80,OPQ,10
+endothelial cell of venule,59.726963,0.110143,70.432716,PCA80,OPQ,10
+conjunctival epithelial cell,108.800018,0.137928,116.657684,PCA80,OPQ,10
+small intestine goblet cell,148.560867,0.070120,141.521149,PCA80,OPQ,10
+bladder urothelial cell,26.918262,0.066421,61.739014,PCA80,OPQ,10
+colon endothelial cell,74.695374,0.147698,52.595043,PCA80,OPQ,10
+ventricular cardiac muscle cell,133.397873,0.063402,514.850403,PCA80,OPQ,10
+ovarian surface epithelial cell,44.281776,0.334091,,PCA80,OPQ,10
+fibroblast of breast,46.354370,0.140565,,PCA80,OPQ,10
+alveolar adventitial fibroblast,47.757500,0.157286,105.100952,PCA80,OPQ,10
+BEST4+ enterocyte,141.708191,0.079185,113.835251,PCA80,OPQ,10
+enteroglial cell,130.589569,0.072689,79.723633,PCA80,OPQ,10
+male germ cell,406.549500,0.151328,,PCA80,OPQ balanced,10
+spermatocyte,681.300720,0.041148,,PCA80,OPQ balanced,10
+spermatid,433.225525,0.021246,,PCA80,OPQ balanced,10
+spermatogonium,470.426208,0.131881,,PCA80,OPQ balanced,10
+oocyte,413.653809,0.314071,,PCA80,OPQ balanced,10
+hematopoietic stem cell,54.522732,0.261631,50.535923,PCA80,OPQ balanced,10
+erythroid progenitor cell,81.467087,0.124995,36.699150,PCA80,OPQ balanced,10
+common myeloid progenitor,80.814072,0.189499,45.961193,PCA80,OPQ balanced,10
+fibroblast,37.733292,0.120965,49.988773,PCA80,OPQ balanced,10
+epithelial cell,158.971100,0.093575,100.747795,PCA80,OPQ balanced,10
+ciliated epithelial cell,548.867615,0.108565,,PCA80,OPQ balanced,10
+duct epithelial cell,83.947639,0.116872,,PCA80,OPQ balanced,10
+mesothelial cell,76.428337,0.323022,97.801712,PCA80,OPQ balanced,10
+T cell,18.675888,0.182478,17.521008,PCA80,OPQ balanced,10
+granulocyte,39.156193,0.151307,,PCA80,OPQ balanced,10
+mast cell,68.686005,0.079367,47.077549,PCA80,OPQ balanced,10
+mononuclear phagocyte,26.227049,0.076771,,PCA80,OPQ balanced,10
+endothelial cell,65.417061,0.111010,56.667526,PCA80,OPQ balanced,10
+glial cell,118.287109,0.063755,,PCA80,OPQ balanced,10
+microglial cell,48.961861,0.206767,101.513138,PCA80,OPQ balanced,10
+mesenchymal stem cell,35.400112,0.111180,46.833664,PCA80,OPQ balanced,10
+melanocyte,81.740250,0.189727,,PCA80,OPQ balanced,10
+glandular secretory epithelial cell,104.847069,0.341202,,PCA80,OPQ balanced,10
+club cell,106.569847,0.129666,96.137062,PCA80,OPQ balanced,10
+enteroendocrine cell,357.818604,0.164875,,PCA80,OPQ balanced,10
+type B pancreatic cell,481.562653,0.114609,,PCA80,OPQ balanced,10
+pancreatic A cell,262.935211,0.019463,,PCA80,OPQ balanced,10
+pancreatic D cell,456.246307,0.052301,,PCA80,OPQ balanced,10
+Leydig cell,219.466553,0.195884,,PCA80,OPQ balanced,10
+hepatocyte,91.753700,0.021755,,PCA80,OPQ balanced,10
+myoepithelial cell,101.804405,0.243348,,PCA80,OPQ balanced,10
+myofibroblast cell,48.832199,0.127616,70.633392,PCA80,OPQ balanced,10
+muscle cell,261.004517,0.024163,406.815002,PCA80,OPQ balanced,10
+slow muscle cell,300.087830,0.025433,260.349976,PCA80,OPQ balanced,10
+fast muscle cell,386.157104,0.045339,252.764481,PCA80,OPQ balanced,10
+smooth muscle cell,50.205025,0.079608,50.607201,PCA80,OPQ balanced,10
+enterocyte of epithelium of large intestine,55.939869,0.110409,43.202152,PCA80,OPQ balanced,10
+taste receptor cell,310.611603,0.128399,,PCA80,OPQ balanced,10
+erythrocyte,33.767460,0.057274,12.603804,PCA80,OPQ balanced,10
+platelet,220.861511,0.031867,76.267448,PCA80,OPQ balanced,10
+macrophage,33.820747,0.103397,44.501690,PCA80,OPQ balanced,10
+B cell,13.518986,0.134795,13.752203,PCA80,OPQ balanced,10
+stratified squamous epithelial cell,86.131813,0.039020,,PCA80,OPQ balanced,10
+eye photoreceptor cell,319.494781,0.015528,163.619537,PCA80,OPQ balanced,10
+sebocyte,96.377296,0.169819,,PCA80,OPQ balanced,10
+mucus secreting cell,156.758865,0.127286,219.753098,PCA80,OPQ balanced,10
+vascular associated smooth muscle cell,46.410122,0.114531,110.329941,PCA80,OPQ balanced,10
+tendon cell,43.485859,0.213955,75.141724,PCA80,OPQ balanced,10
+Langerhans cell,54.575771,0.207605,,PCA80,OPQ balanced,10
+stromal cell,52.659115,0.183463,,PCA80,OPQ balanced,10
+theca cell,35.170444,0.090764,,PCA80,OPQ balanced,10
+enterochromaffin-like cell,308.343475,0.079983,425.263519,PCA80,OPQ balanced,10
+neuron,235.996231,0.054216,,PCA80,OPQ balanced,10
+corneal epithelial cell,142.905609,0.086934,77.349899,PCA80,OPQ balanced,10
+monocyte,30.651253,0.120542,19.957037,PCA80,OPQ balanced,10
+acinar cell,122.520950,0.041887,81.681877,PCA80,OPQ balanced,10
+natural killer cell,26.863016,0.074504,28.109617,PCA80,OPQ balanced,10
+"CD4-positive, alpha-beta T cell",12.449078,0.152582,13.545270,PCA80,OPQ balanced,10
+"CD8-positive, alpha-beta T cell",18.383316,0.129622,21.350859,PCA80,OPQ balanced,10
+hepatic stellate cell,244.556152,0.201169,,PCA80,OPQ balanced,10
+Mueller cell,612.835815,0.060031,888.612183,PCA80,OPQ balanced,10
+basal cell,56.511711,0.111359,92.621956,PCA80,OPQ balanced,10
+pericyte,72.269035,0.062954,73.139503,PCA80,OPQ balanced,10
+radial glial cell,70.269966,0.163585,86.491928,PCA80,OPQ balanced,10
+leukocyte,113.146759,0.225506,,PCA80,OPQ balanced,10
+retina horizontal cell,435.889282,0.025812,863.161316,PCA80,OPQ balanced,10
+retinal bipolar neuron,509.763672,0.153226,1146.205811,PCA80,OPQ balanced,10
+myeloid leukocyte,41.210384,0.148298,29.264410,PCA80,OPQ balanced,10
+basophil,72.339790,0.056047,70.473564,PCA80,OPQ balanced,10
+neutrophil,24.615902,0.074611,36.121037,PCA80,OPQ balanced,10
+myeloid dendritic cell,48.760002,0.180260,24.132044,PCA80,OPQ balanced,10
+plasmacytoid dendritic cell,63.151596,0.276523,48.970528,PCA80,OPQ balanced,10
+plasma cell,57.229427,0.086635,70.344940,PCA80,OPQ balanced,10
+gamma-delta T cell,17.252859,0.178215,13.827370,PCA80,OPQ balanced,10
+"CD4-positive, alpha-beta thymocyte",9.276907,0.116591,14.214500,PCA80,OPQ balanced,10
+"CD8-positive, alpha-beta thymocyte",17.510263,0.225746,18.037312,PCA80,OPQ balanced,10
+mature NK T cell,27.406342,0.136029,25.500242,PCA80,OPQ balanced,10
+regulatory T cell,14.355340,0.129631,15.611047,PCA80,OPQ balanced,10
+vestibular dark cell,61.536591,0.365558,,PCA80,OPQ balanced,10
+classical monocyte,17.046829,0.100235,19.393105,PCA80,OPQ balanced,10
+tissue-resident macrophage,57.344017,0.145642,,PCA80,OPQ balanced,10
+non-classical monocyte,21.313662,0.197293,33.599754,PCA80,OPQ balanced,10
+thymocyte,21.274519,0.216659,27.138447,PCA80,OPQ balanced,10
+"naive thymus-derived CD4-positive, alpha-beta T cell",10.162170,0.136168,9.215503,PCA80,OPQ balanced,10
+"activated CD4-positive, alpha-beta T cell",25.742083,0.166307,18.619022,PCA80,OPQ balanced,10
+"naive thymus-derived CD8-positive, alpha-beta T cell",12.988000,0.111991,14.397818,PCA80,OPQ balanced,10
+"activated CD8-positive, alpha-beta T cell",26.335312,0.168636,21.631323,PCA80,OPQ balanced,10
+hematopoietic cell,135.888306,0.118041,,PCA80,OPQ balanced,10
+innate lymphoid cell,32.336277,0.284895,28.725842,PCA80,OPQ balanced,10
+pulmonary alveolar type 1 cell,98.702858,0.081890,81.680481,PCA80,OPQ balanced,10
+pulmonary alveolar type 2 cell,66.643005,0.045212,54.747715,PCA80,OPQ balanced,10
+pancreatic acinar cell,102.582146,0.023443,,PCA80,OPQ balanced,10
+pancreatic ductal cell,127.847015,0.060707,,PCA80,OPQ balanced,10
+interstitial cell of Cajal,68.451836,0.235391,,PCA80,OPQ balanced,10
+regular atrial cardiac myocyte,68.551155,0.036146,,PCA80,OPQ balanced,10
+stromal cell of ovary,20.495440,0.108425,,PCA80,OPQ balanced,10
+endothelial cell of lymphatic vessel,87.705147,0.107345,93.405098,PCA80,OPQ balanced,10
+endothelial cell of vascular tree,60.922043,0.225121,,PCA80,OPQ balanced,10
+capillary endothelial cell,60.517624,0.081290,74.588982,PCA80,OPQ balanced,10
+multiciliated columnar cell of tracheobronchial tree,384.642029,0.058172,291.250702,PCA80,OPQ balanced,10
+epithelial cell of uterus,127.363350,0.161674,,PCA80,OPQ balanced,10
+pancreatic PP cell,295.580750,0.197174,,PCA80,OPQ balanced,10
+type L enteroendocrine cell,413.806549,0.066295,374.037994,PCA80,OPQ balanced,10
+supporting cell of vestibular epithelium,97.436455,0.263036,,PCA80,OPQ balanced,10
+connective tissue cell,115.145012,0.170229,44.361588,PCA80,OPQ balanced,10
+luminal epithelial cell of mammary gland,52.957336,0.155096,,PCA80,OPQ balanced,10
+luminal cell of prostate epithelium,55.409843,0.062813,,PCA80,OPQ balanced,10
+basal cell of prostate epithelium,55.169968,0.173014,,PCA80,OPQ balanced,10
+keratocyte,72.807152,0.164790,107.877533,PCA80,OPQ balanced,10
+medullary thymic epithelial cell,120.038193,0.278237,169.770676,PCA80,OPQ balanced,10
+myometrial cell,44.424541,0.131594,,PCA80,OPQ balanced,10
+respiratory tract goblet cell,129.337097,0.108918,153.058365,PCA80,OPQ balanced,10
+intermediate monocyte,25.310698,0.119775,43.540848,PCA80,OPQ balanced,10
+pancreatic stellate cell,124.547516,0.161244,,PCA80,OPQ balanced,10
+peritubular myoid cell,458.303955,0.167739,,PCA80,OPQ balanced,10
+adventitial cell,53.261784,0.155200,68.004829,PCA80,OPQ balanced,10
+intrahepatic cholangiocyte,168.804642,0.105144,,PCA80,OPQ balanced,10
+vein endothelial cell,51.159897,0.076260,62.673134,PCA80,OPQ balanced,10
+fibroblast of cardiac tissue,72.171776,0.123837,103.376419,PCA80,OPQ balanced,10
+mesenchymal stem cell of adipose tissue,31.900267,0.150917,39.173790,PCA80,OPQ balanced,10
+Schwann cell,152.594604,0.122079,119.607773,PCA80,OPQ balanced,10
+retinal blood vessel endothelial cell,81.459488,0.133871,115.142120,PCA80,OPQ balanced,10
+retinal pigment epithelial cell,671.148865,0.035727,,PCA80,OPQ balanced,10
+bronchial smooth muscle cell,47.557434,0.190370,142.889496,PCA80,OPQ balanced,10
+acinar cell of salivary gland,87.591164,0.049804,,PCA80,OPQ balanced,10
+tongue muscle cell,140.119354,0.180153,,PCA80,OPQ balanced,10
+ionocyte,105.797050,0.208470,,PCA80,OPQ balanced,10
+hematopoietic precursor cell,77.105362,0.111131,44.162399,PCA80,OPQ balanced,10
+skeletal muscle satellite stem cell,75.622459,0.107056,71.627083,PCA80,OPQ balanced,10
+mural cell,77.953781,0.114811,,PCA80,OPQ balanced,10
+salivary gland cell,129.620346,0.142404,,PCA80,OPQ balanced,10
+enteroendocrine cell of small intestine,458.795135,0.105655,365.925415,PCA80,OPQ balanced,10
+paneth cell of colon,78.969292,0.085184,,PCA80,OPQ balanced,10
+transit amplifying cell of colon,90.827538,0.186800,87.720932,PCA80,OPQ balanced,10
+transit amplifying cell of small intestine,60.863529,0.234631,41.142700,PCA80,OPQ balanced,10
+intestinal crypt stem cell of small intestine,65.695961,0.157365,79.151482,PCA80,OPQ balanced,10
+colon macrophage,37.777893,0.125147,18.961090,PCA80,OPQ balanced,10
+tuft cell of colon,215.046844,0.068057,156.031815,PCA80,OPQ balanced,10
+intestinal crypt stem cell of colon,61.699940,0.143460,39.124123,PCA80,OPQ balanced,10
+myo-medullary thymic epithelial cell,79.168381,0.383825,310.801331,PCA80,OPQ balanced,10
+neuro-medullary thymic epithelial cell,537.694458,0.124314,637.675049,PCA80,OPQ balanced,10
+thymic fibroblast type 1,39.107006,0.127873,54.581192,PCA80,OPQ balanced,10
+thymic fibroblast type 2,36.120846,0.105594,42.904461,PCA80,OPQ balanced,10
+progenitor cell of mammary luminal epithelium,55.502460,0.068881,,PCA80,OPQ balanced,10
+cardiac endothelial cell,49.958755,0.063215,65.372116,PCA80,OPQ balanced,10
+pulmonary ionocyte,76.429375,0.333304,162.168335,PCA80,OPQ balanced,10
+blood vessel smooth muscle cell,34.361744,0.105905,,PCA80,OPQ balanced,10
+intestinal tuft cell,195.413193,0.029992,130.869629,PCA80,OPQ balanced,10
+lung multiciliated epithelial cell,395.098724,0.062224,161.659195,PCA80,OPQ balanced,10
+large intestine goblet cell,104.993233,0.100361,68.315521,PCA80,OPQ balanced,10
+tracheal goblet cell,193.440125,0.189318,102.278152,PCA80,OPQ balanced,10
+serous cell of epithelium of trachea,98.328194,0.199653,153.531677,PCA80,OPQ balanced,10
+serous cell of epithelium of bronchus,178.580124,0.180905,173.747101,PCA80,OPQ balanced,10
+enterocyte of epithelium proper of small intestine,45.702553,0.156576,,PCA80,OPQ balanced,10
+enterocyte of epithelium proper of duodenum,36.167244,0.027457,37.883766,PCA80,OPQ balanced,10
+enterocyte of epithelium proper of ileum,53.366741,0.035930,,PCA80,OPQ balanced,10
+paneth cell of epithelium of small intestine,45.249378,0.038822,79.442741,PCA80,OPQ balanced,10
+endothelial cell of arteriole,76.876442,0.142242,,PCA80,OPQ balanced,10
+endothelial cell of artery,60.250702,0.101559,71.749596,PCA80,OPQ balanced,10
+endothelial cell of venule,62.799896,0.115910,70.432716,PCA80,OPQ balanced,10
+conjunctival epithelial cell,106.869484,0.145761,116.657684,PCA80,OPQ balanced,10
+small intestine goblet cell,126.355263,0.056406,141.521149,PCA80,OPQ balanced,10
+bladder urothelial cell,26.534035,0.065010,61.739014,PCA80,OPQ balanced,10
+colon endothelial cell,70.262634,0.141969,52.595043,PCA80,OPQ balanced,10
+ventricular cardiac muscle cell,73.455444,0.043264,514.850403,PCA80,OPQ balanced,10
+ovarian surface epithelial cell,46.551479,0.354287,,PCA80,OPQ balanced,10
+fibroblast of breast,48.433254,0.148326,,PCA80,OPQ balanced,10
+alveolar adventitial fibroblast,46.273251,0.151727,105.100952,PCA80,OPQ balanced,10
+BEST4+ enterocyte,103.994156,0.059445,113.835251,PCA80,OPQ balanced,10
+enteroglial cell,118.075348,0.067656,79.723633,PCA80,OPQ balanced,10
+male germ cell,312.341766,0.124828,,PCA80,PQ,20
+spermatocyte,366.930573,0.021886,,PCA80,PQ,20
+spermatid,214.856842,0.010809,,PCA80,PQ,20
+spermatogonium,392.644745,0.110474,,PCA80,PQ,20
+oocyte,202.797714,0.150906,,PCA80,PQ,20
+hematopoietic stem cell,30.724785,0.129540,50.535923,PCA80,PQ,20
+erythroid progenitor cell,61.865105,0.081032,36.699150,PCA80,PQ,20
+common myeloid progenitor,56.546967,0.107976,45.961193,PCA80,PQ,20
+fibroblast,18.968182,0.053674,49.988773,PCA80,PQ,20
+epithelial cell,102.131981,0.048435,100.747795,PCA80,PQ,20
+ciliated epithelial cell,238.491669,0.051687,,PCA80,PQ,20
+duct epithelial cell,33.880665,0.049376,,PCA80,PQ,20
+mesothelial cell,26.448647,0.109494,97.801712,PCA80,PQ,20
+T cell,9.174286,0.070792,17.521008,PCA80,PQ,20
+granulocyte,17.474611,0.056504,,PCA80,PQ,20
+mast cell,29.880007,0.028647,47.077549,PCA80,PQ,20
+mononuclear phagocyte,13.641109,0.037804,,PCA80,PQ,20
+endothelial cell,30.833607,0.046305,56.667526,PCA80,PQ,20
+glial cell,72.704735,0.037228,,PCA80,PQ,20
+microglial cell,23.759811,0.078895,101.513138,PCA80,PQ,20
+mesenchymal stem cell,13.956906,0.040923,46.833664,PCA80,PQ,20
+melanocyte,53.371929,0.106661,,PCA80,PQ,20
+glandular secretory epithelial cell,38.165375,0.115123,,PCA80,PQ,20
+club cell,33.542305,0.040541,96.137062,PCA80,PQ,20
+enteroendocrine cell,293.359772,0.128349,,PCA80,PQ,20
+type B pancreatic cell,705.823059,0.100385,,PCA80,PQ,20
+pancreatic A cell,3334.034424,0.193509,,PCA80,PQ,20
+pancreatic D cell,1415.761353,0.111407,,PCA80,PQ,20
+Leydig cell,254.020752,0.220162,,PCA80,PQ,20
+hepatocyte,45.005852,0.009905,,PCA80,PQ,20
+myoepithelial cell,40.326424,0.101395,,PCA80,PQ,20
+myofibroblast cell,25.156466,0.061705,70.633392,PCA80,PQ,20
+muscle cell,225.354004,0.020650,406.815002,PCA80,PQ,20
+slow muscle cell,445.647430,0.032472,260.349976,PCA80,PQ,20
+fast muscle cell,332.033905,0.036503,252.764481,PCA80,PQ,20
+smooth muscle cell,26.760315,0.039677,50.607201,PCA80,PQ,20
+enterocyte of epithelium of large intestine,29.399401,0.054447,43.202152,PCA80,PQ,20
+taste receptor cell,265.817200,0.106036,,PCA80,PQ,20
+erythrocyte,18.163984,0.024136,12.603804,PCA80,PQ,20
+platelet,293.415527,0.031335,76.267448,PCA80,PQ,20
+macrophage,16.113699,0.045890,44.501690,PCA80,PQ,20
+B cell,5.439065,0.051906,13.752203,PCA80,PQ,20
+stratified squamous epithelial cell,62.459816,0.020402,,PCA80,PQ,20
+eye photoreceptor cell,389.677338,0.018831,163.619537,PCA80,PQ,20
+sebocyte,48.237694,0.075405,,PCA80,PQ,20
+mucus secreting cell,107.873314,0.078138,219.753098,PCA80,PQ,20
+vascular associated smooth muscle cell,24.536884,0.057639,110.329941,PCA80,PQ,20
+tendon cell,13.927712,0.067308,75.141724,PCA80,PQ,20
+Langerhans cell,27.284027,0.100157,,PCA80,PQ,20
+stromal cell,31.670498,0.094442,,PCA80,PQ,20
+theca cell,20.877588,0.047507,,PCA80,PQ,20
+enterochromaffin-like cell,267.775696,0.075011,425.263519,PCA80,PQ,20
+neuron,142.939301,0.033368,,PCA80,PQ,20
+corneal epithelial cell,62.021210,0.032648,77.349899,PCA80,PQ,20
+monocyte,19.674494,0.054429,19.957037,PCA80,PQ,20
+acinar cell,83.149620,0.030433,81.681877,PCA80,PQ,20
+natural killer cell,16.801905,0.040389,28.109617,PCA80,PQ,20
+"CD4-positive, alpha-beta T cell",4.818758,0.059279,13.545270,PCA80,PQ,20
+"CD8-positive, alpha-beta T cell",8.923587,0.054004,21.350859,PCA80,PQ,20
+hepatic stellate cell,76.380348,0.059518,,PCA80,PQ,20
+Mueller cell,913.317566,0.069098,888.612183,PCA80,PQ,20
+basal cell,27.322960,0.048238,92.621956,PCA80,PQ,20
+pericyte,49.162560,0.036480,73.139503,PCA80,PQ,20
+radial glial cell,29.518988,0.069147,86.491928,PCA80,PQ,20
+leukocyte,34.744751,0.066891,,PCA80,PQ,20
+retina horizontal cell,544.037842,0.036942,863.161316,PCA80,PQ,20
+retinal bipolar neuron,513.922424,0.150207,1146.205811,PCA80,PQ,20
+myeloid leukocyte,23.449594,0.065909,29.264410,PCA80,PQ,20
+basophil,30.746864,0.023535,70.473564,PCA80,PQ,20
+neutrophil,12.356019,0.031835,36.121037,PCA80,PQ,20
+myeloid dendritic cell,31.584080,0.074436,24.132044,PCA80,PQ,20
+plasmacytoid dendritic cell,24.936329,0.092876,48.970528,PCA80,PQ,20
+plasma cell,41.715359,0.043144,70.344940,PCA80,PQ,20
+gamma-delta T cell,7.294237,0.072449,13.827370,PCA80,PQ,20
+"CD4-positive, alpha-beta thymocyte",3.754659,0.046490,14.214500,PCA80,PQ,20
+"CD8-positive, alpha-beta thymocyte",6.564441,0.082052,18.037312,PCA80,PQ,20
+mature NK T cell,12.863751,0.057181,25.500242,PCA80,PQ,20
+regulatory T cell,6.566455,0.055875,15.611047,PCA80,PQ,20
+vestibular dark cell,28.178749,0.135591,,PCA80,PQ,20
+classical monocyte,8.596189,0.046653,19.393105,PCA80,PQ,20
+tissue-resident macrophage,27.594597,0.064999,,PCA80,PQ,20
+non-classical monocyte,8.232037,0.076839,33.599754,PCA80,PQ,20
+thymocyte,9.891093,0.081608,27.138447,PCA80,PQ,20
+"naive thymus-derived CD4-positive, alpha-beta T cell",3.959600,0.052025,9.215503,PCA80,PQ,20
+"activated CD4-positive, alpha-beta T cell",12.117931,0.069069,18.619022,PCA80,PQ,20
+"naive thymus-derived CD8-positive, alpha-beta T cell",5.590193,0.046520,14.397818,PCA80,PQ,20
+"activated CD8-positive, alpha-beta T cell",11.340892,0.067831,21.631323,PCA80,PQ,20
+hematopoietic cell,87.939796,0.069195,,PCA80,PQ,20
+innate lymphoid cell,12.717286,0.104309,28.725842,PCA80,PQ,20
+pulmonary alveolar type 1 cell,35.262569,0.030059,81.680481,PCA80,PQ,20
+pulmonary alveolar type 2 cell,26.358156,0.017393,54.747715,PCA80,PQ,20
+pancreatic acinar cell,58.125378,0.014490,,PCA80,PQ,20
+pancreatic ductal cell,85.284058,0.036855,,PCA80,PQ,20
+interstitial cell of Cajal,27.435713,0.093074,,PCA80,PQ,20
+regular atrial cardiac myocyte,35.847317,0.017418,,PCA80,PQ,20
+stromal cell of ovary,8.734925,0.045237,,PCA80,PQ,20
+endothelial cell of lymphatic vessel,47.300533,0.052072,93.405098,PCA80,PQ,20
+endothelial cell of vascular tree,27.343552,0.098385,,PCA80,PQ,20
+capillary endothelial cell,29.610846,0.037929,74.588982,PCA80,PQ,20
+multiciliated columnar cell of tracheobronchial tree,158.515686,0.025697,291.250702,PCA80,PQ,20
+epithelial cell of uterus,61.856438,0.069095,,PCA80,PQ,20
+pancreatic PP cell,247.783340,0.141893,,PCA80,PQ,20
+type L enteroendocrine cell,331.985138,0.047860,374.037994,PCA80,PQ,20
+supporting cell of vestibular epithelium,47.979099,0.117616,,PCA80,PQ,20
+connective tissue cell,33.210052,0.054494,44.361588,PCA80,PQ,20
+luminal epithelial cell of mammary gland,26.289217,0.069372,,PCA80,PQ,20
+luminal cell of prostate epithelium,33.887531,0.031815,,PCA80,PQ,20
+basal cell of prostate epithelium,24.148073,0.071381,,PCA80,PQ,20
+keratocyte,36.628590,0.068961,107.877533,PCA80,PQ,20
+medullary thymic epithelial cell,39.635021,0.094333,169.770676,PCA80,PQ,20
+myometrial cell,20.837191,0.061225,,PCA80,PQ,20
+respiratory tract goblet cell,107.010483,0.074224,153.058365,PCA80,PQ,20
+intermediate monocyte,12.553110,0.055441,43.540848,PCA80,PQ,20
+pancreatic stellate cell,39.602894,0.054876,,PCA80,PQ,20
+peritubular myoid cell,298.177185,0.127311,,PCA80,PQ,20
+adventitial cell,28.330206,0.069741,68.004829,PCA80,PQ,20
+intrahepatic cholangiocyte,111.764183,0.067532,,PCA80,PQ,20
+vein endothelial cell,21.341452,0.031131,62.673134,PCA80,PQ,20
+fibroblast of cardiac tissue,37.491215,0.058464,103.376419,PCA80,PQ,20
+mesenchymal stem cell of adipose tissue,12.338417,0.057553,39.173790,PCA80,PQ,20
+Schwann cell,141.320221,0.084645,119.607773,PCA80,PQ,20
+retinal blood vessel endothelial cell,36.251896,0.055117,115.142120,PCA80,PQ,20
+retinal pigment epithelial cell,737.121460,0.036978,,PCA80,PQ,20
+bronchial smooth muscle cell,21.388020,0.081830,142.889496,PCA80,PQ,20
+acinar cell of salivary gland,53.731815,0.023164,,PCA80,PQ,20
+tongue muscle cell,50.734520,0.062696,,PCA80,PQ,20
+ionocyte,45.202194,0.085764,,PCA80,PQ,20
+hematopoietic precursor cell,55.556107,0.062732,44.162399,PCA80,PQ,20
+skeletal muscle satellite stem cell,36.450352,0.048017,71.627083,PCA80,PQ,20
+mural cell,33.342033,0.046898,,PCA80,PQ,20
+salivary gland cell,65.150543,0.068075,,PCA80,PQ,20
+enteroendocrine cell of small intestine,535.843018,0.085855,365.925415,PCA80,PQ,20
+paneth cell of colon,53.862659,0.055305,,PCA80,PQ,20
+transit amplifying cell of colon,47.068089,0.083027,87.720932,PCA80,PQ,20
+transit amplifying cell of small intestine,17.779564,0.070347,41.142700,PCA80,PQ,20
+intestinal crypt stem cell of small intestine,31.019962,0.054549,79.151482,PCA80,PQ,20
+colon macrophage,15.123496,0.048053,18.961090,PCA80,PQ,20
+tuft cell of colon,212.713242,0.074241,156.031815,PCA80,PQ,20
+intestinal crypt stem cell of colon,30.425882,0.067341,39.124123,PCA80,PQ,20
+myo-medullary thymic epithelial cell,33.705845,0.163413,310.801331,PCA80,PQ,20
+neuro-medullary thymic epithelial cell,552.638733,0.100588,637.675049,PCA80,PQ,20
+thymic fibroblast type 1,15.712317,0.050655,54.581192,PCA80,PQ,20
+thymic fibroblast type 2,16.328945,0.045762,42.904461,PCA80,PQ,20
+progenitor cell of mammary luminal epithelium,30.454323,0.037048,,PCA80,PQ,20
+cardiac endothelial cell,30.878046,0.036393,65.372116,PCA80,PQ,20
+pulmonary ionocyte,25.885363,0.110909,162.168335,PCA80,PQ,20
+blood vessel smooth muscle cell,16.035097,0.046231,,PCA80,PQ,20
+intestinal tuft cell,289.151215,0.038119,130.869629,PCA80,PQ,20
+lung multiciliated epithelial cell,171.538895,0.030304,161.659195,PCA80,PQ,20
+large intestine goblet cell,50.881531,0.049089,68.315521,PCA80,PQ,20
+tracheal goblet cell,108.799759,0.094474,102.278152,PCA80,PQ,20
+serous cell of epithelium of trachea,58.585835,0.096769,153.531677,PCA80,PQ,20
+serous cell of epithelium of bronchus,66.459808,0.068145,173.747101,PCA80,PQ,20
+enterocyte of epithelium proper of small intestine,15.037811,0.048673,,PCA80,PQ,20
+enterocyte of epithelium proper of duodenum,18.119484,0.013520,37.883766,PCA80,PQ,20
+enterocyte of epithelium proper of ileum,22.767048,0.014287,,PCA80,PQ,20
+paneth cell of epithelium of small intestine,19.959780,0.016118,79.442741,PCA80,PQ,20
+endothelial cell of arteriole,32.024944,0.058385,,PCA80,PQ,20
+endothelial cell of artery,27.938026,0.044331,71.749596,PCA80,PQ,20
+endothelial cell of venule,26.278135,0.048653,70.432716,PCA80,PQ,20
+conjunctival epithelial cell,54.260288,0.062521,116.657684,PCA80,PQ,20
+small intestine goblet cell,68.333496,0.028841,141.521149,PCA80,PQ,20
+bladder urothelial cell,11.558211,0.027214,61.739014,PCA80,PQ,20
+colon endothelial cell,30.070292,0.055970,52.595043,PCA80,PQ,20
+ventricular cardiac muscle cell,48.232185,0.021688,514.850403,PCA80,PQ,20
+ovarian surface epithelial cell,14.973045,0.112369,,PCA80,PQ,20
+fibroblast of breast,26.169617,0.072385,,PCA80,PQ,20
+alveolar adventitial fibroblast,21.140419,0.067862,105.100952,PCA80,PQ,20
+BEST4+ enterocyte,65.739334,0.034024,113.835251,PCA80,PQ,20
+enteroglial cell,75.234535,0.040711,79.723633,PCA80,PQ,20
+male germ cell,155.005753,0.054280,,PCA80,PQ balanced,20
+spermatocyte,309.034668,0.018373,,PCA80,PQ balanced,20
+spermatid,193.425186,0.009656,,PCA80,PQ balanced,20
+spermatogonium,201.816727,0.051664,,PCA80,PQ balanced,20
+oocyte,178.276917,0.134104,,PCA80,PQ balanced,20
+hematopoietic stem cell,24.643110,0.112807,50.535923,PCA80,PQ balanced,20
+erythroid progenitor cell,51.246685,0.067950,36.699150,PCA80,PQ balanced,20
+common myeloid progenitor,42.422047,0.085305,45.961193,PCA80,PQ balanced,20
+fibroblast,18.660931,0.053624,49.988773,PCA80,PQ balanced,20
+epithelial cell,76.190445,0.037804,100.747795,PCA80,PQ balanced,20
+ciliated epithelial cell,245.700592,0.051994,,PCA80,PQ balanced,20
+duct epithelial cell,38.307537,0.055068,,PCA80,PQ balanced,20
+mesothelial cell,25.519695,0.106409,97.801712,PCA80,PQ balanced,20
+T cell,8.332957,0.082853,17.521008,PCA80,PQ balanced,20
+granulocyte,15.249659,0.053557,,PCA80,PQ balanced,20
+mast cell,31.670460,0.034580,47.077549,PCA80,PQ balanced,20
+mononuclear phagocyte,14.340892,0.040238,,PCA80,PQ balanced,20
+endothelial cell,27.820875,0.044510,56.667526,PCA80,PQ balanced,20
+glial cell,64.321556,0.031638,,PCA80,PQ balanced,20
+microglial cell,19.707230,0.080861,101.513138,PCA80,PQ balanced,20
+mesenchymal stem cell,14.648550,0.043522,46.833664,PCA80,PQ balanced,20
+melanocyte,39.962563,0.084832,,PCA80,PQ balanced,20
+glandular secretory epithelial cell,36.250298,0.112094,,PCA80,PQ balanced,20
+club cell,34.619522,0.041374,96.137062,PCA80,PQ balanced,20
+enteroendocrine cell,196.320023,0.081292,,PCA80,PQ balanced,20
+type B pancreatic cell,223.075211,0.048208,,PCA80,PQ balanced,20
+pancreatic A cell,191.992249,0.013309,,PCA80,PQ balanced,20
+pancreatic D cell,203.454651,0.021502,,PCA80,PQ balanced,20
+Leydig cell,70.715004,0.068740,,PCA80,PQ balanced,20
+hepatocyte,43.755394,0.009943,,PCA80,PQ balanced,20
+myoepithelial cell,36.230423,0.091863,,PCA80,PQ balanced,20
+myofibroblast cell,23.820818,0.060015,70.633392,PCA80,PQ balanced,20
+muscle cell,172.150604,0.015522,406.815002,PCA80,PQ balanced,20
+slow muscle cell,208.814026,0.016062,260.349976,PCA80,PQ balanced,20
+fast muscle cell,242.040726,0.023925,252.764481,PCA80,PQ balanced,20
+smooth muscle cell,23.837122,0.036926,50.607201,PCA80,PQ balanced,20
+enterocyte of epithelium of large intestine,28.188864,0.053894,43.202152,PCA80,PQ balanced,20
+taste receptor cell,181.250366,0.073319,,PCA80,PQ balanced,20
+erythrocyte,18.748550,0.029117,12.603804,PCA80,PQ balanced,20
+platelet,197.768951,0.022317,76.267448,PCA80,PQ balanced,20
+macrophage,15.490114,0.045730,44.501690,PCA80,PQ balanced,20
+B cell,6.098898,0.060042,13.752203,PCA80,PQ balanced,20
+stratified squamous epithelial cell,49.591415,0.019617,,PCA80,PQ balanced,20
+eye photoreceptor cell,181.148697,0.008593,163.619537,PCA80,PQ balanced,20
+sebocyte,43.746777,0.072507,,PCA80,PQ balanced,20
+mucus secreting cell,94.915092,0.070443,219.753098,PCA80,PQ balanced,20
+vascular associated smooth muscle cell,24.383120,0.057349,110.329941,PCA80,PQ balanced,20
+tendon cell,13.849600,0.068149,75.141724,PCA80,PQ balanced,20
+Langerhans cell,23.865391,0.090239,,PCA80,PQ balanced,20
+stromal cell,24.723877,0.086549,,PCA80,PQ balanced,20
+theca cell,17.569609,0.043952,,PCA80,PQ balanced,20
+enterochromaffin-like cell,176.989899,0.045215,425.263519,PCA80,PQ balanced,20
+neuron,134.254608,0.031088,,PCA80,PQ balanced,20
+corneal epithelial cell,76.011169,0.039135,77.349899,PCA80,PQ balanced,20
+monocyte,16.720600,0.059477,19.957037,PCA80,PQ balanced,20
+acinar cell,106.942223,0.034388,81.681877,PCA80,PQ balanced,20
+natural killer cell,16.511381,0.040695,28.109617,PCA80,PQ balanced,20
+"CD4-positive, alpha-beta T cell",5.487716,0.070459,13.545270,PCA80,PQ balanced,20
+"CD8-positive, alpha-beta T cell",8.650467,0.059453,21.350859,PCA80,PQ balanced,20
+hepatic stellate cell,73.101906,0.057666,,PCA80,PQ balanced,20
+Mueller cell,335.470062,0.031441,888.612183,PCA80,PQ balanced,20
+basal cell,28.593548,0.051019,92.621956,PCA80,PQ balanced,20
+pericyte,43.393940,0.033869,73.139503,PCA80,PQ balanced,20
+radial glial cell,30.399364,0.072696,86.491928,PCA80,PQ balanced,20
+leukocyte,34.484364,0.068679,,PCA80,PQ balanced,20
+retina horizontal cell,214.438065,0.012855,863.161316,PCA80,PQ balanced,20
+retinal bipolar neuron,252.790390,0.074151,1146.205811,PCA80,PQ balanced,20
+myeloid leukocyte,19.528572,0.064970,29.264410,PCA80,PQ balanced,20
+basophil,34.358864,0.025281,70.473564,PCA80,PQ balanced,20
+neutrophil,11.636438,0.033661,36.121037,PCA80,PQ balanced,20
+myeloid dendritic cell,27.008814,0.077506,24.132044,PCA80,PQ balanced,20
+plasmacytoid dendritic cell,23.474480,0.096099,48.970528,PCA80,PQ balanced,20
+plasma cell,34.076164,0.044624,70.344940,PCA80,PQ balanced,20
+gamma-delta T cell,7.303997,0.080049,13.827370,PCA80,PQ balanced,20
+"CD4-positive, alpha-beta thymocyte",4.451542,0.056705,14.214500,PCA80,PQ balanced,20
+"CD8-positive, alpha-beta thymocyte",7.197513,0.090507,18.037312,PCA80,PQ balanced,20
+mature NK T cell,13.190864,0.062168,25.500242,PCA80,PQ balanced,20
+regulatory T cell,7.233156,0.063737,15.611047,PCA80,PQ balanced,20
+vestibular dark cell,24.583889,0.127505,,PCA80,PQ balanced,20
+classical monocyte,8.699308,0.051233,19.393105,PCA80,PQ balanced,20
+tissue-resident macrophage,22.516895,0.060035,,PCA80,PQ balanced,20
+non-classical monocyte,9.170963,0.086123,33.599754,PCA80,PQ balanced,20
+thymocyte,9.600277,0.089088,27.138447,PCA80,PQ balanced,20
+"naive thymus-derived CD4-positive, alpha-beta T cell",4.634557,0.062481,9.215503,PCA80,PQ balanced,20
+"activated CD4-positive, alpha-beta T cell",11.477151,0.074466,18.619022,PCA80,PQ balanced,20
+"naive thymus-derived CD8-positive, alpha-beta T cell",6.218239,0.052175,14.397818,PCA80,PQ balanced,20
+"activated CD8-positive, alpha-beta T cell",11.303303,0.070570,21.631323,PCA80,PQ balanced,20
+hematopoietic cell,69.604668,0.055120,,PCA80,PQ balanced,20
+innate lymphoid cell,12.542411,0.107334,28.725842,PCA80,PQ balanced,20
+pulmonary alveolar type 1 cell,41.555210,0.034249,81.680481,PCA80,PQ balanced,20
+pulmonary alveolar type 2 cell,30.080563,0.019267,54.747715,PCA80,PQ balanced,20
+pancreatic acinar cell,40.344772,0.009225,,PCA80,PQ balanced,20
+pancreatic ductal cell,68.732758,0.032894,,PCA80,PQ balanced,20
+interstitial cell of Cajal,25.467085,0.086876,,PCA80,PQ balanced,20
+regular atrial cardiac myocyte,27.482611,0.013490,,PCA80,PQ balanced,20
+stromal cell of ovary,9.765836,0.051681,,PCA80,PQ balanced,20
+endothelial cell of lymphatic vessel,42.870186,0.049070,93.405098,PCA80,PQ balanced,20
+endothelial cell of vascular tree,24.132864,0.088251,,PCA80,PQ balanced,20
+capillary endothelial cell,30.317047,0.038671,74.588982,PCA80,PQ balanced,20
+multiciliated columnar cell of tracheobronchial tree,199.897049,0.029931,291.250702,PCA80,PQ balanced,20
+epithelial cell of uterus,61.317459,0.067267,,PCA80,PQ balanced,20
+pancreatic PP cell,113.500771,0.062052,,PCA80,PQ balanced,20
+type L enteroendocrine cell,256.777039,0.042949,374.037994,PCA80,PQ balanced,20
+supporting cell of vestibular epithelium,40.519711,0.102940,,PCA80,PQ balanced,20
+connective tissue cell,35.252213,0.056906,44.361588,PCA80,PQ balanced,20
+luminal epithelial cell of mammary gland,26.528406,0.073112,,PCA80,PQ balanced,20
+luminal cell of prostate epithelium,30.330921,0.030113,,PCA80,PQ balanced,20
+basal cell of prostate epithelium,24.440088,0.074750,,PCA80,PQ balanced,20
+keratocyte,28.620056,0.064278,107.877533,PCA80,PQ balanced,20
+medullary thymic epithelial cell,41.062874,0.098728,169.770676,PCA80,PQ balanced,20
+myometrial cell,19.704929,0.058045,,PCA80,PQ balanced,20
+respiratory tract goblet cell,84.331673,0.062409,153.058365,PCA80,PQ balanced,20
+intermediate monocyte,12.812711,0.059804,43.540848,PCA80,PQ balanced,20
+pancreatic stellate cell,34.263367,0.050022,,PCA80,PQ balanced,20
+peritubular myoid cell,202.780319,0.066003,,PCA80,PQ balanced,20
+adventitial cell,28.962984,0.072734,68.004829,PCA80,PQ balanced,20
+intrahepatic cholangiocyte,122.289894,0.073796,,PCA80,PQ balanced,20
+vein endothelial cell,22.083590,0.032201,62.673134,PCA80,PQ balanced,20
+fibroblast of cardiac tissue,33.307487,0.053019,103.376419,PCA80,PQ balanced,20
+mesenchymal stem cell of adipose tissue,12.385552,0.058444,39.173790,PCA80,PQ balanced,20
+Schwann cell,83.645042,0.060131,119.607773,PCA80,PQ balanced,20
+retinal blood vessel endothelial cell,35.246506,0.055942,115.142120,PCA80,PQ balanced,20
+retinal pigment epithelial cell,476.036194,0.025201,,PCA80,PQ balanced,20
+bronchial smooth muscle cell,20.474014,0.080494,142.889496,PCA80,PQ balanced,20
+acinar cell of salivary gland,56.520351,0.032041,,PCA80,PQ balanced,20
+tongue muscle cell,51.382858,0.064275,,PCA80,PQ balanced,20
+ionocyte,47.237934,0.088941,,PCA80,PQ balanced,20
+hematopoietic precursor cell,45.472889,0.055965,44.162399,PCA80,PQ balanced,20
+skeletal muscle satellite stem cell,39.763577,0.052434,71.627083,PCA80,PQ balanced,20
+mural cell,30.651384,0.043961,,PCA80,PQ balanced,20
+salivary gland cell,64.021988,0.067784,,PCA80,PQ balanced,20
+enteroendocrine cell of small intestine,224.523270,0.048352,365.925415,PCA80,PQ balanced,20
+paneth cell of colon,46.117832,0.049042,,PCA80,PQ balanced,20
+transit amplifying cell of colon,34.995750,0.074078,87.720932,PCA80,PQ balanced,20
+transit amplifying cell of small intestine,18.135885,0.073511,41.142700,PCA80,PQ balanced,20
+intestinal crypt stem cell of small intestine,23.152941,0.050964,79.151482,PCA80,PQ balanced,20
+colon macrophage,14.746050,0.047928,18.961090,PCA80,PQ balanced,20
+tuft cell of colon,130.254684,0.036146,156.031815,PCA80,PQ balanced,20
+intestinal crypt stem cell of colon,27.791277,0.063585,39.124123,PCA80,PQ balanced,20
+myo-medullary thymic epithelial cell,27.083828,0.131308,310.801331,PCA80,PQ balanced,20
+neuro-medullary thymic epithelial cell,319.881104,0.066200,637.675049,PCA80,PQ balanced,20
+thymic fibroblast type 1,15.453527,0.050352,54.581192,PCA80,PQ balanced,20
+thymic fibroblast type 2,15.951395,0.045372,42.904461,PCA80,PQ balanced,20
+progenitor cell of mammary luminal epithelium,30.697598,0.037352,,PCA80,PQ balanced,20
+cardiac endothelial cell,26.348694,0.031886,65.372116,PCA80,PQ balanced,20
+pulmonary ionocyte,23.560003,0.104232,162.168335,PCA80,PQ balanced,20
+blood vessel smooth muscle cell,15.906105,0.046615,,PCA80,PQ balanced,20
+intestinal tuft cell,129.227203,0.018473,130.869629,PCA80,PQ balanced,20
+lung multiciliated epithelial cell,220.264923,0.034214,161.659195,PCA80,PQ balanced,20
+large intestine goblet cell,46.107552,0.045053,68.315521,PCA80,PQ balanced,20
+tracheal goblet cell,103.022026,0.091499,102.278152,PCA80,PQ balanced,20
+serous cell of epithelium of trachea,49.414402,0.089629,153.531677,PCA80,PQ balanced,20
+serous cell of epithelium of bronchus,79.059608,0.080955,173.747101,PCA80,PQ balanced,20
+enterocyte of epithelium proper of small intestine,13.980254,0.047488,,PCA80,PQ balanced,20
+enterocyte of epithelium proper of duodenum,15.022184,0.011210,37.883766,PCA80,PQ balanced,20
+enterocyte of epithelium proper of ileum,18.775717,0.012153,,PCA80,PQ balanced,20
+paneth cell of epithelium of small intestine,16.509066,0.013515,79.442741,PCA80,PQ balanced,20
+endothelial cell of arteriole,28.635271,0.053489,,PCA80,PQ balanced,20
+endothelial cell of artery,28.157578,0.044717,71.749596,PCA80,PQ balanced,20
+endothelial cell of venule,24.156301,0.044606,70.432716,PCA80,PQ balanced,20
+conjunctival epithelial cell,47.054268,0.060781,116.657684,PCA80,PQ balanced,20
+small intestine goblet cell,61.232948,0.024978,141.521149,PCA80,PQ balanced,20
+bladder urothelial cell,11.511659,0.027186,61.739014,PCA80,PQ balanced,20
+colon endothelial cell,25.728621,0.049061,52.595043,PCA80,PQ balanced,20
+ventricular cardiac muscle cell,35.821236,0.017117,514.850403,PCA80,PQ balanced,20
+ovarian surface epithelial cell,15.245120,0.116207,,PCA80,PQ balanced,20
+fibroblast of breast,25.323782,0.071236,,PCA80,PQ balanced,20
+alveolar adventitial fibroblast,19.436285,0.063676,105.100952,PCA80,PQ balanced,20
+BEST4+ enterocyte,67.242020,0.033476,113.835251,PCA80,PQ balanced,20
+enteroglial cell,68.400711,0.036954,79.723633,PCA80,PQ balanced,20
+male germ cell,329.024078,0.122533,,PCA80,OPQ,20
+spermatocyte,624.795532,0.036642,,PCA80,OPQ,20
+spermatid,337.727020,0.016818,,PCA80,OPQ,20
+spermatogonium,360.472473,0.097341,,PCA80,OPQ,20
+oocyte,247.647079,0.166539,,PCA80,OPQ,20
+hematopoietic stem cell,30.499107,0.132615,50.535923,PCA80,OPQ,20
+erythroid progenitor cell,61.798084,0.081899,36.699150,PCA80,OPQ,20
+common myeloid progenitor,73.870674,0.109878,45.961193,PCA80,OPQ,20
+fibroblast,22.367014,0.064143,49.988773,PCA80,OPQ,20
+epithelial cell,133.598633,0.063821,100.747795,PCA80,OPQ,20
+ciliated epithelial cell,252.176041,0.050565,,PCA80,OPQ,20
+duct epithelial cell,46.429596,0.060707,,PCA80,OPQ,20
+mesothelial cell,32.929802,0.135674,97.801712,PCA80,OPQ,20
+T cell,11.969148,0.088339,17.521008,PCA80,OPQ,20
+granulocyte,24.632227,0.083968,,PCA80,OPQ,20
+mast cell,44.680141,0.043361,47.077549,PCA80,OPQ,20
+mononuclear phagocyte,16.328720,0.046932,,PCA80,OPQ,20
+endothelial cell,41.500076,0.062458,56.667526,PCA80,OPQ,20
+glial cell,113.490608,0.056303,,PCA80,OPQ,20
+microglial cell,34.742367,0.106006,101.513138,PCA80,OPQ,20
+mesenchymal stem cell,18.510347,0.054828,46.833664,PCA80,OPQ,20
+melanocyte,67.515442,0.127510,,PCA80,OPQ,20
+glandular secretory epithelial cell,40.375706,0.123215,,PCA80,OPQ,20
+club cell,66.200699,0.078701,96.137062,PCA80,OPQ,20
+enteroendocrine cell,337.106079,0.134438,,PCA80,OPQ,20
+type B pancreatic cell,969.839478,0.147001,,PCA80,OPQ,20
+pancreatic A cell,3507.694580,0.207365,,PCA80,OPQ,20
+pancreatic D cell,1728.791260,0.145621,,PCA80,OPQ,20
+Leydig cell,168.632904,0.145595,,PCA80,OPQ,20
+hepatocyte,87.658958,0.019188,,PCA80,OPQ,20
+myoepithelial cell,47.950588,0.112414,,PCA80,OPQ,20
+myofibroblast cell,30.396088,0.073496,70.633392,PCA80,OPQ,20
+muscle cell,348.221313,0.034109,406.815002,PCA80,OPQ,20
+slow muscle cell,679.558167,0.052136,260.349976,PCA80,OPQ,20
+fast muscle cell,522.286255,0.056107,252.764481,PCA80,OPQ,20
+smooth muscle cell,35.475254,0.052424,50.607201,PCA80,OPQ,20
+enterocyte of epithelium of large intestine,39.075153,0.071183,43.202152,PCA80,OPQ,20
+taste receptor cell,214.926743,0.086607,,PCA80,OPQ,20
+erythrocyte,25.574392,0.033719,12.603804,PCA80,OPQ,20
+platelet,300.616699,0.033567,76.267448,PCA80,OPQ,20
+macrophage,21.943815,0.060891,44.501690,PCA80,OPQ,20
+B cell,7.243176,0.070131,13.752203,PCA80,OPQ,20
+stratified squamous epithelial cell,83.987900,0.031140,,PCA80,OPQ,20
+eye photoreceptor cell,579.334167,0.027775,163.619537,PCA80,OPQ,20
+sebocyte,59.836880,0.092933,,PCA80,OPQ,20
+mucus secreting cell,102.965736,0.077455,219.753098,PCA80,OPQ,20
+vascular associated smooth muscle cell,30.623867,0.071910,110.329941,PCA80,OPQ,20
+tendon cell,19.125261,0.091477,75.141724,PCA80,OPQ,20
+Langerhans cell,31.596273,0.112703,,PCA80,OPQ,20
+stromal cell,30.921442,0.098890,,PCA80,OPQ,20
+theca cell,26.092567,0.060184,,PCA80,OPQ,20
+enterochromaffin-like cell,351.815491,0.090083,425.263519,PCA80,OPQ,20
+neuron,284.912048,0.065298,,PCA80,OPQ,20
+corneal epithelial cell,86.369347,0.047031,77.349899,PCA80,OPQ,20
+monocyte,21.435232,0.069545,19.957037,PCA80,OPQ,20
+acinar cell,101.249985,0.036015,81.681877,PCA80,OPQ,20
+natural killer cell,19.829468,0.049313,28.109617,PCA80,OPQ,20
+"CD4-positive, alpha-beta T cell",6.451714,0.076843,13.545270,PCA80,OPQ,20
+"CD8-positive, alpha-beta T cell",11.095318,0.069429,21.350859,PCA80,OPQ,20
+hepatic stellate cell,168.013962,0.128947,,PCA80,OPQ,20
+Mueller cell,1105.857300,0.085220,888.612183,PCA80,OPQ,20
+basal cell,34.035332,0.060936,92.621956,PCA80,OPQ,20
+pericyte,72.139671,0.051273,73.139503,PCA80,OPQ,20
+radial glial cell,38.752701,0.090901,86.491928,PCA80,OPQ,20
+leukocyte,50.931156,0.095156,,PCA80,OPQ,20
+retina horizontal cell,877.325378,0.050262,863.161316,PCA80,OPQ,20
+retinal bipolar neuron,620.958496,0.153758,1146.205811,PCA80,OPQ,20
+myeloid leukocyte,28.320621,0.084391,29.264410,PCA80,OPQ,20
+basophil,46.806278,0.034452,70.473564,PCA80,OPQ,20
+neutrophil,17.442446,0.045364,36.121037,PCA80,OPQ,20
+myeloid dendritic cell,33.078556,0.095447,24.132044,PCA80,OPQ,20
+plasmacytoid dendritic cell,35.921715,0.122933,48.970528,PCA80,OPQ,20
+plasma cell,58.754551,0.060539,70.344940,PCA80,OPQ,20
+gamma-delta T cell,8.719595,0.083157,13.827370,PCA80,OPQ,20
+"CD4-positive, alpha-beta thymocyte",4.730293,0.059893,14.214500,PCA80,OPQ,20
+"CD8-positive, alpha-beta thymocyte",7.925018,0.100817,18.037312,PCA80,OPQ,20
+mature NK T cell,16.752411,0.071306,25.500242,PCA80,OPQ,20
+regulatory T cell,7.799930,0.066641,15.611047,PCA80,OPQ,20
+vestibular dark cell,34.061039,0.159992,,PCA80,OPQ,20
+classical monocyte,11.261103,0.061660,19.393105,PCA80,OPQ,20
+tissue-resident macrophage,32.379292,0.076532,,PCA80,OPQ,20
+non-classical monocyte,11.861075,0.104484,33.599754,PCA80,OPQ,20
+thymocyte,10.909293,0.100007,27.138447,PCA80,OPQ,20
+"naive thymus-derived CD4-positive, alpha-beta T cell",5.206556,0.068229,9.215503,PCA80,OPQ,20
+"activated CD4-positive, alpha-beta T cell",16.328686,0.090867,18.619022,PCA80,OPQ,20
+"naive thymus-derived CD8-positive, alpha-beta T cell",7.469296,0.060383,14.397818,PCA80,OPQ,20
+"activated CD8-positive, alpha-beta T cell",15.900066,0.097700,21.631323,PCA80,OPQ,20
+hematopoietic cell,135.862122,0.101461,,PCA80,OPQ,20
+innate lymphoid cell,15.150228,0.122701,28.725842,PCA80,OPQ,20
+pulmonary alveolar type 1 cell,51.505295,0.043971,81.680481,PCA80,OPQ,20
+pulmonary alveolar type 2 cell,47.388126,0.031398,54.747715,PCA80,OPQ,20
+pancreatic acinar cell,88.416695,0.020292,,PCA80,OPQ,20
+pancreatic ductal cell,108.373543,0.045994,,PCA80,OPQ,20
+interstitial cell of Cajal,32.316639,0.110283,,PCA80,OPQ,20
+regular atrial cardiac myocyte,64.817810,0.030987,,PCA80,OPQ,20
+stromal cell of ovary,11.368533,0.058186,,PCA80,OPQ,20
+endothelial cell of lymphatic vessel,57.186218,0.063039,93.405098,PCA80,OPQ,20
+endothelial cell of vascular tree,30.064463,0.107153,,PCA80,OPQ,20
+capillary endothelial cell,35.944088,0.047056,74.588982,PCA80,OPQ,20
+multiciliated columnar cell of tracheobronchial tree,199.880447,0.032961,291.250702,PCA80,OPQ,20
+epithelial cell of uterus,74.809593,0.082891,,PCA80,OPQ,20
+pancreatic PP cell,304.412903,0.165705,,PCA80,OPQ,20
+type L enteroendocrine cell,659.241394,0.098700,374.037994,PCA80,OPQ,20
+supporting cell of vestibular epithelium,57.962540,0.145225,,PCA80,OPQ,20
+connective tissue cell,59.507950,0.097084,44.361588,PCA80,OPQ,20
+luminal epithelial cell of mammary gland,26.733833,0.072634,,PCA80,OPQ,20
+luminal cell of prostate epithelium,44.829578,0.040564,,PCA80,OPQ,20
+basal cell of prostate epithelium,29.052698,0.084191,,PCA80,OPQ,20
+keratocyte,53.770668,0.087155,107.877533,PCA80,OPQ,20
+medullary thymic epithelial cell,47.699013,0.110508,169.770676,PCA80,OPQ,20
+myometrial cell,26.395824,0.077050,,PCA80,OPQ,20
+respiratory tract goblet cell,96.226601,0.071548,153.058365,PCA80,OPQ,20
+intermediate monocyte,15.476115,0.068072,43.540848,PCA80,OPQ,20
+pancreatic stellate cell,77.145943,0.098203,,PCA80,OPQ,20
+peritubular myoid cell,348.836884,0.125646,,PCA80,OPQ,20
+adventitial cell,28.543207,0.075958,68.004829,PCA80,OPQ,20
+intrahepatic cholangiocyte,120.986435,0.071554,,PCA80,OPQ,20
+vein endothelial cell,29.013922,0.042544,62.673134,PCA80,OPQ,20
+fibroblast of cardiac tissue,45.653259,0.073058,103.376419,PCA80,OPQ,20
+mesenchymal stem cell of adipose tissue,15.961411,0.073484,39.173790,PCA80,OPQ,20
+Schwann cell,183.632034,0.113859,119.607773,PCA80,OPQ,20
+retinal blood vessel endothelial cell,45.228245,0.068968,115.142120,PCA80,OPQ,20
+retinal pigment epithelial cell,2915.711670,0.137805,,PCA80,OPQ,20
+bronchial smooth muscle cell,27.696423,0.100971,142.889496,PCA80,OPQ,20
+acinar cell of salivary gland,68.028404,0.029720,,PCA80,OPQ,20
+tongue muscle cell,82.167961,0.088564,,PCA80,OPQ,20
+ionocyte,54.278473,0.103524,,PCA80,OPQ,20
+hematopoietic precursor cell,68.614326,0.075157,44.162399,PCA80,OPQ,20
+skeletal muscle satellite stem cell,43.320103,0.055606,71.627083,PCA80,OPQ,20
+mural cell,54.076115,0.074243,,PCA80,OPQ,20
+salivary gland cell,78.643364,0.081085,,PCA80,OPQ,20
+enteroendocrine cell of small intestine,811.431519,0.123065,365.925415,PCA80,OPQ,20
+paneth cell of colon,69.772408,0.070551,,PCA80,OPQ,20
+transit amplifying cell of colon,62.302414,0.109774,87.720932,PCA80,OPQ,20
+transit amplifying cell of small intestine,28.271400,0.113508,41.142700,PCA80,OPQ,20
+intestinal crypt stem cell of small intestine,56.481121,0.096061,79.151482,PCA80,OPQ,20
+colon macrophage,22.923401,0.071522,18.961090,PCA80,OPQ,20
+tuft cell of colon,405.784943,0.115565,156.031815,PCA80,OPQ,20
+intestinal crypt stem cell of colon,40.278545,0.089384,39.124123,PCA80,OPQ,20
+myo-medullary thymic epithelial cell,27.897135,0.135251,310.801331,PCA80,OPQ,20
+neuro-medullary thymic epithelial cell,432.947083,0.086522,637.675049,PCA80,OPQ,20
+thymic fibroblast type 1,18.853149,0.062016,54.581192,PCA80,OPQ,20
+thymic fibroblast type 2,19.743402,0.055246,42.904461,PCA80,OPQ,20
+progenitor cell of mammary luminal epithelium,35.306267,0.043048,,PCA80,OPQ,20
+cardiac endothelial cell,37.493641,0.044756,65.372116,PCA80,OPQ,20
+pulmonary ionocyte,31.568735,0.137694,162.168335,PCA80,OPQ,20
+blood vessel smooth muscle cell,21.634939,0.064108,,PCA80,OPQ,20
+intestinal tuft cell,713.877991,0.088287,130.869629,PCA80,OPQ,20
+lung multiciliated epithelial cell,206.014587,0.034801,161.659195,PCA80,OPQ,20
+large intestine goblet cell,73.984459,0.070470,68.315521,PCA80,OPQ,20
+tracheal goblet cell,99.617065,0.089516,102.278152,PCA80,OPQ,20
+serous cell of epithelium of trachea,49.170265,0.090685,153.531677,PCA80,OPQ,20
+serous cell of epithelium of bronchus,93.002663,0.093468,173.747101,PCA80,OPQ,20
+enterocyte of epithelium proper of small intestine,29.623043,0.092200,,PCA80,OPQ,20
+enterocyte of epithelium proper of duodenum,31.133802,0.022975,37.883766,PCA80,OPQ,20
+enterocyte of epithelium proper of ileum,50.133575,0.030947,,PCA80,OPQ,20
+paneth cell of epithelium of small intestine,41.755257,0.033988,79.442741,PCA80,OPQ,20
+endothelial cell of arteriole,35.734821,0.066139,,PCA80,OPQ,20
+endothelial cell of artery,34.974453,0.057307,71.749596,PCA80,OPQ,20
+endothelial cell of venule,29.185802,0.053562,70.432716,PCA80,OPQ,20
+conjunctival epithelial cell,68.347755,0.080054,116.657684,PCA80,OPQ,20
+small intestine goblet cell,100.207619,0.044498,141.521149,PCA80,OPQ,20
+bladder urothelial cell,16.663927,0.038871,61.739014,PCA80,OPQ,20
+colon endothelial cell,36.841270,0.070016,52.595043,PCA80,OPQ,20
+ventricular cardiac muscle cell,75.210701,0.035732,514.850403,PCA80,OPQ,20
+ovarian surface epithelial cell,19.020744,0.144654,,PCA80,OPQ,20
+fibroblast of breast,26.195253,0.075441,,PCA80,OPQ,20
+alveolar adventitial fibroblast,26.497520,0.084993,105.100952,PCA80,OPQ,20
+BEST4+ enterocyte,105.286667,0.053601,113.835251,PCA80,OPQ,20
+enteroglial cell,99.532318,0.051665,79.723633,PCA80,OPQ,20
+male germ cell,222.082077,0.078083,,PCA80,OPQ balanced,20
+spermatocyte,487.007294,0.028132,,PCA80,OPQ balanced,20
+spermatid,397.308289,0.019164,,PCA80,OPQ balanced,20
+spermatogonium,265.596344,0.070298,,PCA80,OPQ balanced,20
+oocyte,204.632584,0.145276,,PCA80,OPQ balanced,20
+hematopoietic stem cell,26.842203,0.122524,50.535923,PCA80,OPQ balanced,20
+erythroid progenitor cell,47.724331,0.066696,36.699150,PCA80,OPQ balanced,20
+common myeloid progenitor,46.738113,0.091586,45.961193,PCA80,OPQ balanced,20
+fibroblast,22.278982,0.066631,49.988773,PCA80,OPQ balanced,20
+epithelial cell,98.739281,0.051255,100.747795,PCA80,OPQ balanced,20
+ciliated epithelial cell,344.394135,0.066930,,PCA80,OPQ balanced,20
+duct epithelial cell,49.359646,0.066221,,PCA80,OPQ balanced,20
+mesothelial cell,31.821815,0.131670,97.801712,PCA80,OPQ balanced,20
+T cell,12.455049,0.110338,17.521008,PCA80,OPQ balanced,20
+granulocyte,23.046825,0.084443,,PCA80,OPQ balanced,20
+mast cell,45.549885,0.046512,47.077549,PCA80,OPQ balanced,20
+mononuclear phagocyte,18.406578,0.053040,,PCA80,OPQ balanced,20
+endothelial cell,39.069588,0.062304,56.667526,PCA80,OPQ balanced,20
+glial cell,93.722946,0.046833,,PCA80,OPQ balanced,20
+microglial cell,25.924181,0.105677,101.513138,PCA80,OPQ balanced,20
+mesenchymal stem cell,19.988636,0.060719,46.833664,PCA80,OPQ balanced,20
+melanocyte,41.993427,0.091501,,PCA80,OPQ balanced,20
+glandular secretory epithelial cell,40.146194,0.121629,,PCA80,OPQ balanced,20
+club cell,63.678684,0.075749,96.137062,PCA80,OPQ balanced,20
+enteroendocrine cell,217.272202,0.091704,,PCA80,OPQ balanced,20
+type B pancreatic cell,313.786011,0.063881,,PCA80,OPQ balanced,20
+pancreatic A cell,298.462830,0.019894,,PCA80,OPQ balanced,20
+pancreatic D cell,352.851135,0.038456,,PCA80,OPQ balanced,20
+Leydig cell,100.018753,0.087157,,PCA80,OPQ balanced,20
+hepatocyte,75.530525,0.017359,,PCA80,OPQ balanced,20
+myoepithelial cell,47.245850,0.110415,,PCA80,OPQ balanced,20
+myofibroblast cell,30.072174,0.074811,70.633392,PCA80,OPQ balanced,20
+muscle cell,229.074448,0.021072,406.815002,PCA80,OPQ balanced,20
+slow muscle cell,283.972229,0.023006,260.349976,PCA80,OPQ balanced,20
+fast muscle cell,333.876404,0.036506,252.764481,PCA80,OPQ balanced,20
+smooth muscle cell,34.219006,0.051530,50.607201,PCA80,OPQ balanced,20
+enterocyte of epithelium of large intestine,37.654030,0.067882,43.202152,PCA80,OPQ balanced,20
+taste receptor cell,176.915329,0.074643,,PCA80,OPQ balanced,20
+erythrocyte,24.109499,0.039905,12.603804,PCA80,OPQ balanced,20
+platelet,183.598145,0.022971,76.267448,PCA80,OPQ balanced,20
+macrophage,22.189180,0.063897,44.501690,PCA80,OPQ balanced,20
+B cell,8.550640,0.086014,13.752203,PCA80,OPQ balanced,20
+stratified squamous epithelial cell,77.781837,0.033402,,PCA80,OPQ balanced,20
+eye photoreceptor cell,265.174164,0.012491,163.619537,PCA80,OPQ balanced,20
+sebocyte,51.510979,0.082622,,PCA80,OPQ balanced,20
+mucus secreting cell,98.270638,0.074495,219.753098,PCA80,OPQ balanced,20
+vascular associated smooth muscle cell,29.335974,0.070372,110.329941,PCA80,OPQ balanced,20
+tendon cell,19.290243,0.095668,75.141724,PCA80,OPQ balanced,20
+Langerhans cell,27.581306,0.105581,,PCA80,OPQ balanced,20
+stromal cell,28.209091,0.097957,,PCA80,OPQ balanced,20
+theca cell,23.357349,0.059060,,PCA80,OPQ balanced,20
+enterochromaffin-like cell,189.916458,0.046915,425.263519,PCA80,OPQ balanced,20
+neuron,198.547989,0.045699,,PCA80,OPQ balanced,20
+corneal epithelial cell,91.962547,0.052492,77.349899,PCA80,OPQ balanced,20
+monocyte,19.893276,0.074318,19.957037,PCA80,OPQ balanced,20
+acinar cell,100.736137,0.033865,81.681877,PCA80,OPQ balanced,20
+natural killer cell,20.374470,0.052380,28.109617,PCA80,OPQ balanced,20
+"CD4-positive, alpha-beta T cell",7.686128,0.096652,13.545270,PCA80,OPQ balanced,20
+"CD8-positive, alpha-beta T cell",11.997695,0.081278,21.350859,PCA80,OPQ balanced,20
+hepatic stellate cell,139.949722,0.106135,,PCA80,OPQ balanced,20
+Mueller cell,488.281311,0.041886,888.612183,PCA80,OPQ balanced,20
+basal cell,38.113113,0.068479,92.621956,PCA80,OPQ balanced,20
+pericyte,53.478214,0.043497,73.139503,PCA80,OPQ balanced,20
+radial glial cell,46.341942,0.107978,86.491928,PCA80,OPQ balanced,20
+leukocyte,54.225525,0.102475,,PCA80,OPQ balanced,20
+retina horizontal cell,414.223572,0.023656,863.161316,PCA80,OPQ balanced,20
+retinal bipolar neuron,271.420380,0.077310,1146.205811,PCA80,OPQ balanced,20
+myeloid leukocyte,24.549910,0.084986,29.264410,PCA80,OPQ balanced,20
+basophil,49.643299,0.036247,70.473564,PCA80,OPQ balanced,20
+neutrophil,17.404821,0.049800,36.121037,PCA80,OPQ balanced,20
+myeloid dendritic cell,31.885828,0.101845,24.132044,PCA80,OPQ balanced,20
+plasmacytoid dendritic cell,35.637463,0.126942,48.970528,PCA80,OPQ balanced,20
+plasma cell,40.517773,0.059149,70.344940,PCA80,OPQ balanced,20
+gamma-delta T cell,9.463853,0.099548,13.827370,PCA80,OPQ balanced,20
+"CD4-positive, alpha-beta thymocyte",6.203162,0.080270,14.214500,PCA80,OPQ balanced,20
+"CD8-positive, alpha-beta thymocyte",9.217938,0.116623,18.037312,PCA80,OPQ balanced,20
+mature NK T cell,17.610991,0.079935,25.500242,PCA80,OPQ balanced,20
+regulatory T cell,9.176311,0.081222,15.611047,PCA80,OPQ balanced,20
+vestibular dark cell,26.404999,0.148604,,PCA80,OPQ balanced,20
+classical monocyte,11.197993,0.066991,19.393105,PCA80,OPQ balanced,20
+tissue-resident macrophage,33.347622,0.082101,,PCA80,OPQ balanced,20
+non-classical monocyte,12.877774,0.118499,33.599754,PCA80,OPQ balanced,20
+thymocyte,11.768581,0.116842,27.138447,PCA80,OPQ balanced,20
+"naive thymus-derived CD4-positive, alpha-beta T cell",6.477266,0.087098,9.215503,PCA80,OPQ balanced,20
+"activated CD4-positive, alpha-beta T cell",14.790612,0.097645,18.619022,PCA80,OPQ balanced,20
+"naive thymus-derived CD8-positive, alpha-beta T cell",8.684965,0.072949,14.397818,PCA80,OPQ balanced,20
+"activated CD8-positive, alpha-beta T cell",15.322210,0.099678,21.631323,PCA80,OPQ balanced,20
+hematopoietic cell,86.908089,0.067403,,PCA80,OPQ balanced,20
+innate lymphoid cell,14.886816,0.127956,28.725842,PCA80,OPQ balanced,20
+pulmonary alveolar type 1 cell,57.408600,0.046661,81.680481,PCA80,OPQ balanced,20
+pulmonary alveolar type 2 cell,49.219650,0.031668,54.747715,PCA80,OPQ balanced,20
+pancreatic acinar cell,73.473640,0.016384,,PCA80,OPQ balanced,20
+pancreatic ductal cell,94.435982,0.043800,,PCA80,OPQ balanced,20
+interstitial cell of Cajal,31.848886,0.108939,,PCA80,OPQ balanced,20
+regular atrial cardiac myocyte,55.102612,0.026337,,PCA80,OPQ balanced,20
+stromal cell of ovary,13.240932,0.069797,,PCA80,OPQ balanced,20
+endothelial cell of lymphatic vessel,55.636398,0.062425,93.405098,PCA80,OPQ balanced,20
+endothelial cell of vascular tree,27.437349,0.101496,,PCA80,OPQ balanced,20
+capillary endothelial cell,38.490463,0.049216,74.588982,PCA80,OPQ balanced,20
+multiciliated columnar cell of tracheobronchial tree,244.120544,0.037301,291.250702,PCA80,OPQ balanced,20
+epithelial cell of uterus,74.740677,0.080691,,PCA80,OPQ balanced,20
+pancreatic PP cell,138.087784,0.083804,,PCA80,OPQ balanced,20
+type L enteroendocrine cell,288.309204,0.045704,374.037994,PCA80,OPQ balanced,20
+supporting cell of vestibular epithelium,44.092182,0.117471,,PCA80,OPQ balanced,20
+connective tissue cell,50.699013,0.080753,44.361588,PCA80,OPQ balanced,20
+luminal epithelial cell of mammary gland,28.752478,0.079429,,PCA80,OPQ balanced,20
+luminal cell of prostate epithelium,36.821644,0.037753,,PCA80,OPQ balanced,20
+basal cell of prostate epithelium,29.934584,0.089759,,PCA80,OPQ balanced,20
+keratocyte,37.397587,0.079298,107.877533,PCA80,OPQ balanced,20
+medullary thymic epithelial cell,60.212090,0.129799,169.770676,PCA80,OPQ balanced,20
+myometrial cell,25.847551,0.076259,,PCA80,OPQ balanced,20
+respiratory tract goblet cell,86.250130,0.066865,153.058365,PCA80,OPQ balanced,20
+intermediate monocyte,16.229000,0.074824,43.540848,PCA80,OPQ balanced,20
+pancreatic stellate cell,69.391815,0.087918,,PCA80,OPQ balanced,20
+peritubular myoid cell,262.875610,0.088001,,PCA80,OPQ balanced,20
+adventitial cell,28.537884,0.077170,68.004829,PCA80,OPQ balanced,20
+intrahepatic cholangiocyte,119.597176,0.070429,,PCA80,OPQ balanced,20
+vein endothelial cell,30.258171,0.044516,62.673134,PCA80,OPQ balanced,20
+fibroblast of cardiac tissue,41.020229,0.068051,103.376419,PCA80,OPQ balanced,20
+mesenchymal stem cell of adipose tissue,16.437225,0.077409,39.173790,PCA80,OPQ balanced,20
+Schwann cell,95.185448,0.067796,119.607773,PCA80,OPQ balanced,20
+retinal blood vessel endothelial cell,43.472546,0.069131,115.142120,PCA80,OPQ balanced,20
+retinal pigment epithelial cell,819.804932,0.041756,,PCA80,OPQ balanced,20
+bronchial smooth muscle cell,27.121580,0.101001,142.889496,PCA80,OPQ balanced,20
+acinar cell of salivary gland,65.192024,0.035057,,PCA80,OPQ balanced,20
+tongue muscle cell,73.607513,0.084041,,PCA80,OPQ balanced,20
+ionocyte,58.044159,0.110187,,PCA80,OPQ balanced,20
+hematopoietic precursor cell,55.495640,0.065596,44.162399,PCA80,OPQ balanced,20
+skeletal muscle satellite stem cell,44.584400,0.057477,71.627083,PCA80,OPQ balanced,20
+mural cell,55.654648,0.076049,,PCA80,OPQ balanced,20
+salivary gland cell,77.584389,0.081174,,PCA80,OPQ balanced,20
+enteroendocrine cell of small intestine,316.438354,0.060997,365.925415,PCA80,OPQ balanced,20
+paneth cell of colon,62.191708,0.062592,,PCA80,OPQ balanced,20
+transit amplifying cell of colon,45.925014,0.095000,87.720932,PCA80,OPQ balanced,20
+transit amplifying cell of small intestine,28.140753,0.112536,41.142700,PCA80,OPQ balanced,20
+intestinal crypt stem cell of small intestine,40.085766,0.086581,79.151482,PCA80,OPQ balanced,20
+colon macrophage,22.568508,0.074056,18.961090,PCA80,OPQ balanced,20
+tuft cell of colon,158.645950,0.046084,156.031815,PCA80,OPQ balanced,20
+intestinal crypt stem cell of colon,36.802696,0.082920,39.124123,PCA80,OPQ balanced,20
+myo-medullary thymic epithelial cell,28.402184,0.137700,310.801331,PCA80,OPQ balanced,20
+neuro-medullary thymic epithelial cell,305.973480,0.066753,637.675049,PCA80,OPQ balanced,20
+thymic fibroblast type 1,20.628002,0.067644,54.581192,PCA80,OPQ balanced,20
+thymic fibroblast type 2,20.256836,0.057698,42.904461,PCA80,OPQ balanced,20
+progenitor cell of mammary luminal epithelium,33.273418,0.040445,,PCA80,OPQ balanced,20
+cardiac endothelial cell,34.378433,0.042082,65.372116,PCA80,OPQ balanced,20
+pulmonary ionocyte,33.594166,0.145854,162.168335,PCA80,OPQ balanced,20
+blood vessel smooth muscle cell,21.805870,0.065391,,PCA80,OPQ balanced,20
+intestinal tuft cell,189.847626,0.026893,130.869629,PCA80,OPQ balanced,20
+lung multiciliated epithelial cell,257.827820,0.039054,161.659195,PCA80,OPQ balanced,20
+large intestine goblet cell,65.806129,0.060784,68.315521,PCA80,OPQ balanced,20
+tracheal goblet cell,99.026672,0.090553,102.278152,PCA80,OPQ balanced,20
+serous cell of epithelium of trachea,49.842785,0.098279,153.531677,PCA80,OPQ balanced,20
+serous cell of epithelium of bronchus,77.791702,0.079293,173.747101,PCA80,OPQ balanced,20
+enterocyte of epithelium proper of small intestine,27.140495,0.088440,,PCA80,OPQ balanced,20
+enterocyte of epithelium proper of duodenum,27.286600,0.020142,37.883766,PCA80,OPQ balanced,20
+enterocyte of epithelium proper of ileum,38.957802,0.024877,,PCA80,OPQ balanced,20
+paneth cell of epithelium of small intestine,33.318218,0.027166,79.442741,PCA80,OPQ balanced,20
+endothelial cell of arteriole,35.565315,0.067236,,PCA80,OPQ balanced,20
+endothelial cell of artery,35.335281,0.057326,71.749596,PCA80,OPQ balanced,20
+endothelial cell of venule,32.201969,0.058586,70.432716,PCA80,OPQ balanced,20
+conjunctival epithelial cell,61.919205,0.078785,116.657684,PCA80,OPQ balanced,20
+small intestine goblet cell,93.775459,0.038978,141.521149,PCA80,OPQ balanced,20
+bladder urothelial cell,17.579258,0.041411,61.739014,PCA80,OPQ balanced,20
+colon endothelial cell,36.118942,0.070537,52.595043,PCA80,OPQ balanced,20
+ventricular cardiac muscle cell,62.543861,0.030937,514.850403,PCA80,OPQ balanced,20
+ovarian surface epithelial cell,18.493507,0.143851,,PCA80,OPQ balanced,20
+fibroblast of breast,26.315651,0.077337,,PCA80,OPQ balanced,20
+alveolar adventitial fibroblast,25.450628,0.082456,105.100952,PCA80,OPQ balanced,20
+BEST4+ enterocyte,86.021988,0.042694,113.835251,PCA80,OPQ balanced,20
+enteroglial cell,85.777214,0.046310,79.723633,PCA80,OPQ balanced,20
+male germ cell,247.801956,0.680417,,gene,PQ naive split,10
+spermatocyte,185.797241,0.288447,,gene,PQ naive split,10
+spermatid,138.717438,0.162349,,gene,PQ naive split,10
+spermatogonium,193.178650,0.686975,,gene,PQ naive split,10
+oocyte,122.825493,0.810413,,gene,PQ naive split,10
+hematopoietic stem cell,50.145695,0.457816,59.803555,gene,PQ naive split,10
+erythroid progenitor cell,46.281223,0.396083,41.387875,gene,PQ naive split,10
+common myeloid progenitor,50.065639,0.465443,47.840122,gene,PQ naive split,10
+fibroblast,66.156548,0.325755,110.862556,gene,PQ naive split,10
+epithelial cell,92.973312,0.388631,131.051315,gene,PQ naive split,10
+ciliated epithelial cell,128.355255,0.439734,,gene,PQ naive split,10
+duct epithelial cell,68.777138,0.277106,,gene,PQ naive split,10
+mesothelial cell,87.139328,0.403291,111.667953,gene,PQ naive split,10
+T cell,24.184959,0.366867,44.464043,gene,PQ naive split,10
+granulocyte,58.885254,0.364999,,gene,PQ naive split,10
+mast cell,50.141888,0.340345,83.789444,gene,PQ naive split,10
+mononuclear phagocyte,46.159092,0.262052,,gene,PQ naive split,10
+endothelial cell,81.815666,0.368792,107.976425,gene,PQ naive split,10
+glial cell,104.165749,0.402037,,gene,PQ naive split,10
+microglial cell,52.791378,0.369167,97.675972,gene,PQ naive split,10
+mesenchymal stem cell,57.769543,0.298756,110.573097,gene,PQ naive split,10
+melanocyte,85.778526,0.571058,,gene,PQ naive split,10
+glandular secretory epithelial cell,79.577766,0.570438,,gene,PQ naive split,10
+club cell,77.532959,0.345192,126.156151,gene,PQ naive split,10
+enteroendocrine cell,171.009644,0.618853,,gene,PQ naive split,10
+type B pancreatic cell,143.315933,0.496047,,gene,PQ naive split,10
+pancreatic A cell,272.443024,0.763486,,gene,PQ naive split,10
+pancreatic D cell,175.160828,0.548652,,gene,PQ naive split,10
+Leydig cell,240.791290,0.643754,,gene,PQ naive split,10
+hepatocyte,72.641899,0.154113,,gene,PQ naive split,10
+myoepithelial cell,108.606216,0.430833,,gene,PQ naive split,10
+myofibroblast cell,83.901352,0.406260,153.289337,gene,PQ naive split,10
+muscle cell,140.901062,0.280443,181.419647,gene,PQ naive split,10
+slow muscle cell,268.484467,0.446146,165.475525,gene,PQ naive split,10
+fast muscle cell,201.563431,0.397407,191.331299,gene,PQ naive split,10
+smooth muscle cell,75.395103,0.306958,102.219635,gene,PQ naive split,10
+enterocyte of epithelium of large intestine,51.951717,0.292373,71.734871,gene,PQ naive split,10
+taste receptor cell,209.092667,0.546540,,gene,PQ naive split,10
+erythrocyte,18.070492,0.091491,18.502607,gene,PQ naive split,10
+platelet,95.459038,0.311151,78.275711,gene,PQ naive split,10
+macrophage,46.772556,0.277579,79.975830,gene,PQ naive split,10
+B cell,20.618820,0.289865,37.061680,gene,PQ naive split,10
+stratified squamous epithelial cell,70.080841,0.173049,,gene,PQ naive split,10
+eye photoreceptor cell,108.868736,0.227548,102.029953,gene,PQ naive split,10
+sebocyte,104.518623,0.468695,,gene,PQ naive split,10
+mucus secreting cell,102.121582,0.396358,179.813492,gene,PQ naive split,10
+vascular associated smooth muscle cell,82.958916,0.385225,155.663071,gene,PQ naive split,10
+tendon cell,88.061310,0.446884,156.742920,gene,PQ naive split,10
+Langerhans cell,46.578598,0.388945,,gene,PQ naive split,10
+stromal cell,84.029900,0.363318,,gene,PQ naive split,10
+theca cell,50.117001,0.342041,,gene,PQ naive split,10
+enterochromaffin-like cell,139.628647,0.594018,214.024612,gene,PQ naive split,10
+neuron,139.096542,0.370968,,gene,PQ naive split,10
+corneal epithelial cell,67.698357,0.268997,92.085930,gene,PQ naive split,10
+monocyte,39.966896,0.243707,52.475189,gene,PQ naive split,10
+acinar cell,54.389198,0.145661,90.771294,gene,PQ naive split,10
+natural killer cell,35.628342,0.279705,65.635971,gene,PQ naive split,10
+"CD4-positive, alpha-beta T cell",18.832293,0.342810,37.488522,gene,PQ naive split,10
+"CD8-positive, alpha-beta T cell",28.150726,0.340108,53.654591,gene,PQ naive split,10
+hepatic stellate cell,149.093994,0.440064,,gene,PQ naive split,10
+Mueller cell,200.612335,0.487405,241.636658,gene,PQ naive split,10
+basal cell,59.986485,0.302139,123.540665,gene,PQ naive split,10
+pericyte,86.625526,0.332568,136.034088,gene,PQ naive split,10
+radial glial cell,89.314194,0.473265,116.375412,gene,PQ naive split,10
+leukocyte,65.325806,0.351066,,gene,PQ naive split,10
+retina horizontal cell,130.721191,0.338542,223.751175,gene,PQ naive split,10
+retinal bipolar neuron,296.999451,0.668947,245.559204,gene,PQ naive split,10
+myeloid leukocyte,55.563183,0.334858,67.260124,gene,PQ naive split,10
+basophil,51.890327,0.309675,102.697418,gene,PQ naive split,10
+neutrophil,42.156906,0.218234,86.674728,gene,PQ naive split,10
+myeloid dendritic cell,50.341801,0.347749,45.960869,gene,PQ naive split,10
+plasmacytoid dendritic cell,58.380196,0.423495,55.154724,gene,PQ naive split,10
+plasma cell,51.733009,0.223696,76.541260,gene,PQ naive split,10
+gamma-delta T cell,23.421227,0.285464,44.056679,gene,PQ naive split,10
+"CD4-positive, alpha-beta thymocyte",15.706055,0.399096,46.287842,gene,PQ naive split,10
+"CD8-positive, alpha-beta thymocyte",30.889221,0.449921,50.959282,gene,PQ naive split,10
+mature NK T cell,35.876869,0.332908,62.303288,gene,PQ naive split,10
+regulatory T cell,21.949745,0.332552,39.611843,gene,PQ naive split,10
+vestibular dark cell,96.729591,0.637652,,gene,PQ naive split,10
+classical monocyte,22.855440,0.163936,47.241631,gene,PQ naive split,10
+tissue-resident macrophage,79.655136,0.321178,,gene,PQ naive split,10
+non-classical monocyte,28.901306,0.305854,61.108707,gene,PQ naive split,10
+thymocyte,32.291336,0.463784,61.538223,gene,PQ naive split,10
+"naive thymus-derived CD4-positive, alpha-beta T cell",16.361710,0.346082,28.824883,gene,PQ naive split,10
+"activated CD4-positive, alpha-beta T cell",34.699326,0.365739,51.667248,gene,PQ naive split,10
+"naive thymus-derived CD8-positive, alpha-beta T cell",20.370605,0.327567,45.134388,gene,PQ naive split,10
+"activated CD8-positive, alpha-beta T cell",37.248322,0.407882,51.746670,gene,PQ naive split,10
+hematopoietic cell,108.371239,0.528545,,gene,PQ naive split,10
+innate lymphoid cell,43.014500,0.436228,64.929131,gene,PQ naive split,10
+pulmonary alveolar type 1 cell,58.706043,0.269358,122.911499,gene,PQ naive split,10
+pulmonary alveolar type 2 cell,54.211601,0.194135,83.741379,gene,PQ naive split,10
+pancreatic acinar cell,51.976200,0.089945,,gene,PQ naive split,10
+pancreatic ductal cell,89.483620,0.270181,,gene,PQ naive split,10
+interstitial cell of Cajal,131.389343,0.460777,,gene,PQ naive split,10
+regular atrial cardiac myocyte,66.615898,0.229056,,gene,PQ naive split,10
+stromal cell of ovary,39.897026,0.367810,,gene,PQ naive split,10
+endothelial cell of lymphatic vessel,90.066010,0.412753,141.819000,gene,PQ naive split,10
+endothelial cell of vascular tree,120.388916,0.541312,,gene,PQ naive split,10
+capillary endothelial cell,81.146988,0.339049,148.403076,gene,PQ naive split,10
+multiciliated columnar cell of tracheobronchial tree,101.113693,0.266187,172.909225,gene,PQ naive split,10
+epithelial cell of uterus,80.804260,0.530085,,gene,PQ naive split,10
+pancreatic PP cell,172.735931,0.683158,,gene,PQ naive split,10
+type L enteroendocrine cell,191.430618,0.732820,188.328278,gene,PQ naive split,10
+supporting cell of vestibular epithelium,112.652245,0.654181,,gene,PQ naive split,10
+connective tissue cell,102.211067,0.351919,113.638451,gene,PQ naive split,10
+luminal epithelial cell of mammary gland,57.874512,0.364559,,gene,PQ naive split,10
+luminal cell of prostate epithelium,46.003857,0.211725,,gene,PQ naive split,10
+basal cell of prostate epithelium,58.343006,0.343521,,gene,PQ naive split,10
+keratocyte,107.893028,0.444332,138.750427,gene,PQ naive split,10
+medullary thymic epithelial cell,141.586349,0.576858,183.796982,gene,PQ naive split,10
+myometrial cell,77.887039,0.409944,,gene,PQ naive split,10
+respiratory tract goblet cell,83.965622,0.336620,143.675613,gene,PQ naive split,10
+intermediate monocyte,35.151222,0.244376,73.341293,gene,PQ naive split,10
+pancreatic stellate cell,123.123177,0.431769,,gene,PQ naive split,10
+peritubular myoid cell,285.240417,0.657700,,gene,PQ naive split,10
+adventitial cell,84.431602,0.313536,131.788956,gene,PQ naive split,10
+intrahepatic cholangiocyte,125.376175,0.384741,,gene,PQ naive split,10
+vein endothelial cell,66.582817,0.308960,109.215332,gene,PQ naive split,10
+fibroblast of cardiac tissue,101.083710,0.384415,146.850357,gene,PQ naive split,10
+mesenchymal stem cell of adipose tissue,63.099388,0.335856,112.955444,gene,PQ naive split,10
+Schwann cell,120.346397,0.584650,104.550705,gene,PQ naive split,10
+retinal blood vessel endothelial cell,86.387863,0.409485,119.386925,gene,PQ naive split,10
+retinal pigment epithelial cell,177.970062,0.550937,,gene,PQ naive split,10
+bronchial smooth muscle cell,83.965614,0.400026,162.884064,gene,PQ naive split,10
+acinar cell of salivary gland,54.704441,0.146477,,gene,PQ naive split,10
+tongue muscle cell,101.080162,0.511663,,gene,PQ naive split,10
+ionocyte,108.050835,0.485211,,gene,PQ naive split,10
+hematopoietic precursor cell,51.845985,0.315925,60.063400,gene,PQ naive split,10
+skeletal muscle satellite stem cell,61.772011,0.415926,107.114891,gene,PQ naive split,10
+mural cell,106.589249,0.412132,,gene,PQ naive split,10
+salivary gland cell,90.813843,0.343162,,gene,PQ naive split,10
+enteroendocrine cell of small intestine,194.611908,0.555773,198.676620,gene,PQ naive split,10
+paneth cell of colon,67.380463,0.379949,,gene,PQ naive split,10
+transit amplifying cell of colon,69.455963,0.404776,73.065445,gene,PQ naive split,10
+transit amplifying cell of small intestine,50.003407,0.384077,83.405060,gene,PQ naive split,10
+intestinal crypt stem cell of small intestine,63.919678,0.355466,97.283768,gene,PQ naive split,10
+colon macrophage,51.304256,0.309428,51.630501,gene,PQ naive split,10
+tuft cell of colon,113.856293,0.617910,126.088974,gene,PQ naive split,10
+intestinal crypt stem cell of colon,62.559265,0.352551,65.464180,gene,PQ naive split,10
+myo-medullary thymic epithelial cell,100.897400,0.495759,237.549057,gene,PQ naive split,10
+neuro-medullary thymic epithelial cell,274.994232,0.534070,321.763458,gene,PQ naive split,10
+thymic fibroblast type 1,70.513489,0.323188,126.969345,gene,PQ naive split,10
+thymic fibroblast type 2,60.174927,0.284387,104.763115,gene,PQ naive split,10
+progenitor cell of mammary luminal epithelium,65.374550,0.215165,,gene,PQ naive split,10
+cardiac endothelial cell,83.119865,0.320324,117.224541,gene,PQ naive split,10
+pulmonary ionocyte,101.195061,0.589835,146.892670,gene,PQ naive split,10
+blood vessel smooth muscle cell,58.857540,0.340634,,gene,PQ naive split,10
+intestinal tuft cell,128.937195,0.616117,124.258202,gene,PQ naive split,10
+lung multiciliated epithelial cell,90.240387,0.250592,132.177063,gene,PQ naive split,10
+large intestine goblet cell,80.881676,0.375484,99.816628,gene,PQ naive split,10
+tracheal goblet cell,151.690491,0.387258,132.366531,gene,PQ naive split,10
+serous cell of epithelium of trachea,78.051262,0.497775,162.963364,gene,PQ naive split,10
+serous cell of epithelium of bronchus,132.966110,0.342807,172.360916,gene,PQ naive split,10
+enterocyte of epithelium proper of small intestine,54.492832,0.354514,,gene,PQ naive split,10
+enterocyte of epithelium proper of duodenum,50.568260,0.173882,83.229713,gene,PQ naive split,10
+enterocyte of epithelium proper of ileum,57.076427,0.180308,,gene,PQ naive split,10
+paneth cell of epithelium of small intestine,52.820744,0.177147,94.707314,gene,PQ naive split,10
+endothelial cell of arteriole,91.682220,0.401685,,gene,PQ naive split,10
+endothelial cell of artery,88.796921,0.375512,132.503326,gene,PQ naive split,10
+endothelial cell of venule,76.716362,0.363215,122.843300,gene,PQ naive split,10
+conjunctival epithelial cell,90.024208,0.384567,113.629959,gene,PQ naive split,10
+small intestine goblet cell,73.968315,0.273333,116.971779,gene,PQ naive split,10
+bladder urothelial cell,39.228287,0.255924,112.842308,gene,PQ naive split,10
+colon endothelial cell,90.738205,0.413097,105.196228,gene,PQ naive split,10
+ventricular cardiac muscle cell,84.999840,0.274987,264.207550,gene,PQ naive split,10
+ovarian surface epithelial cell,63.465675,0.485893,,gene,PQ naive split,10
+fibroblast of breast,81.222809,0.403564,,gene,PQ naive split,10
+alveolar adventitial fibroblast,108.546722,0.465165,177.469406,gene,PQ naive split,10
+BEST4+ enterocyte,85.485802,0.332383,112.404854,gene,PQ naive split,10
+enteroglial cell,114.544273,0.420196,148.663208,gene,PQ naive split,10
+male germ cell,210.969330,0.573694,,gene,PQ naive split,20
+spermatocyte,170.091751,0.263360,,gene,PQ naive split,20
+spermatid,132.049393,0.154502,,gene,PQ naive split,20
+spermatogonium,156.813187,0.553530,,gene,PQ naive split,20
+oocyte,104.616814,0.692455,,gene,PQ naive split,20
+hematopoietic stem cell,40.324848,0.361960,59.803555,gene,PQ naive split,20
+erythroid progenitor cell,32.984657,0.273968,41.387875,gene,PQ naive split,20
+common myeloid progenitor,36.352276,0.337682,47.840122,gene,PQ naive split,20
+fibroblast,49.426338,0.242266,110.862556,gene,PQ naive split,20
+epithelial cell,69.246376,0.289794,131.051315,gene,PQ naive split,20
+ciliated epithelial cell,105.993538,0.361055,,gene,PQ naive split,20
+duct epithelial cell,54.650196,0.220218,,gene,PQ naive split,20
+mesothelial cell,65.444305,0.303205,111.667953,gene,PQ naive split,20
+T cell,15.916269,0.225298,44.464043,gene,PQ naive split,20
+granulocyte,42.359802,0.257823,,gene,PQ naive split,20
+mast cell,35.268574,0.234143,83.789444,gene,PQ naive split,20
+mononuclear phagocyte,32.073318,0.181001,,gene,PQ naive split,20
+endothelial cell,61.661907,0.275262,107.976425,gene,PQ naive split,20
+glial cell,83.651512,0.322041,,gene,PQ naive split,20
+microglial cell,38.778618,0.266451,97.675972,gene,PQ naive split,20
+mesenchymal stem cell,45.594311,0.234999,110.573097,gene,PQ naive split,20
+melanocyte,58.771217,0.387863,,gene,PQ naive split,20
+glandular secretory epithelial cell,63.343189,0.450334,,gene,PQ naive split,20
+club cell,61.354141,0.272501,126.156151,gene,PQ naive split,20
+enteroendocrine cell,147.408813,0.527909,,gene,PQ naive split,20
+type B pancreatic cell,129.175171,0.440410,,gene,PQ naive split,20
+pancreatic A cell,226.034836,0.632140,,gene,PQ naive split,20
+pancreatic D cell,146.345078,0.458853,,gene,PQ naive split,20
+Leydig cell,181.487961,0.484444,,gene,PQ naive split,20
+hepatocyte,66.309731,0.140158,,gene,PQ naive split,20
+myoepithelial cell,86.895088,0.338520,,gene,PQ naive split,20
+myofibroblast cell,66.495781,0.321027,153.289337,gene,PQ naive split,20
+muscle cell,87.947777,0.174918,181.419647,gene,PQ naive split,20
+slow muscle cell,169.294617,0.282841,165.475525,gene,PQ naive split,20
+fast muscle cell,143.190979,0.287472,191.331299,gene,PQ naive split,20
+smooth muscle cell,58.673431,0.235808,102.219635,gene,PQ naive split,20
+enterocyte of epithelium of large intestine,38.969414,0.220123,71.734871,gene,PQ naive split,20
+taste receptor cell,190.284668,0.494001,,gene,PQ naive split,20
+erythrocyte,14.025229,0.069046,18.502607,gene,PQ naive split,20
+platelet,69.366394,0.219227,78.275711,gene,PQ naive split,20
+macrophage,33.548660,0.195700,79.975830,gene,PQ naive split,20
+B cell,13.417562,0.186963,37.061680,gene,PQ naive split,20
+stratified squamous epithelial cell,57.041199,0.139777,,gene,PQ naive split,20
+eye photoreceptor cell,91.200211,0.188807,102.029953,gene,PQ naive split,20
+sebocyte,88.541786,0.388099,,gene,PQ naive split,20
+mucus secreting cell,76.642067,0.296977,179.813492,gene,PQ naive split,20
+vascular associated smooth muscle cell,60.730652,0.280694,155.663071,gene,PQ naive split,20
+tendon cell,60.729984,0.305617,156.742920,gene,PQ naive split,20
+Langerhans cell,31.599451,0.262831,,gene,PQ naive split,20
+stromal cell,66.993881,0.287274,,gene,PQ naive split,20
+theca cell,39.781937,0.268068,,gene,PQ naive split,20
+enterochromaffin-like cell,117.234497,0.496502,214.024612,gene,PQ naive split,20
+neuron,119.239380,0.317530,,gene,PQ naive split,20
+corneal epithelial cell,55.388664,0.218540,92.085930,gene,PQ naive split,20
+monocyte,28.482550,0.168356,52.475189,gene,PQ naive split,20
+acinar cell,43.064865,0.114998,90.771294,gene,PQ naive split,20
+natural killer cell,24.351227,0.187916,65.635971,gene,PQ naive split,20
+"CD4-positive, alpha-beta T cell",11.682966,0.206903,37.488522,gene,PQ naive split,20
+"CD8-positive, alpha-beta T cell",18.409798,0.213497,53.654591,gene,PQ naive split,20
+hepatic stellate cell,117.064407,0.344239,,gene,PQ naive split,20
+Mueller cell,165.841660,0.400938,241.636658,gene,PQ naive split,20
+basal cell,47.046783,0.235265,123.540665,gene,PQ naive split,20
+pericyte,70.557915,0.268633,136.034088,gene,PQ naive split,20
+radial glial cell,58.193581,0.310034,116.375412,gene,PQ naive split,20
+leukocyte,51.463867,0.276594,,gene,PQ naive split,20
+retina horizontal cell,106.172562,0.266279,223.751175,gene,PQ naive split,20
+retinal bipolar neuron,264.739136,0.593877,245.559204,gene,PQ naive split,20
+myeloid leukocyte,38.483028,0.228462,67.260124,gene,PQ naive split,20
+basophil,39.162579,0.233503,102.697418,gene,PQ naive split,20
+neutrophil,28.110813,0.142803,86.674728,gene,PQ naive split,20
+myeloid dendritic cell,37.498306,0.244329,45.960869,gene,PQ naive split,20
+plasmacytoid dendritic cell,41.356781,0.297460,55.154724,gene,PQ naive split,20
+plasma cell,39.736988,0.169890,76.541260,gene,PQ naive split,20
+gamma-delta T cell,15.585308,0.188728,44.056679,gene,PQ naive split,20
+"CD4-positive, alpha-beta thymocyte",9.168430,0.233660,46.287842,gene,PQ naive split,20
+"CD8-positive, alpha-beta thymocyte",18.132168,0.263054,50.959282,gene,PQ naive split,20
+mature NK T cell,24.739157,0.226090,62.303288,gene,PQ naive split,20
+regulatory T cell,13.941441,0.206939,39.611843,gene,PQ naive split,20
+vestibular dark cell,70.364578,0.461930,,gene,PQ naive split,20
+classical monocyte,15.796071,0.112238,47.241631,gene,PQ naive split,20
+tissue-resident macrophage,62.667351,0.251668,,gene,PQ naive split,20
+non-classical monocyte,19.779768,0.205573,61.108707,gene,PQ naive split,20
+thymocyte,20.840235,0.287633,61.538223,gene,PQ naive split,20
+"naive thymus-derived CD4-positive, alpha-beta T cell",10.083969,0.211397,28.824883,gene,PQ naive split,20
+"activated CD4-positive, alpha-beta T cell",24.321732,0.246662,51.667248,gene,PQ naive split,20
+"naive thymus-derived CD8-positive, alpha-beta T cell",13.226087,0.211711,45.134388,gene,PQ naive split,20
+"activated CD8-positive, alpha-beta T cell",26.594879,0.287574,51.746670,gene,PQ naive split,20
+hematopoietic cell,80.900139,0.389386,,gene,PQ naive split,20
+innate lymphoid cell,28.745096,0.289071,64.929131,gene,PQ naive split,20
+pulmonary alveolar type 1 cell,49.353127,0.224938,122.911499,gene,PQ naive split,20
+pulmonary alveolar type 2 cell,44.350292,0.158101,83.741379,gene,PQ naive split,20
+pancreatic acinar cell,46.374413,0.080808,,gene,PQ naive split,20
+pancreatic ductal cell,81.553040,0.248629,,gene,PQ naive split,20
+interstitial cell of Cajal,92.139137,0.322452,,gene,PQ naive split,20
+regular atrial cardiac myocyte,55.958477,0.190308,,gene,PQ naive split,20
+stromal cell of ovary,29.547216,0.269430,,gene,PQ naive split,20
+endothelial cell of lymphatic vessel,67.751419,0.309220,141.819000,gene,PQ naive split,20
+endothelial cell of vascular tree,90.346260,0.401816,,gene,PQ naive split,20
+capillary endothelial cell,61.124531,0.254091,148.403076,gene,PQ naive split,20
+multiciliated columnar cell of tracheobronchial tree,86.344948,0.226678,172.909225,gene,PQ naive split,20
+epithelial cell of uterus,60.712395,0.396878,,gene,PQ naive split,20
+pancreatic PP cell,142.637314,0.564988,,gene,PQ naive split,20
+type L enteroendocrine cell,161.770996,0.619349,188.328278,gene,PQ naive split,20
+supporting cell of vestibular epithelium,80.364532,0.462005,,gene,PQ naive split,20
+connective tissue cell,77.649559,0.265456,113.638451,gene,PQ naive split,20
+luminal epithelial cell of mammary gland,43.354702,0.269434,,gene,PQ naive split,20
+luminal cell of prostate epithelium,35.240826,0.160805,,gene,PQ naive split,20
+basal cell of prostate epithelium,46.044323,0.269223,,gene,PQ naive split,20
+keratocyte,82.899452,0.340457,138.750427,gene,PQ naive split,20
+medullary thymic epithelial cell,109.154419,0.441285,183.796982,gene,PQ naive split,20
+myometrial cell,53.772907,0.281541,,gene,PQ naive split,20
+respiratory tract goblet cell,66.608330,0.263011,143.675613,gene,PQ naive split,20
+intermediate monocyte,24.986876,0.170862,73.341293,gene,PQ naive split,20
+pancreatic stellate cell,94.687996,0.331187,,gene,PQ naive split,20
+peritubular myoid cell,236.545105,0.534598,,gene,PQ naive split,20
+adventitial cell,61.494518,0.227199,131.788956,gene,PQ naive split,20
+intrahepatic cholangiocyte,119.869583,0.368125,,gene,PQ naive split,20
+vein endothelial cell,50.112389,0.232769,109.215332,gene,PQ naive split,20
+fibroblast of cardiac tissue,82.326279,0.310456,146.850357,gene,PQ naive split,20
+mesenchymal stem cell of adipose tissue,46.340919,0.244996,112.955444,gene,PQ naive split,20
+Schwann cell,88.094902,0.420538,104.550705,gene,PQ naive split,20
+retinal blood vessel endothelial cell,64.220406,0.302337,119.386925,gene,PQ naive split,20
+retinal pigment epithelial cell,156.498398,0.481766,,gene,PQ naive split,20
+bronchial smooth muscle cell,60.472404,0.286279,162.884064,gene,PQ naive split,20
+acinar cell of salivary gland,43.684517,0.117606,,gene,PQ naive split,20
+tongue muscle cell,74.018921,0.369808,,gene,PQ naive split,20
+ionocyte,82.872063,0.371874,,gene,PQ naive split,20
+hematopoietic precursor cell,35.774082,0.216137,60.063400,gene,PQ naive split,20
+skeletal muscle satellite stem cell,46.437866,0.309612,107.114891,gene,PQ naive split,20
+mural cell,83.908310,0.322506,,gene,PQ naive split,20
+salivary gland cell,72.482513,0.272388,,gene,PQ naive split,20
+enteroendocrine cell of small intestine,168.884842,0.480075,198.676620,gene,PQ naive split,20
+paneth cell of colon,49.529690,0.278887,,gene,PQ naive split,20
+transit amplifying cell of colon,53.045979,0.307399,73.065445,gene,PQ naive split,20
+transit amplifying cell of small intestine,39.853844,0.303582,83.405060,gene,PQ naive split,20
+intestinal crypt stem cell of small intestine,50.876549,0.279806,97.283768,gene,PQ naive split,20
+colon macrophage,35.671974,0.214639,51.630501,gene,PQ naive split,20
+tuft cell of colon,78.939598,0.427734,126.088974,gene,PQ naive split,20
+intestinal crypt stem cell of colon,47.497437,0.267305,65.464180,gene,PQ naive split,20
+myo-medullary thymic epithelial cell,72.063515,0.354084,237.549057,gene,PQ naive split,20
+neuro-medullary thymic epithelial cell,265.084869,0.499419,321.763458,gene,PQ naive split,20
+thymic fibroblast type 1,51.338688,0.235122,126.969345,gene,PQ naive split,20
+thymic fibroblast type 2,45.397938,0.214128,104.763115,gene,PQ naive split,20
+progenitor cell of mammary luminal epithelium,59.976250,0.196585,,gene,PQ naive split,20
+cardiac endothelial cell,63.709988,0.244741,117.224541,gene,PQ naive split,20
+pulmonary ionocyte,74.321800,0.432313,146.892670,gene,PQ naive split,20
+blood vessel smooth muscle cell,43.525818,0.251135,,gene,PQ naive split,20
+intestinal tuft cell,86.146011,0.408319,124.258202,gene,PQ naive split,20
+lung multiciliated epithelial cell,80.133369,0.222608,132.177063,gene,PQ naive split,20
+large intestine goblet cell,62.632397,0.290196,99.816628,gene,PQ naive split,20
+tracheal goblet cell,109.401535,0.275151,132.366531,gene,PQ naive split,20
+serous cell of epithelium of trachea,57.313354,0.361928,162.963364,gene,PQ naive split,20
+serous cell of epithelium of bronchus,90.116547,0.235254,172.360916,gene,PQ naive split,20
+enterocyte of epithelium proper of small intestine,43.100681,0.280934,,gene,PQ naive split,20
+enterocyte of epithelium proper of duodenum,40.955368,0.140642,83.229713,gene,PQ naive split,20
+enterocyte of epithelium proper of ileum,46.819569,0.147955,,gene,PQ naive split,20
+paneth cell of epithelium of small intestine,44.472092,0.150346,94.707314,gene,PQ naive split,20
+endothelial cell of arteriole,68.052513,0.297086,,gene,PQ naive split,20
+endothelial cell of artery,66.165077,0.279085,132.503326,gene,PQ naive split,20
+endothelial cell of venule,59.027668,0.278498,122.843300,gene,PQ naive split,20
+conjunctival epithelial cell,70.563950,0.298277,113.629959,gene,PQ naive split,20
+small intestine goblet cell,61.622910,0.226163,116.971779,gene,PQ naive split,20
+bladder urothelial cell,30.310497,0.196684,112.842308,gene,PQ naive split,20
+colon endothelial cell,65.658936,0.297888,105.196228,gene,PQ naive split,20
+ventricular cardiac muscle cell,58.162701,0.197222,264.207550,gene,PQ naive split,20
+ovarian surface epithelial cell,44.168804,0.336170,,gene,PQ naive split,20
+fibroblast of breast,60.401184,0.297817,,gene,PQ naive split,20
+alveolar adventitial fibroblast,80.469040,0.344765,177.469406,gene,PQ naive split,20
+BEST4+ enterocyte,70.315353,0.270793,112.404854,gene,PQ naive split,20
+enteroglial cell,88.280289,0.321526,148.663208,gene,PQ naive split,20
+male germ cell,205.622009,0.557647,,gene,PQ naive split balanced,10
+spermatocyte,162.651398,0.251500,,gene,PQ naive split balanced,10
+spermatid,143.015045,0.167200,,gene,PQ naive split balanced,10
+spermatogonium,150.330872,0.532112,,gene,PQ naive split balanced,10
+oocyte,119.222923,0.787181,,gene,PQ naive split balanced,10
+hematopoietic stem cell,47.734215,0.439732,59.803555,gene,PQ naive split balanced,10
+erythroid progenitor cell,39.684250,0.328568,41.387875,gene,PQ naive split balanced,10
+common myeloid progenitor,41.930809,0.389925,47.840122,gene,PQ naive split balanced,10
+fibroblast,66.651077,0.328346,110.862556,gene,PQ naive split balanced,10
+epithelial cell,77.231499,0.327026,131.051315,gene,PQ naive split balanced,10
+ciliated epithelial cell,137.571564,0.468891,,gene,PQ naive split balanced,10
+duct epithelial cell,79.279465,0.309000,,gene,PQ naive split balanced,10
+mesothelial cell,84.819733,0.393265,111.667953,gene,PQ naive split balanced,10
+T cell,25.234627,0.390055,44.464043,gene,PQ naive split balanced,10
+granulocyte,57.519154,0.360929,,gene,PQ naive split balanced,10
+mast cell,54.532940,0.372424,83.789444,gene,PQ naive split balanced,10
+mononuclear phagocyte,48.066193,0.273514,,gene,PQ naive split balanced,10
+endothelial cell,80.811928,0.367254,107.976425,gene,PQ naive split balanced,10
+glial cell,98.608925,0.382681,,gene,PQ naive split balanced,10
+microglial cell,53.260349,0.372858,97.675972,gene,PQ naive split balanced,10
+mesenchymal stem cell,58.707592,0.305471,110.573097,gene,PQ naive split balanced,10
+melanocyte,66.725502,0.443313,,gene,PQ naive split balanced,10
+glandular secretory epithelial cell,80.085930,0.572440,,gene,PQ naive split balanced,10
+club cell,90.396271,0.401313,126.156151,gene,PQ naive split balanced,10
+enteroendocrine cell,167.732086,0.606827,,gene,PQ naive split balanced,10
+type B pancreatic cell,102.253319,0.354081,,gene,PQ naive split balanced,10
+pancreatic A cell,90.548126,0.251667,,gene,PQ naive split balanced,10
+pancreatic D cell,137.169540,0.437901,,gene,PQ naive split balanced,10
+Leydig cell,215.116013,0.573672,,gene,PQ naive split balanced,10
+hepatocyte,73.401222,0.155606,,gene,PQ naive split balanced,10
+myoepithelial cell,117.982147,0.447641,,gene,PQ naive split balanced,10
+myofibroblast cell,82.805992,0.401916,153.289337,gene,PQ naive split balanced,10
+muscle cell,90.752228,0.181540,181.419647,gene,PQ naive split balanced,10
+slow muscle cell,108.529449,0.189870,165.475525,gene,PQ naive split balanced,10
+fast muscle cell,133.770752,0.272513,191.331299,gene,PQ naive split balanced,10
+smooth muscle cell,72.817955,0.297122,102.219635,gene,PQ naive split balanced,10
+enterocyte of epithelium of large intestine,45.826626,0.261789,71.734871,gene,PQ naive split balanced,10
+taste receptor cell,198.743210,0.520834,,gene,PQ naive split balanced,10
+erythrocyte,21.760456,0.113066,18.502607,gene,PQ naive split balanced,10
+platelet,75.403740,0.245667,78.275711,gene,PQ naive split balanced,10
+macrophage,47.619091,0.283270,79.975830,gene,PQ naive split balanced,10
+B cell,22.628525,0.318388,37.061680,gene,PQ naive split balanced,10
+stratified squamous epithelial cell,66.134621,0.168760,,gene,PQ naive split balanced,10
+eye photoreceptor cell,82.716911,0.168363,102.029953,gene,PQ naive split balanced,10
+sebocyte,110.841644,0.487873,,gene,PQ naive split balanced,10
+mucus secreting cell,99.034874,0.380954,179.813492,gene,PQ naive split balanced,10
+vascular associated smooth muscle cell,82.882408,0.384445,155.663071,gene,PQ naive split balanced,10
+tendon cell,85.691719,0.436968,156.742920,gene,PQ naive split balanced,10
+Langerhans cell,44.627197,0.377356,,gene,PQ naive split balanced,10
+stromal cell,76.334511,0.331504,,gene,PQ naive split balanced,10
+theca cell,46.847816,0.321808,,gene,PQ naive split balanced,10
+enterochromaffin-like cell,122.337631,0.523681,214.024612,gene,PQ naive split balanced,10
+neuron,140.338989,0.374920,,gene,PQ naive split balanced,10
+corneal epithelial cell,72.090446,0.288068,92.085930,gene,PQ naive split balanced,10
+monocyte,42.084007,0.255920,52.475189,gene,PQ naive split balanced,10
+acinar cell,61.833431,0.164807,90.771294,gene,PQ naive split balanced,10
+natural killer cell,37.455200,0.292140,65.635971,gene,PQ naive split balanced,10
+"CD4-positive, alpha-beta T cell",19.829819,0.364193,37.488522,gene,PQ naive split balanced,10
+"CD8-positive, alpha-beta T cell",28.975737,0.350822,53.654591,gene,PQ naive split balanced,10
+hepatic stellate cell,149.619156,0.441310,,gene,PQ naive split balanced,10
+Mueller cell,142.442093,0.350596,241.636658,gene,PQ naive split balanced,10
+basal cell,61.860332,0.312557,123.540665,gene,PQ naive split balanced,10
+pericyte,81.499588,0.314054,136.034088,gene,PQ naive split balanced,10
+radial glial cell,91.202866,0.482914,116.375412,gene,PQ naive split balanced,10
+leukocyte,67.166771,0.360897,,gene,PQ naive split balanced,10
+retina horizontal cell,104.752899,0.265389,223.751175,gene,PQ naive split balanced,10
+retinal bipolar neuron,250.183868,0.564408,245.559204,gene,PQ naive split balanced,10
+myeloid leukocyte,54.575706,0.328898,67.260124,gene,PQ naive split balanced,10
+basophil,54.471016,0.326673,102.697418,gene,PQ naive split balanced,10
+neutrophil,43.513664,0.226501,86.674728,gene,PQ naive split balanced,10
+myeloid dendritic cell,49.759205,0.348099,45.960869,gene,PQ naive split balanced,10
+plasmacytoid dendritic cell,58.035587,0.430226,55.154724,gene,PQ naive split balanced,10
+plasma cell,51.459015,0.224880,76.541260,gene,PQ naive split balanced,10
+gamma-delta T cell,24.313660,0.297087,44.056679,gene,PQ naive split balanced,10
+"CD4-positive, alpha-beta thymocyte",17.532831,0.445611,46.287842,gene,PQ naive split balanced,10
+"CD8-positive, alpha-beta thymocyte",32.710163,0.480164,50.959282,gene,PQ naive split balanced,10
+mature NK T cell,37.543152,0.345760,62.303288,gene,PQ naive split balanced,10
+regulatory T cell,23.153080,0.355478,39.611843,gene,PQ naive split balanced,10
+vestibular dark cell,96.596123,0.638040,,gene,PQ naive split balanced,10
+classical monocyte,24.479952,0.175958,47.241631,gene,PQ naive split balanced,10
+tissue-resident macrophage,85.527374,0.340939,,gene,PQ naive split balanced,10
+non-classical monocyte,29.742455,0.313023,61.108707,gene,PQ naive split balanced,10
+thymocyte,34.966488,0.508837,61.538223,gene,PQ naive split balanced,10
+"naive thymus-derived CD4-positive, alpha-beta T cell",17.808784,0.378628,28.824883,gene,PQ naive split balanced,10
+"activated CD4-positive, alpha-beta T cell",33.843861,0.366767,51.667248,gene,PQ naive split balanced,10
+"naive thymus-derived CD8-positive, alpha-beta T cell",21.609600,0.348038,45.134388,gene,PQ naive split balanced,10
+"activated CD8-positive, alpha-beta T cell",36.825039,0.407956,51.746670,gene,PQ naive split balanced,10
+hematopoietic cell,101.534874,0.493455,,gene,PQ naive split balanced,10
+innate lymphoid cell,43.355995,0.442286,64.929131,gene,PQ naive split balanced,10
+pulmonary alveolar type 1 cell,61.274338,0.280363,122.911499,gene,PQ naive split balanced,10
+pulmonary alveolar type 2 cell,58.125267,0.207734,83.741379,gene,PQ naive split balanced,10
+pancreatic acinar cell,46.068554,0.077707,,gene,PQ naive split balanced,10
+pancreatic ductal cell,90.047951,0.287040,,gene,PQ naive split balanced,10
+interstitial cell of Cajal,117.864189,0.413578,,gene,PQ naive split balanced,10
+regular atrial cardiac myocyte,57.186771,0.197832,,gene,PQ naive split balanced,10
+stromal cell of ovary,41.037941,0.380118,,gene,PQ naive split balanced,10
+endothelial cell of lymphatic vessel,90.528931,0.414321,141.819000,gene,PQ naive split balanced,10
+endothelial cell of vascular tree,107.717407,0.489657,,gene,PQ naive split balanced,10
+capillary endothelial cell,85.331779,0.357525,148.403076,gene,PQ naive split balanced,10
+multiciliated columnar cell of tracheobronchial tree,104.030807,0.273191,172.909225,gene,PQ naive split balanced,10
+epithelial cell of uterus,78.928261,0.516547,,gene,PQ naive split balanced,10
+pancreatic PP cell,137.670319,0.521572,,gene,PQ naive split balanced,10
+type L enteroendocrine cell,181.235291,0.693873,188.328278,gene,PQ naive split balanced,10
+supporting cell of vestibular epithelium,96.848038,0.564761,,gene,PQ naive split balanced,10
+connective tissue cell,103.324471,0.354670,113.638451,gene,PQ naive split balanced,10
+luminal epithelial cell of mammary gland,59.680958,0.376995,,gene,PQ naive split balanced,10
+luminal cell of prostate epithelium,45.438011,0.209602,,gene,PQ naive split balanced,10
+basal cell of prostate epithelium,57.497349,0.339829,,gene,PQ naive split balanced,10
+keratocyte,103.506950,0.427372,138.750427,gene,PQ naive split balanced,10
+medullary thymic epithelial cell,142.111404,0.573884,183.796982,gene,PQ naive split balanced,10
+myometrial cell,69.944626,0.366149,,gene,PQ naive split balanced,10
+respiratory tract goblet cell,77.119316,0.311365,143.675613,gene,PQ naive split balanced,10
+intermediate monocyte,37.345139,0.259184,73.341293,gene,PQ naive split balanced,10
+pancreatic stellate cell,107.784622,0.378511,,gene,PQ naive split balanced,10
+peritubular myoid cell,263.231079,0.601181,,gene,PQ naive split balanced,10
+adventitial cell,91.523323,0.336154,131.788956,gene,PQ naive split balanced,10
+intrahepatic cholangiocyte,130.271088,0.400907,,gene,PQ naive split balanced,10
+vein endothelial cell,68.984642,0.320608,109.215332,gene,PQ naive split balanced,10
+fibroblast of cardiac tissue,97.904938,0.373244,146.850357,gene,PQ naive split balanced,10
+mesenchymal stem cell of adipose tissue,61.659191,0.328863,112.955444,gene,PQ naive split balanced,10
+Schwann cell,97.465637,0.467289,104.550705,gene,PQ naive split balanced,10
+retinal blood vessel endothelial cell,87.618340,0.416987,119.386925,gene,PQ naive split balanced,10
+retinal pigment epithelial cell,117.377853,0.365522,,gene,PQ naive split balanced,10
+bronchial smooth muscle cell,83.181793,0.396649,162.884064,gene,PQ naive split balanced,10
+acinar cell of salivary gland,68.947876,0.183355,,gene,PQ naive split balanced,10
+tongue muscle cell,98.455170,0.501468,,gene,PQ naive split balanced,10
+ionocyte,103.989746,0.466789,,gene,PQ naive split balanced,10
+hematopoietic precursor cell,48.810936,0.296830,60.063400,gene,PQ naive split balanced,10
+skeletal muscle satellite stem cell,62.000618,0.418721,107.114891,gene,PQ naive split balanced,10
+mural cell,106.197922,0.410948,,gene,PQ naive split balanced,10
+salivary gland cell,97.950951,0.370801,,gene,PQ naive split balanced,10
+enteroendocrine cell of small intestine,153.031021,0.451475,198.676620,gene,PQ naive split balanced,10
+paneth cell of colon,58.826233,0.332420,,gene,PQ naive split balanced,10
+transit amplifying cell of colon,64.469231,0.375523,73.065445,gene,PQ naive split balanced,10
+transit amplifying cell of small intestine,47.924049,0.367814,83.405060,gene,PQ naive split balanced,10
+intestinal crypt stem cell of small intestine,57.739685,0.324846,97.283768,gene,PQ naive split balanced,10
+colon macrophage,50.231518,0.302650,51.630501,gene,PQ naive split balanced,10
+tuft cell of colon,79.198059,0.429812,126.088974,gene,PQ naive split balanced,10
+intestinal crypt stem cell of colon,54.553562,0.306927,65.464180,gene,PQ naive split balanced,10
+myo-medullary thymic epithelial cell,106.519333,0.523382,237.549057,gene,PQ naive split balanced,10
+neuro-medullary thymic epithelial cell,253.876343,0.496556,321.763458,gene,PQ naive split balanced,10
+thymic fibroblast type 1,70.720490,0.324941,126.969345,gene,PQ naive split balanced,10
+thymic fibroblast type 2,59.656555,0.282631,104.763115,gene,PQ naive split balanced,10
+progenitor cell of mammary luminal epithelium,67.059593,0.220485,,gene,PQ naive split balanced,10
+cardiac endothelial cell,78.423592,0.303463,117.224541,gene,PQ naive split balanced,10
+pulmonary ionocyte,93.070518,0.539104,146.892670,gene,PQ naive split balanced,10
+blood vessel smooth muscle cell,58.673820,0.339277,,gene,PQ naive split balanced,10
+intestinal tuft cell,75.034714,0.358869,124.258202,gene,PQ naive split balanced,10
+lung multiciliated epithelial cell,97.500076,0.269947,132.177063,gene,PQ naive split balanced,10
+large intestine goblet cell,80.400482,0.371345,99.816628,gene,PQ naive split balanced,10
+tracheal goblet cell,156.452225,0.400300,132.366531,gene,PQ naive split balanced,10
+serous cell of epithelium of trachea,74.723045,0.478674,162.963364,gene,PQ naive split balanced,10
+serous cell of epithelium of bronchus,132.613007,0.341928,172.360916,gene,PQ naive split balanced,10
+enterocyte of epithelium proper of small intestine,51.918705,0.339587,,gene,PQ naive split balanced,10
+enterocyte of epithelium proper of duodenum,46.301491,0.159530,83.229713,gene,PQ naive split balanced,10
+enterocyte of epithelium proper of ileum,49.201794,0.156816,,gene,PQ naive split balanced,10
+paneth cell of epithelium of small intestine,45.422371,0.151879,94.707314,gene,PQ naive split balanced,10
+endothelial cell of arteriole,91.252647,0.401193,,gene,PQ naive split balanced,10
+endothelial cell of artery,91.308533,0.386090,132.503326,gene,PQ naive split balanced,10
+endothelial cell of venule,78.880775,0.373700,122.843300,gene,PQ naive split balanced,10
+conjunctival epithelial cell,89.858101,0.385081,113.629959,gene,PQ naive split balanced,10
+small intestine goblet cell,73.602074,0.270897,116.971779,gene,PQ naive split balanced,10
+bladder urothelial cell,39.009796,0.254552,112.842308,gene,PQ naive split balanced,10
+colon endothelial cell,88.498619,0.404407,105.196228,gene,PQ naive split balanced,10
+ventricular cardiac muscle cell,56.144863,0.204054,264.207550,gene,PQ naive split balanced,10
+ovarian surface epithelial cell,62.007690,0.474496,,gene,PQ naive split balanced,10
+fibroblast of breast,80.790184,0.400325,,gene,PQ naive split balanced,10
+alveolar adventitial fibroblast,104.551384,0.448783,177.469406,gene,PQ naive split balanced,10
+BEST4+ enterocyte,83.298325,0.323510,112.404854,gene,PQ naive split balanced,10
+enteroglial cell,112.273285,0.413243,148.663208,gene,PQ naive split balanced,10
+male germ cell,193.453964,0.523980,,gene,PQ naive split balanced,20
+spermatocyte,156.764252,0.243123,,gene,PQ naive split balanced,20
+spermatid,139.057617,0.162511,,gene,PQ naive split balanced,20
+spermatogonium,138.277451,0.487505,,gene,PQ naive split balanced,20
+oocyte,103.212379,0.684823,,gene,PQ naive split balanced,20
+hematopoietic stem cell,34.629585,0.316870,59.803555,gene,PQ naive split balanced,20
+erythroid progenitor cell,30.119955,0.247531,41.387875,gene,PQ naive split balanced,20
+common myeloid progenitor,31.118525,0.290437,47.840122,gene,PQ naive split balanced,20
+fibroblast,49.527302,0.242646,110.862556,gene,PQ naive split balanced,20
+epithelial cell,60.484421,0.256972,131.051315,gene,PQ naive split balanced,20
+ciliated epithelial cell,117.580627,0.398753,,gene,PQ naive split balanced,20
+duct epithelial cell,61.592369,0.244248,,gene,PQ naive split balanced,20
+mesothelial cell,61.504494,0.284341,111.667953,gene,PQ naive split balanced,20
+T cell,16.699614,0.240966,44.464043,gene,PQ naive split balanced,20
+granulocyte,41.314079,0.253172,,gene,PQ naive split balanced,20
+mast cell,38.595119,0.259599,83.789444,gene,PQ naive split balanced,20
+mononuclear phagocyte,33.221397,0.187739,,gene,PQ naive split balanced,20
+endothelial cell,60.862453,0.272571,107.976425,gene,PQ naive split balanced,20
+glial cell,80.127472,0.309354,,gene,PQ naive split balanced,20
+microglial cell,37.625092,0.260538,97.675972,gene,PQ naive split balanced,20
+mesenchymal stem cell,46.196064,0.238845,110.573097,gene,PQ naive split balanced,20
+melanocyte,47.534195,0.314060,,gene,PQ naive split balanced,20
+glandular secretory epithelial cell,63.776371,0.452531,,gene,PQ naive split balanced,20
+club cell,64.380539,0.285556,126.156151,gene,PQ naive split balanced,20
+enteroendocrine cell,122.172638,0.437538,,gene,PQ naive split balanced,20
+type B pancreatic cell,78.435257,0.263387,,gene,PQ naive split balanced,20
+pancreatic A cell,84.392792,0.235080,,gene,PQ naive split balanced,20
+pancreatic D cell,116.078354,0.366922,,gene,PQ naive split balanced,20
+Leydig cell,162.257492,0.432804,,gene,PQ naive split balanced,20
+hepatocyte,65.490891,0.138731,,gene,PQ naive split balanced,20
+myoepithelial cell,91.673431,0.345053,,gene,PQ naive split balanced,20
+myofibroblast cell,64.284294,0.310511,153.289337,gene,PQ naive split balanced,20
+muscle cell,75.246346,0.150408,181.419647,gene,PQ naive split balanced,20
+slow muscle cell,97.927803,0.169484,165.475525,gene,PQ naive split balanced,20
+fast muscle cell,114.602776,0.232586,191.331299,gene,PQ naive split balanced,20
+smooth muscle cell,56.071518,0.226741,102.219635,gene,PQ naive split balanced,20
+enterocyte of epithelium of large intestine,38.706112,0.217571,71.734871,gene,PQ naive split balanced,20
+taste receptor cell,179.096954,0.465542,,gene,PQ naive split balanced,20
+erythrocyte,15.421779,0.078513,18.502607,gene,PQ naive split balanced,20
+platelet,62.205090,0.198222,78.275711,gene,PQ naive split balanced,20
+macrophage,33.858707,0.197846,79.975830,gene,PQ naive split balanced,20
+B cell,14.828210,0.206185,37.061680,gene,PQ naive split balanced,20
+stratified squamous epithelial cell,55.066128,0.139099,,gene,PQ naive split balanced,20
+eye photoreceptor cell,75.898605,0.154328,102.029953,gene,PQ naive split balanced,20
+sebocyte,85.276573,0.373321,,gene,PQ naive split balanced,20
+mucus secreting cell,74.699104,0.289772,179.813492,gene,PQ naive split balanced,20
+vascular associated smooth muscle cell,60.625351,0.279427,155.663071,gene,PQ naive split balanced,20
+tendon cell,59.949123,0.302807,156.742920,gene,PQ naive split balanced,20
+Langerhans cell,28.865273,0.241209,,gene,PQ naive split balanced,20
+stromal cell,59.954792,0.258580,,gene,PQ naive split balanced,20
+theca cell,37.463455,0.255026,,gene,PQ naive split balanced,20
+enterochromaffin-like cell,92.275520,0.392086,214.024612,gene,PQ naive split balanced,20
+neuron,109.573875,0.292237,,gene,PQ naive split balanced,20
+corneal epithelial cell,58.192150,0.231082,92.085930,gene,PQ naive split balanced,20
+monocyte,29.279287,0.173686,52.475189,gene,PQ naive split balanced,20
+acinar cell,41.837284,0.112026,90.771294,gene,PQ naive split balanced,20
+natural killer cell,25.518484,0.195677,65.635971,gene,PQ naive split balanced,20
+"CD4-positive, alpha-beta T cell",12.680451,0.229161,37.488522,gene,PQ naive split balanced,20
+"CD8-positive, alpha-beta T cell",19.335287,0.227703,53.654591,gene,PQ naive split balanced,20
+hepatic stellate cell,114.846367,0.337532,,gene,PQ naive split balanced,20
+Mueller cell,122.292053,0.299128,241.636658,gene,PQ naive split balanced,20
+basal cell,48.510509,0.243604,123.540665,gene,PQ naive split balanced,20
+pericyte,65.380486,0.249614,136.034088,gene,PQ naive split balanced,20
+radial glial cell,61.322891,0.324296,116.375412,gene,PQ naive split balanced,20
+leukocyte,50.659946,0.271047,,gene,PQ naive split balanced,20
+retina horizontal cell,85.515747,0.216535,223.751175,gene,PQ naive split balanced,20
+retinal bipolar neuron,199.165619,0.448106,245.559204,gene,PQ naive split balanced,20
+myeloid leukocyte,37.922485,0.226457,67.260124,gene,PQ naive split balanced,20
+basophil,41.743896,0.250135,102.697418,gene,PQ naive split balanced,20
+neutrophil,28.846279,0.146895,86.674728,gene,PQ naive split balanced,20
+myeloid dendritic cell,35.446186,0.242906,45.960869,gene,PQ naive split balanced,20
+plasmacytoid dendritic cell,42.062473,0.304163,55.154724,gene,PQ naive split balanced,20
+plasma cell,39.553642,0.171120,76.541260,gene,PQ naive split balanced,20
+gamma-delta T cell,16.361214,0.198798,44.056679,gene,PQ naive split balanced,20
+"CD4-positive, alpha-beta thymocyte",10.681382,0.275905,46.287842,gene,PQ naive split balanced,20
+"CD8-positive, alpha-beta thymocyte",18.430054,0.268682,50.959282,gene,PQ naive split balanced,20
+mature NK T cell,25.810230,0.235971,62.303288,gene,PQ naive split balanced,20
+regulatory T cell,15.221281,0.228377,39.611843,gene,PQ naive split balanced,20
+vestibular dark cell,69.158981,0.454488,,gene,PQ naive split balanced,20
+classical monocyte,16.605896,0.117821,47.241631,gene,PQ naive split balanced,20
+tissue-resident macrophage,66.249222,0.261842,,gene,PQ naive split balanced,20
+non-classical monocyte,20.281811,0.209933,61.108707,gene,PQ naive split balanced,20
+thymocyte,21.287102,0.300633,61.538223,gene,PQ naive split balanced,20
+"naive thymus-derived CD4-positive, alpha-beta T cell",11.109594,0.236972,28.824883,gene,PQ naive split balanced,20
+"activated CD4-positive, alpha-beta T cell",24.542345,0.256612,51.667248,gene,PQ naive split balanced,20
+"naive thymus-derived CD8-positive, alpha-beta T cell",13.734992,0.220066,45.134388,gene,PQ naive split balanced,20
+"activated CD8-positive, alpha-beta T cell",25.883041,0.282282,51.746670,gene,PQ naive split balanced,20
+hematopoietic cell,72.165085,0.346732,,gene,PQ naive split balanced,20
+innate lymphoid cell,28.571924,0.286968,64.929131,gene,PQ naive split balanced,20
+pulmonary alveolar type 1 cell,56.589226,0.256917,122.911499,gene,PQ naive split balanced,20
+pulmonary alveolar type 2 cell,50.080563,0.177201,83.741379,gene,PQ naive split balanced,20
+pancreatic acinar cell,39.049503,0.065554,,gene,PQ naive split balanced,20
+pancreatic ductal cell,77.148758,0.246613,,gene,PQ naive split balanced,20
+interstitial cell of Cajal,84.517914,0.296273,,gene,PQ naive split balanced,20
+regular atrial cardiac myocyte,48.327492,0.164716,,gene,PQ naive split balanced,20
+stromal cell of ovary,30.507153,0.280679,,gene,PQ naive split balanced,20
+endothelial cell of lymphatic vessel,66.940453,0.305089,141.819000,gene,PQ naive split balanced,20
+endothelial cell of vascular tree,81.962845,0.366787,,gene,PQ naive split balanced,20
+capillary endothelial cell,62.943737,0.262107,148.403076,gene,PQ naive split balanced,20
+multiciliated columnar cell of tracheobronchial tree,92.499153,0.241967,172.909225,gene,PQ naive split balanced,20
+epithelial cell of uterus,59.313938,0.386888,,gene,PQ naive split balanced,20
+pancreatic PP cell,100.383484,0.372178,,gene,PQ naive split balanced,20
+type L enteroendocrine cell,152.552444,0.585691,188.328278,gene,PQ naive split balanced,20
+supporting cell of vestibular epithelium,71.218742,0.410453,,gene,PQ naive split balanced,20
+connective tissue cell,78.819664,0.269182,113.638451,gene,PQ naive split balanced,20
+luminal epithelial cell of mammary gland,45.263054,0.282478,,gene,PQ naive split balanced,20
+luminal cell of prostate epithelium,34.927357,0.158953,,gene,PQ naive split balanced,20
+basal cell of prostate epithelium,45.421825,0.266891,,gene,PQ naive split balanced,20
+keratocyte,78.877022,0.324520,138.750427,gene,PQ naive split balanced,20
+medullary thymic epithelial cell,106.586479,0.429813,183.796982,gene,PQ naive split balanced,20
+myometrial cell,52.583664,0.275091,,gene,PQ naive split balanced,20
+respiratory tract goblet cell,64.892868,0.258442,143.675613,gene,PQ naive split balanced,20
+intermediate monocyte,25.928129,0.176230,73.341293,gene,PQ naive split balanced,20
+pancreatic stellate cell,84.012093,0.294608,,gene,PQ naive split balanced,20
+peritubular myoid cell,227.570007,0.509111,,gene,PQ naive split balanced,20
+adventitial cell,69.877296,0.253867,131.788956,gene,PQ naive split balanced,20
+intrahepatic cholangiocyte,106.464096,0.325720,,gene,PQ naive split balanced,20
+vein endothelial cell,50.638309,0.235253,109.215332,gene,PQ naive split balanced,20
+fibroblast of cardiac tissue,78.351257,0.296107,146.850357,gene,PQ naive split balanced,20
+mesenchymal stem cell of adipose tissue,45.721748,0.242214,112.955444,gene,PQ naive split balanced,20
+Schwann cell,76.630287,0.364443,104.550705,gene,PQ naive split balanced,20
+retinal blood vessel endothelial cell,64.380623,0.303952,119.386925,gene,PQ naive split balanced,20
+retinal pigment epithelial cell,108.655556,0.337705,,gene,PQ naive split balanced,20
+bronchial smooth muscle cell,59.701038,0.283342,162.884064,gene,PQ naive split balanced,20
+acinar cell of salivary gland,52.031685,0.138648,,gene,PQ naive split balanced,20
+tongue muscle cell,72.163498,0.362669,,gene,PQ naive split balanced,20
+ionocyte,83.380783,0.374488,,gene,PQ naive split balanced,20
+hematopoietic precursor cell,32.875824,0.199337,60.063400,gene,PQ naive split balanced,20
+skeletal muscle satellite stem cell,46.665165,0.312024,107.114891,gene,PQ naive split balanced,20
+mural cell,82.031273,0.315946,,gene,PQ naive split balanced,20
+salivary gland cell,77.887840,0.292723,,gene,PQ naive split balanced,20
+enteroendocrine cell of small intestine,121.534317,0.357548,198.676620,gene,PQ naive split balanced,20
+paneth cell of colon,46.052181,0.259138,,gene,PQ naive split balanced,20
+transit amplifying cell of colon,50.774036,0.293482,73.065445,gene,PQ naive split balanced,20
+transit amplifying cell of small intestine,37.317623,0.285119,83.405060,gene,PQ naive split balanced,20
+intestinal crypt stem cell of small intestine,45.739662,0.256211,97.283768,gene,PQ naive split balanced,20
+colon macrophage,34.941128,0.210192,51.630501,gene,PQ naive split balanced,20
+tuft cell of colon,63.002998,0.340030,126.088974,gene,PQ naive split balanced,20
+intestinal crypt stem cell of colon,43.719120,0.244791,65.464180,gene,PQ naive split balanced,20
+myo-medullary thymic epithelial cell,69.299637,0.340504,237.549057,gene,PQ naive split balanced,20
+neuro-medullary thymic epithelial cell,232.274841,0.443419,321.763458,gene,PQ naive split balanced,20
+thymic fibroblast type 1,50.567192,0.231882,126.969345,gene,PQ naive split balanced,20
+thymic fibroblast type 2,45.012417,0.212753,104.763115,gene,PQ naive split balanced,20
+progenitor cell of mammary luminal epithelium,63.301132,0.207516,,gene,PQ naive split balanced,20
+cardiac endothelial cell,60.586414,0.233210,117.224541,gene,PQ naive split balanced,20
+pulmonary ionocyte,76.361099,0.445240,146.892670,gene,PQ naive split balanced,20
+blood vessel smooth muscle cell,42.051590,0.241714,,gene,PQ naive split balanced,20
+intestinal tuft cell,64.298866,0.304277,124.258202,gene,PQ naive split balanced,20
+lung multiciliated epithelial cell,87.546211,0.241698,132.177063,gene,PQ naive split balanced,20
+large intestine goblet cell,61.574799,0.283551,99.816628,gene,PQ naive split balanced,20
+tracheal goblet cell,107.255104,0.271601,132.366531,gene,PQ naive split balanced,20
+serous cell of epithelium of trachea,56.004044,0.354457,162.963364,gene,PQ naive split balanced,20
+serous cell of epithelium of bronchus,89.530647,0.233784,172.360916,gene,PQ naive split balanced,20
+enterocyte of epithelium proper of small intestine,39.930061,0.261798,,gene,PQ naive split balanced,20
+enterocyte of epithelium proper of duodenum,37.570774,0.128815,83.229713,gene,PQ naive split balanced,20
+enterocyte of epithelium proper of ileum,41.638836,0.131937,,gene,PQ naive split balanced,20
+paneth cell of epithelium of small intestine,37.169079,0.124230,94.707314,gene,PQ naive split balanced,20
+endothelial cell of arteriole,66.243469,0.289602,,gene,PQ naive split balanced,20
+endothelial cell of artery,68.184708,0.287302,132.503326,gene,PQ naive split balanced,20
+endothelial cell of venule,60.644810,0.286087,122.843300,gene,PQ naive split balanced,20
+conjunctival epithelial cell,70.095268,0.298082,113.629959,gene,PQ naive split balanced,20
+small intestine goblet cell,61.690926,0.225134,116.971779,gene,PQ naive split balanced,20
+bladder urothelial cell,30.279177,0.196924,112.842308,gene,PQ naive split balanced,20
+colon endothelial cell,64.241776,0.292139,105.196228,gene,PQ naive split balanced,20
+ventricular cardiac muscle cell,47.231255,0.166001,264.207550,gene,PQ naive split balanced,20
+ovarian surface epithelial cell,44.452126,0.338309,,gene,PQ naive split balanced,20
+fibroblast of breast,59.392540,0.292694,,gene,PQ naive split balanced,20
+alveolar adventitial fibroblast,77.199837,0.331334,177.469406,gene,PQ naive split balanced,20
+BEST4+ enterocyte,68.241211,0.262153,112.404854,gene,PQ naive split balanced,20
+enteroglial cell,86.398087,0.315663,148.663208,gene,PQ naive split balanced,20

@@ -1,0 +1,85 @@
+cell_type,bin,n_query,SCimilarity|exact|512|acc,SCimilarity|exact|512|purity,SCimilarity|exact|512|recall,SCimilarity|OPQ|16|acc,SCimilarity|OPQ|16|purity,SCimilarity|OPQ|16|recall
+hematopoietic stem cell,rare<0.1%,12,0.5833,0.4917,1.0000,0.6667,0.5083,0.6750
+common myeloid progenitor,rare<0.1%,1,1.0000,0.8000,1.0000,1.0000,0.6000,0.4000
+fibroblast,common>1%,200,0.8800,0.7725,1.0000,0.8700,0.7770,0.5485
+epithelial cell,mid0.1-1%,6,0.0000,0.1333,1.0000,0.0000,0.0833,0.4667
+mesothelial cell,rare<0.1%,6,0.5000,0.4833,1.0000,0.8333,0.5500,0.4500
+T cell,mid0.1-1%,200,0.5000,0.4795,1.0000,0.5350,0.4805,0.6725
+granulocyte,rare<0.1%,16,0.0000,0.0188,1.0000,0.0000,0.0375,0.6438
+mast cell,mid0.1-1%,200,0.9800,0.9475,1.0000,0.9900,0.9525,0.3805
+endothelial cell,common>1%,200,0.7300,0.6905,1.0000,0.7700,0.7045,0.5185
+microglial cell,rare<0.1%,76,0.2368,0.2158,1.0000,0.2237,0.2013,0.6145
+mesenchymal stem cell,common>1%,200,0.6450,0.6375,1.0000,0.6450,0.6270,0.5395
+melanocyte,rare<0.1%,44,0.8636,0.7295,1.0000,0.8409,0.7659,0.7477
+club cell,mid0.1-1%,55,0.9273,0.8782,1.0000,0.9091,0.8818,0.3545
+type B pancreatic cell,rare<0.1%,77,0.9481,0.9221,1.0000,0.9740,0.9143,0.8494
+hepatocyte,mid0.1-1%,200,0.9900,0.9920,1.0000,0.9900,0.9905,0.3370
+myofibroblast cell,mid0.1-1%,200,0.5300,0.4725,1.0000,0.5000,0.4445,0.5855
+muscle cell,rare<0.1%,10,0.6000,0.4300,1.0000,0.5000,0.5200,0.4900
+slow muscle cell,rare<0.1%,60,0.3667,0.4967,1.0000,0.4333,0.5150,0.5783
+fast muscle cell,rare<0.1%,200,0.0450,0.1730,1.0000,0.0600,0.1395,0.6290
+smooth muscle cell,common>1%,200,0.7750,0.7365,1.0000,0.7550,0.7260,0.4895
+erythrocyte,common>1%,200,0.9950,0.9870,1.0000,0.9950,0.9835,0.3505
+platelet,rare<0.1%,36,1.0000,0.9778,1.0000,1.0000,0.9806,0.5028
+macrophage,common>1%,200,0.9250,0.8980,1.0000,0.9300,0.8975,0.4900
+B cell,common>1%,200,0.9800,0.9725,1.0000,0.9700,0.9690,0.5210
+eye photoreceptor cell,mid0.1-1%,200,1.0000,0.9940,1.0000,1.0000,0.9965,0.3100
+sebocyte,rare<0.1%,38,0.2368,0.2421,1.0000,0.1842,0.2053,0.6553
+mucus secreting cell,rare<0.1%,67,0.1940,0.2000,1.0000,0.1642,0.1985,0.6522
+vascular associated smooth muscle cell,mid0.1-1%,45,0.4000,0.3067,1.0000,0.2667,0.2200,0.5000
+tendon cell,rare<0.1%,109,0.3945,0.3624,1.0000,0.3211,0.3321,0.6743
+Langerhans cell,rare<0.1%,14,0.8571,0.8214,1.0000,0.8571,0.8214,0.7714
+corneal epithelial cell,mid0.1-1%,200,0.9750,0.9505,1.0000,0.9650,0.9420,0.3120
+monocyte,common>1%,200,0.2650,0.2545,1.0000,0.2750,0.2465,0.5530
+acinar cell,mid0.1-1%,108,0.5833,0.6102,1.0000,0.5833,0.6065,0.5926
+natural killer cell,common>1%,200,0.8050,0.6610,1.0000,0.8250,0.6645,0.5525
+"CD4-positive, alpha-beta T cell",common>1%,200,0.7650,0.6720,1.0000,0.7900,0.6795,0.6505
+"CD8-positive, alpha-beta T cell",common>1%,200,0.8000,0.7540,1.0000,0.8250,0.7620,0.6435
+hepatic stellate cell,rare<0.1%,200,0.0000,0.0000,1.0000,0.0000,0.0000,0.4810
+Mueller cell,rare<0.1%,200,0.8600,0.8205,1.0000,0.8650,0.8110,0.8385
+basal cell,common>1%,200,0.9100,0.8940,1.0000,0.9000,0.8880,0.5890
+pericyte,mid0.1-1%,200,0.4850,0.4290,1.0000,0.4900,0.4425,0.4465
+radial glial cell,rare<0.1%,10,0.0000,0.0100,1.0000,0.0000,0.0100,0.5900
+retina horizontal cell,rare<0.1%,3,0.0000,0.0333,1.0000,0.0000,0.0333,0.8333
+retinal bipolar neuron,rare<0.1%,10,0.3000,0.2900,1.0000,0.3000,0.2900,0.8200
+myeloid leukocyte,rare<0.1%,10,0.2000,0.1500,1.0000,0.2000,0.1200,0.6500
+basophil,mid0.1-1%,200,0.7900,0.7145,1.0000,0.6950,0.6130,0.3320
+neutrophil,common>1%,200,1.0000,0.9945,1.0000,1.0000,0.9950,0.4580
+myeloid dendritic cell,rare<0.1%,58,0.0862,0.1052,1.0000,0.0345,0.0966,0.5931
+plasmacytoid dendritic cell,rare<0.1%,44,0.7955,0.5318,1.0000,0.7727,0.5455,0.8341
+plasma cell,common>1%,200,0.9900,0.9820,1.0000,0.9900,0.9790,0.4635
+mature NK T cell,mid0.1-1%,200,0.2600,0.2405,1.0000,0.2300,0.2345,0.6150
+regulatory T cell,mid0.1-1%,84,0.8333,0.6619,1.0000,0.8214,0.6643,0.6119
+classical monocyte,common>1%,200,0.5650,0.5305,1.0000,0.5800,0.5560,0.4340
+non-classical monocyte,rare<0.1%,200,0.7450,0.6250,1.0000,0.7450,0.6025,0.6225
+"naive thymus-derived CD4-positive, alpha-beta T cell",mid0.1-1%,71,0.0000,0.1915,1.0000,0.0282,0.1901,0.6268
+pulmonary alveolar type 1 cell,mid0.1-1%,149,0.9933,0.9926,1.0000,0.9933,0.9933,0.3886
+pulmonary alveolar type 2 cell,mid0.1-1%,200,0.9650,0.9670,1.0000,0.9750,0.9715,0.1735
+pancreatic acinar cell,rare<0.1%,200,0.9700,0.9545,1.0000,0.9750,0.9590,0.5530
+pancreatic ductal cell,mid0.1-1%,200,0.7350,0.7335,1.0000,0.7250,0.7325,0.5370
+endothelial cell of lymphatic vessel,mid0.1-1%,88,0.7045,0.5773,1.0000,0.6250,0.5068,0.3932
+capillary endothelial cell,common>1%,200,0.7850,0.7675,1.0000,0.8100,0.7720,0.4645
+multiciliated columnar cell of tracheobronchial tree,rare<0.1%,200,0.2550,0.2745,1.0000,0.2500,0.2640,0.5850
+keratocyte,rare<0.1%,200,0.0300,0.0770,1.0000,0.0250,0.0735,0.5490
+respiratory tract goblet cell,rare<0.1%,200,0.9800,0.9615,1.0000,0.9700,0.9640,0.6290
+intermediate monocyte,mid0.1-1%,200,0.0900,0.1530,1.0000,0.0900,0.1530,0.5845
+pancreatic stellate cell,rare<0.1%,48,0.3125,0.2771,1.0000,0.2292,0.2375,0.4708
+adventitial cell,rare<0.1%,38,0.0000,0.0053,1.0000,0.0000,0.0000,0.4711
+intrahepatic cholangiocyte,rare<0.1%,200,0.8700,0.8570,1.0000,0.8750,0.8475,0.6495
+vein endothelial cell,mid0.1-1%,151,0.2119,0.2907,1.0000,0.1722,0.2490,0.4556
+mesenchymal stem cell of adipose tissue,mid0.1-1%,60,0.0667,0.0833,1.0000,0.0333,0.0933,0.5800
+Schwann cell,rare<0.1%,90,0.9333,0.8600,1.0000,0.9333,0.8522,0.6422
+retinal blood vessel endothelial cell,mid0.1-1%,200,0.0200,0.0695,1.0000,0.0350,0.0695,0.4355
+bronchial smooth muscle cell,rare<0.1%,26,0.4231,0.3808,1.0000,0.3846,0.2962,0.5462
+ionocyte,rare<0.1%,16,0.4375,0.3063,1.0000,0.4375,0.2625,0.8375
+hematopoietic precursor cell,mid0.1-1%,51,0.2941,0.3667,1.0000,0.2353,0.3275,0.5980
+skeletal muscle satellite stem cell,mid0.1-1%,200,0.9850,0.9470,1.0000,0.9800,0.9365,0.5840
+pulmonary ionocyte,rare<0.1%,3,0.6667,0.5667,1.0000,0.6667,0.6000,0.8333
+lung multiciliated epithelial cell,rare<0.1%,200,0.9800,0.9410,1.0000,0.9800,0.9485,0.5325
+tracheal goblet cell,rare<0.1%,18,0.3333,0.3778,1.0000,0.3333,0.3333,0.6722
+serous cell of epithelium of trachea,rare<0.1%,200,0.0050,0.0505,1.0000,0.0050,0.0490,0.6140
+serous cell of epithelium of bronchus,rare<0.1%,5,0.0000,0.1600,1.0000,0.0000,0.1200,0.7800
+endothelial cell of artery,mid0.1-1%,200,0.8050,0.7690,1.0000,0.7900,0.7530,0.5420
+conjunctival epithelial cell,mid0.1-1%,200,0.9350,0.9310,1.0000,0.9450,0.9265,0.5975
+bladder urothelial cell,common>1%,200,0.9700,0.9530,1.0000,0.9750,0.9540,0.4950
+alveolar adventitial fibroblast,rare<0.1%,151,0.7947,0.7689,1.0000,0.8212,0.7715,0.6828

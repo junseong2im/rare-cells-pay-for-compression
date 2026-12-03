@@ -1,0 +1,86 @@
+cell_type,bin,n_query,scGPT|exact|2048|acc,scGPT|exact|2048|purity,scGPT|exact|2048|recall,scGPT|OPQ|16|acc,scGPT|OPQ|16|purity,scGPT|OPQ|16|recall
+hematopoietic stem cell,rare<0.1%,50,0.5800,0.4720,1.0000,0.5200,0.4180,0.5480
+erythroid progenitor cell,rare<0.1%,86,0.6163,0.4802,1.0000,0.6744,0.5128,0.5453
+common myeloid progenitor,rare<0.1%,3,0.6667,0.4000,1.0000,0.6667,0.4000,0.5667
+fibroblast,common>1%,200,0.8000,0.6135,1.0000,0.7500,0.5915,0.4880
+epithelial cell,mid0.1-1%,14,1.0000,0.9857,1.0000,1.0000,0.9857,0.5071
+T cell,mid0.1-1%,200,0.0250,0.0660,1.0000,0.0100,0.0620,0.4450
+granulocyte,rare<0.1%,1,0.0000,0.0000,1.0000,0.0000,0.0000,0.4000
+mast cell,mid0.1-1%,200,0.8700,0.7205,1.0000,0.8500,0.6995,0.4350
+mononuclear phagocyte,mid0.1-1%,17,0.0000,0.0529,1.0000,0.0000,0.0471,0.4647
+endothelial cell,common>1%,200,0.7700,0.6810,1.0000,0.7550,0.6640,0.5235
+glial cell,rare<0.1%,13,0.0000,0.0154,1.0000,0.0000,0.0077,0.4231
+microglial cell,rare<0.1%,97,0.0000,0.0237,1.0000,0.0000,0.0206,0.4928
+melanocyte,rare<0.1%,44,0.3636,0.3068,1.0000,0.3636,0.3091,0.5182
+glandular secretory epithelial cell,rare<0.1%,97,0.0206,0.0464,1.0000,0.0103,0.0371,0.5165
+type B pancreatic cell,rare<0.1%,25,0.7200,0.5880,1.0000,0.7600,0.4920,0.6320
+hepatocyte,mid0.1-1%,200,0.8350,0.6610,1.0000,0.7050,0.6060,0.5165
+myofibroblast cell,mid0.1-1%,200,0.0850,0.1260,1.0000,0.0500,0.0945,0.5115
+smooth muscle cell,common>1%,200,0.5100,0.3695,1.0000,0.4850,0.3515,0.4990
+enterocyte of epithelium of large intestine,mid0.1-1%,3,1.0000,1.0000,1.0000,1.0000,1.0000,0.4667
+erythrocyte,common>1%,200,0.9850,0.9740,1.0000,0.9700,0.9575,0.4795
+platelet,rare<0.1%,17,0.8824,0.8647,1.0000,0.8824,0.8353,0.4294
+macrophage,common>1%,200,0.8000,0.6790,1.0000,0.7800,0.6570,0.5200
+B cell,common>1%,200,0.9550,0.8985,1.0000,0.9600,0.9005,0.4425
+eye photoreceptor cell,rare<0.1%,200,0.9950,0.9840,1.0000,0.9950,0.9815,0.3175
+sebocyte,rare<0.1%,38,0.0526,0.1421,1.0000,0.0000,0.0974,0.5684
+Langerhans cell,rare<0.1%,14,0.0000,0.1357,1.0000,0.0000,0.1286,0.5143
+theca cell,rare<0.1%,200,0.0000,0.0010,1.0000,0.0000,0.0015,0.5015
+corneal epithelial cell,mid0.1-1%,48,0.9167,0.8729,1.0000,0.9167,0.8812,0.4375
+monocyte,common>1%,200,0.5800,0.4305,1.0000,0.5600,0.4235,0.5595
+acinar cell,mid0.1-1%,12,1.0000,0.9583,1.0000,1.0000,0.9417,0.4417
+natural killer cell,common>1%,200,0.6950,0.5445,1.0000,0.6550,0.5230,0.5040
+"CD4-positive, alpha-beta T cell",common>1%,200,0.7400,0.5595,1.0000,0.7600,0.5495,0.4610
+"CD8-positive, alpha-beta T cell",common>1%,200,0.7150,0.6090,1.0000,0.6650,0.5660,0.4860
+hepatic stellate cell,rare<0.1%,200,0.0000,0.0030,1.0000,0.0000,0.0015,0.5510
+Mueller cell,rare<0.1%,54,0.6852,0.6741,1.0000,0.5370,0.5833,0.4444
+pericyte,common>1%,52,0.0385,0.0365,1.0000,0.0192,0.0269,0.6058
+retina horizontal cell,rare<0.1%,2,0.0000,0.0000,1.0000,0.0000,0.0000,0.3500
+retinal bipolar neuron,rare<0.1%,24,0.5417,0.5708,1.0000,0.5000,0.4000,0.6292
+myeloid leukocyte,rare<0.1%,115,0.3130,0.3374,1.0000,0.2696,0.2583,0.5470
+basophil,mid0.1-1%,1,0.0000,0.4000,1.0000,0.0000,0.2000,0.3000
+neutrophil,common>1%,200,0.9950,0.9835,1.0000,0.9950,0.9795,0.3850
+myeloid dendritic cell,rare<0.1%,20,0.0500,0.0900,1.0000,0.0000,0.0600,0.5100
+plasmacytoid dendritic cell,rare<0.1%,16,0.0000,0.0250,1.0000,0.0625,0.0375,0.5188
+plasma cell,common>1%,200,1.0000,0.9815,1.0000,0.9900,0.9805,0.5165
+gamma-delta T cell,mid0.1-1%,200,0.2500,0.2670,1.0000,0.1850,0.2100,0.4855
+mature NK T cell,mid0.1-1%,200,0.0400,0.1010,1.0000,0.0400,0.0945,0.4875
+regulatory T cell,mid0.1-1%,200,0.0100,0.0770,1.0000,0.0050,0.0655,0.4965
+classical monocyte,common>1%,200,0.6900,0.5930,1.0000,0.6850,0.5705,0.5145
+non-classical monocyte,mid0.1-1%,57,0.0351,0.0246,1.0000,0.0000,0.0105,0.4509
+"naive thymus-derived CD4-positive, alpha-beta T cell",mid0.1-1%,86,0.0233,0.1547,1.0000,0.0349,0.1384,0.5151
+"activated CD4-positive, alpha-beta T cell",rare<0.1%,25,0.0800,0.0920,1.0000,0.0400,0.0880,0.5960
+"activated CD8-positive, alpha-beta T cell",rare<0.1%,200,0.1950,0.2750,1.0000,0.2950,0.3110,0.5635
+innate lymphoid cell,rare<0.1%,4,0.0000,0.0500,1.0000,0.0000,0.0000,0.4500
+pancreatic acinar cell,mid0.1-1%,200,0.9250,0.9015,1.0000,0.9150,0.8855,0.4065
+pancreatic ductal cell,mid0.1-1%,200,0.9850,0.9825,1.0000,0.9900,0.9800,0.5275
+stromal cell of ovary,common>1%,200,0.8600,0.7985,1.0000,0.8250,0.7785,0.4840
+endothelial cell of lymphatic vessel,mid0.1-1%,21,1.0000,0.9381,1.0000,1.0000,0.8000,0.4381
+luminal cell of prostate epithelium,mid0.1-1%,200,0.0950,0.0985,1.0000,0.0800,0.0760,0.4370
+basal cell of prostate epithelium,rare<0.1%,200,0.0250,0.0460,1.0000,0.0250,0.0480,0.4890
+keratocyte,rare<0.1%,157,0.0255,0.1051,1.0000,0.0127,0.0815,0.4892
+intermediate monocyte,mid0.1-1%,200,0.2400,0.2895,1.0000,0.1850,0.2785,0.5610
+pancreatic stellate cell,rare<0.1%,200,0.4350,0.4630,1.0000,0.2950,0.2840,0.5240
+intrahepatic cholangiocyte,rare<0.1%,200,0.9150,0.8480,1.0000,0.8600,0.7775,0.6780
+mesenchymal stem cell of adipose tissue,mid0.1-1%,60,0.0500,0.1183,1.0000,0.0167,0.0750,0.5483
+Schwann cell,rare<0.1%,46,0.4783,0.5065,1.0000,0.5652,0.5500,0.5522
+retinal blood vessel endothelial cell,mid0.1-1%,33,0.0000,0.0606,1.0000,0.0000,0.0606,0.4636
+retinal pigment epithelial cell,rare<0.1%,49,0.8980,0.8776,1.0000,0.8367,0.7592,0.7510
+hematopoietic precursor cell,mid0.1-1%,112,0.4375,0.3875,1.0000,0.4375,0.4089,0.5161
+enteroendocrine cell of small intestine,rare<0.1%,53,0.8491,0.7509,1.0000,0.7925,0.7170,0.6340
+intestinal crypt stem cell of small intestine,rare<0.1%,33,0.1818,0.1394,1.0000,0.1818,0.1455,0.5576
+colon macrophage,rare<0.1%,64,0.3906,0.3375,1.0000,0.2188,0.2547,0.5484
+intestinal crypt stem cell of colon,mid0.1-1%,1,0.0000,0.0000,1.0000,0.0000,0.0000,0.3000
+blood vessel smooth muscle cell,mid0.1-1%,200,0.4650,0.3830,1.0000,0.4600,0.3715,0.4840
+intestinal tuft cell,rare<0.1%,55,1.0000,0.9364,1.0000,0.9818,0.9091,0.5018
+enterocyte of epithelium proper of duodenum,mid0.1-1%,200,0.9050,0.7495,1.0000,0.8700,0.7035,0.4755
+enterocyte of epithelium proper of ileum,mid0.1-1%,200,0.8650,0.8015,1.0000,0.7150,0.6780,0.5015
+paneth cell of epithelium of small intestine,mid0.1-1%,200,0.6450,0.5575,1.0000,0.5450,0.4955,0.5410
+endothelial cell of arteriole,rare<0.1%,16,0.8125,0.7125,1.0000,0.3125,0.3563,0.4938
+endothelial cell of venule,rare<0.1%,11,0.1818,0.2000,1.0000,0.0000,0.0636,0.3909
+conjunctival epithelial cell,mid0.1-1%,200,0.8000,0.7610,1.0000,0.8100,0.7425,0.5150
+small intestine goblet cell,rare<0.1%,200,0.9350,0.8975,1.0000,0.8500,0.7760,0.5075
+colon endothelial cell,rare<0.1%,50,0.1600,0.1660,1.0000,0.0200,0.0940,0.4680
+ovarian surface epithelial cell,rare<0.1%,142,0.0986,0.1211,1.0000,0.0634,0.0901,0.5415
+BEST4+ enterocyte,mid0.1-1%,200,0.9100,0.8405,1.0000,0.9000,0.7915,0.5465
+enteroglial cell,rare<0.1%,43,0.9767,0.9140,1.0000,0.9302,0.8488,0.5651
