@@ -34,7 +34,7 @@ To support immediate verification without downloading ~85 GB of raw single-cell 
 │   ├── scale.py              # 1M / 10M / 96.6M scaling benchmark (Table 7, Fig. 4b)
 │   └── scale_results.csv     # Saved scale benchmark results
 ├── analyze_c3.py             # Paired split-level aggregation and noise-threshold analysis
-├── paper_tables.py           # Generates paper/tables/tab_*.tex directly from results/
+├── paper_tables.py           # Generates paper/tables/tab_*.tex from results/ (+ data/processed/*.h5ad, see below)
 ├── fig_c3.py                 # Exports plotting CSVs (figures/fig_*_data.csv)
 ├── fig_paper.R               # Generates Figs. 1–3 (ggplot2)
 ├── fig_scale_lut.py          # Generates Fig. 4 (matplotlib)
@@ -60,7 +60,8 @@ To support immediate verification without downloading ~85 GB of raw single-cell 
    ```bash
    Rscript fig_paper.R
    ```
-4. **Inspect full per-cell-type results and summary statistics**:
+4. **Regenerating the LaTeX tables** (`python paper_tables.py`) also needs the preprocessed atlases in `data/processed/` (from `prep_data.py`, see below): Tables 1–2 and the rare-bin cutoff sensitivity read cell-type frequencies from them. The committed `paper/tables/*.tex` are the outputs used in the manuscript.
+5. **Inspect full per-cell-type results and summary statistics**:
    - Main grid & newer quantizers: `results/c3/` (Tabula Sapiens) and `results/c3_hlca/` (HLCA core)
    - Reconstruction-error diagnostics: `results/c3_qerr/`
    - Rare-aware negative-result variants: `results/c2/`, `results/c2_hlca/`, `results/c2_vr/`

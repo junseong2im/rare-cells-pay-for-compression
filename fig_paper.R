@@ -117,7 +117,7 @@ p_pareto <- ggplot(d, aes(ser_B, acc)) +
   guides(fill = guide_legend(order = 1, override.aes = list(size = 2.4, alpha = 1, colour = INK)),
          linetype = guide_legend(order = 2, override.aes = list(colour = MUTED))) +
   theme_paper() + theme(legend.box = "vertical", legend.spacing.y = unit(1, "pt"), legend.key.width = unit(16, "pt"))
-save_both(p_pareto, "figR_pareto", 7.16, 4.4)
+save_both(p_pareto, "figR_pareto", 7.16, 3.7)
 
 # ---------- Fig. 1: per-type change against reference share ----------
 e <- read.csv(file.path(OUT, "fig_example_data.csv"))
