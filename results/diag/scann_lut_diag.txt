@@ -1,0 +1,5 @@
+538,132 reference cells; share with a coordinate beyond 10 SD 0.0194, max 297.7 SD
+unclipped: ScaNN AH R@10 0.0057 (zero scores 0.969); FAISS PQ20x4fs R@10 0.0327; FAISS PQ20x4 R@10 0.2124
+clipped at 5 SD: ScaNN AH R@10 0.1238 (zero scores 0.251); FAISS PQ20x4fs R@10 0.1662; FAISS PQ20x4 R@10 0.2267
+clipped at 10 SD: ScaNN AH R@10 0.1103 (zero scores 0.326); FAISS PQ20x4fs R@10 0.1485; FAISS PQ20x4 R@10 0.2151
+synthetic Gaussian, same SDs: ScaNN AH R@10 0.0570 (zero scores 0.000); FAISS PQ20x4fs R@10 0.0577; FAISS PQ20x4 R@10 0.0579

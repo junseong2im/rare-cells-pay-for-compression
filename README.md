@@ -6,7 +6,7 @@ Code, per-cell-type benchmark results, and table/figure generation scripts accom
 
 To support immediate verification without downloading ~85 GB of raw single-cell atlases and Census embeddings, this repository includes:
 
-- **All benchmark and diagnostic scripts** (`prep_data.py`, `pilot.py`, `c2*.py`, `c3*.py`, `rev2_diag.py`, `scgpt_embed.py`, `scim_embed.py`, `census/fetch_emb.py`, `census/scale.py`, and batch runners `rep_*.sh`).
+- **All benchmark and diagnostic scripts** (`prep_data.py`, `pilot.py`, `c2*.py`, `c3*.py`, `rev2_diag.py`, `scann_lut_diag.py`, `scgpt_embed.py`, `scim_embed.py`, `census/fetch_emb.py`, `census/scale.py`, and batch runners `rep_*.sh`).
 - **Complete per-cell-type and run-level results** under `results/` (all 12 runs: 2 atlases × 3 donor splits × 2 seeds, including rows summarized in the paper and additional rows noted as available in the repository, such as PCA80 ScaNN tree and 20-byte PCA80 ScaNN runs, plus 65k-retrained 4-bit baselines) and `census/scale_results.csv` (1M, 10M, and 96.6M Census scVI cells).
 - **Table and figure reproduction scripts & outputs**:
   - `paper_tables.py` → `paper/tables/tab_*.tex` (Tables 1–9)
@@ -28,12 +28,14 @@ To support immediate verification without downloading ~85 GB of raw single-cell 
 ├── c3_extra.py, c3_fix.py,   # Newer quantizers (RaBitQ, 4-bit FastScan, ScaNN, SQ, LVQ-like,
 │   c3_scann.py, c3_review.py,# float LUTs, 65k retraining, random rotation/permutation)
 │   c3_rev2.py, rev2_diag.py
+├── scann_lut_diag.py         # Why 4-bit ScaNN AH / FastScan collapse on PCA80 (output: results/diag/)
 ├── c3_qerr.py                # All-list IVF diagnostic & reconstruction-error ratios (Table 5)
 ├── census/
 │   ├── fetch_emb.py          # Stream 96.6M Census 2025-11-08 scVI embeddings
 │   ├── scale.py              # 1M / 10M / 96.6M scaling benchmark (Table 7, Fig. 4b)
 │   └── scale_results.csv     # Saved scale benchmark results
 ├── analyze_c3.py             # Paired split-level aggregation and noise-threshold analysis
+├── tau.py                    # Recomputes the noise thresholds tau from results/ (output: results/diag/)
 ├── paper_tables.py           # Generates paper/tables/tab_*.tex from results/ (+ data/processed/*.h5ad, see below)
 ├── fig_c3.py                 # Exports plotting CSVs (figures/fig_*_data.csv)
 ├── fig_paper.R               # Generates Figs. 1–3 (ggplot2)
@@ -61,11 +63,13 @@ To support immediate verification without downloading ~85 GB of raw single-cell 
    Rscript fig_paper.R
    ```
 4. **Regenerating the LaTeX tables** (`python paper_tables.py`) also needs the preprocessed atlases in `data/processed/` (from `prep_data.py`, see below): Tables 1–2 and the rare-bin cutoff sensitivity read cell-type frequencies from them. The committed `paper/tables/*.tex` are the outputs used in the manuscript.
-5. **Inspect full per-cell-type results and summary statistics**:
+5. **Recompute the noise thresholds** (results only, no atlas needed): `python tau.py` prints tau = 0.022 (Tabula Sapiens) and 0.051 (HLCA) and checks them against `paper_tables.TAU`.
+6. **Inspect full per-cell-type results and summary statistics**:
    - Main grid & newer quantizers: `results/c3/` (Tabula Sapiens) and `results/c3_hlca/` (HLCA core)
    - Reconstruction-error diagnostics: `results/c3_qerr/`
    - Rare-aware negative-result variants: `results/c2/`, `results/c2_hlca/`, `results/c2_vr/`
    - 96.6M Census scale results: `census/scale_results.csv`
+   - Collapse diagnostic and noise thresholds: `results/diag/` (outputs of `scann_lut_diag.py` and `tau.py`)
 
 ## Full End-to-End Reproduction
 
